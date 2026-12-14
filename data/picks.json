@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-14T15:30-06:00",
+ "generated": "2026-12-14T16:30-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401873123": {
    "league": "nfl",
-   "fairAway": 29.22330770832209,
-   "fairHome": 70.77669229167792,
-   "modelAway": 30.35560493428004,
-   "modelHome": 69.64439506571996,
+   "fairAway": 30.898486321344258,
+   "fairHome": 69.10151367865575,
+   "modelAway": 31.193194240791126,
+   "modelHome": 68.80680575920888,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 71,
    "rawAway": 31.487902160237994,
    "rawHome": 68.512097839762,
-   "netEdge": -1.1,
+   "netEdge": -0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -97,10 +97,10 @@
     ]
    },
    "kalshiAway": 38,
-   "kalshiHome": 63,
+   "kalshiHome": 64,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
-   "netEdge": 3.1,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Fresno St to win",
@@ -215,7 +215,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401874297": {
    "league": "ncaaf",
@@ -235,7 +235,7 @@
     ]
    },
    "kalshiAway": 72,
-   "kalshiHome": 29,
+   "kalshiHome": 30,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -247,8 +247,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 29,
-   "kalshiHome": 77,
+   "kalshiAway": 33,
+   "kalshiHome": 70,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -269,11 +269,11 @@
      70.6
     ]
    },
-   "kalshiAway": 29,
-   "kalshiHome": 72,
+   "kalshiAway": 30,
+   "kalshiHome": 71,
    "rawAway": 28.204502080530617,
    "rawHome": 71.7954979194694,
-   "netEdge": -1.1,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -286,8 +286,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 28,
-   "kalshiHome": 76,
+   "kalshiAway": 26,
+   "kalshiHome": 77,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -320,10 +320,10 @@
   },
   "401926737": {
    "league": "ncaab",
-   "fairAway": 21.23436273830956,
-   "fairHome": 78.76563726169044,
-   "modelAway": 19.51718136915478,
-   "modelHome": 80.48281863084523,
+   "fairAway": 20.733559163649108,
+   "fairHome": 79.26644083635091,
+   "modelAway": 19.266779581824554,
+   "modelHome": 80.73322041817545,
    "auto": true,
    "models": {
     "ESPN": [
@@ -335,7 +335,7 @@
    "kalshiHome": 80,
    "rawAway": 17.8,
    "rawHome": 82.2,
-   "netEdge": -0.6,
+   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -371,10 +371,10 @@
     ]
    },
    "kalshiAway": 51,
-   "kalshiHome": 50,
+   "kalshiHome": 51,
    "rawAway": 47.627382012466605,
    "rawHome": 52.37261798753339,
-   "netEdge": -1.1,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -446,7 +446,7 @@
      53.5
     ]
    },
-   "kalshiAway": 46,
+   "kalshiAway": 47,
    "kalshiHome": 55,
    "rawAway": 45.05581395348837,
    "rawHome": 54.944186046511625,
@@ -469,11 +469,11 @@
      36.9
     ]
    },
-   "kalshiAway": 62,
-   "kalshiHome": 40,
+   "kalshiAway": 61,
+   "kalshiHome": 41,
    "rawAway": 63.1,
    "rawHome": 36.9,
-   "netEdge": -2.6,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -566,11 +566,11 @@
     ]
    },
    "note": "Starters: Schmid vs Woll (MoneyPuck)",
-   "kalshiAway": 53,
+   "kalshiAway": 54,
    "kalshiHome": 47,
    "rawAway": 54.51107811885943,
    "rawHome": 45.48892188114056,
-   "netEdge": -1.2,
+   "netEdge": -2.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -594,11 +594,11 @@
     ]
    },
    "note": "Starters: Levi vs Dobes (MoneyPuck)",
-   "kalshiAway": 50,
+   "kalshiAway": 49,
    "kalshiHome": 52,
    "rawAway": 48.130609418282546,
    "rawHome": 51.869390581717454,
-   "netEdge": -2.3,
+   "netEdge": -2.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -623,10 +623,10 @@
    },
    "note": "Starters: Vejmelka vs Wedgewood (MoneyPuck)",
    "kalshiAway": 42,
-   "kalshiHome": 59,
+   "kalshiHome": 60,
    "rawAway": 40.12943753651005,
    "rawHome": 59.87056246348994,
-   "netEdge": -1.6,
+   "netEdge": -2.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
