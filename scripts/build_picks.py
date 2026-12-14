@@ -47,6 +47,7 @@ DEFAULT_CONFIG = {
     "skip_favorite_at": 88,  # skip games where either side's fair price is this high or higher
     "kalshi_fee_coef": 0.07, # Kalshi taker fee = coef * P * (1-P) per $1 contract
     "use_kalshi": True,
+    "pinnacle_hours": [8, 17],  # CT hours to pull Pinnacle (each pull = 4 of your 500 free monthly requests)
 }
 
 LOG = []
@@ -279,6 +280,60 @@ def moneypuck_for(g, mp):
     return None, None, []
 
 
+# ---------------------------------------------------------------- Pinnacle (The Odds API)
+ODDS_SPORT = {"nfl": "americanfootball_nfl", "ncaaf": "americanfootball_ncaaf",
+              "ncaab": "basketball_ncaab", "nhl": "icehockey_nhl"}
+ODDS_KEY_FILE = os.path.expanduser("~/.edgeboard_odds_key")          # never inside the repo
+ODDS_CACHE = os.path.expanduser("~/.edgeboard_pinnacle_cache.json")  # reused between pulls
+
+
+def pinnacle_all(now, cfg):
+    """Pull Pinnacle moneylines only at the configured hours (free plan = 500 requests/month)."""
+    try:
+        cache = json.load(open(ODDS_CACHE))
+    except Exception:
+        cache = {}
+    if not os.path.exists(ODDS_KEY_FILE):
+        return cache.get("data", {})
+    key = open(ODDS_KEY_FILE).read().strip()
+    due = os.environ.get("PULL_PINNACLE") == "1" or now.hour in cfg.get("pinnacle_hours", [8, 17]) and cache.get("stamp", "")[:13] != now.strftime("%Y-%m-%dT%H")
+    if not key or not due:
+        return cache.get("data", {})
+    data = {}
+    for lg, sport in ODDS_SPORT.items():
+        q = urllib.parse.urlencode({"apiKey": key, "bookmakers": "pinnacle", "markets": "h2h", "oddsFormat": "american"})
+        try:
+            data[lg] = get_json(f"https://api.the-odds-api.com/v4/sports/{sport}/odds?{q}", tries=1)
+        except Exception as e:
+            log(f"  ! pinnacle {lg}: {str(e).replace(key, '***')}")
+    if data:
+        json.dump({"stamp": now.strftime("%Y-%m-%dT%H:%M"), "data": data}, open(ODDS_CACHE, "w"))
+        log(f"  pinnacle: pulled {sum(len(v) for v in data.values())} events")
+    return data or cache.get("data", {})
+
+
+def pinnacle_for(g, events):
+    gt = dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
+    for ev in events or []:
+        try:
+            et = dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if abs((et - gt).total_seconds()) > 12 * 3600:
+            continue
+        if not (team_matches(g["away"], ev.get("away_team")) and team_matches(g["home"], ev.get("home_team"))):
+            continue
+        for bk in ev.get("bookmakers", []):
+            for mk in bk.get("markets", []):
+                if mk.get("key") != "h2h":
+                    continue
+                px = {o["name"]: implied(o["price"]) for o in mk.get("outcomes", [])}
+                ia, ih = px.get(ev["away_team"]), px.get(ev["home_team"])
+                if ia and ih:
+                    return ia / (ia + ih) * 100, ih / (ia + ih) * 100
+    return None, None
+
+
 # ---------------------------------------------------------------- rules
 def team_label(t, lg):
     if lg in ("ncaab", "ncaaf"):
@@ -355,6 +410,7 @@ def main():
         ov = {"games": {}}
 
     games, counts, fetched = {}, {}, dt.datetime.now(TZ).isoformat(timespec="minutes")
+    pin = pinnacle_all(dt.datetime.now(TZ), cfg)
     for lg, L in LEAGUES.items():
         evs = load_board(lg, day)
         if evs:
@@ -391,6 +447,9 @@ def main():
                     if a is not None:
                         sources["MoneyPuck"] = (a, h)
                         note = ("Starters: " + " vs ".join(st) + " (MoneyPuck)") if len(st) == 2 else "Goalies not confirmed yet; recheck before buying."
+                a, h = pinnacle_for(g, pin.get(lg))
+                if a is not None:
+                    sources["Pinnacle"] = (a, h)
             ma = sum(v[0] for v in sources.values()) / len(sources) if sources else None
             mh = sum(v[1] for v in sources.values()) / len(sources) if sources else None
             ka, kh, tk = kalshi_for(g, kal) if kal else (None, None, None)
