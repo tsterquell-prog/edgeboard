@@ -1,0 +1,8 @@
+{
+ "lean_edge": 2.5,
+ "value_edge": 4.0,
+ "buy_margin": 2.0,
+ "skip_favorite_at": 88,
+ "kalshi_fee_coef": 0.07,
+ "use_kalshi": true
+}

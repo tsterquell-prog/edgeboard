@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Edge Board · Kalshi Picks</title>
+<meta name="description" content="Daily Kalshi picks for NFL, NCAA football, NCAA basketball and NHL with fair prices and model edges.">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Edge Board">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-label="Edge Board logo"><rect x="1.5" y="1.5" width="29" height="29" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="var(--value)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h1>Edge Board</h1><p id="stamp" class="muted">Loading analysis…</p></div>
+  </div>
+  <button id="refresh" class="icon-btn" aria-label="Refresh"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</header>
+
+<div class="datebar">
+  <button class="icon-btn sm" id="prev" aria-label="Previous day">‹</button>
+  <button id="today" class="datebtn"><span id="dateLabel">Today</span></button>
+  <button class="icon-btn sm" id="next" aria-label="Next day">›</button>
+</div>
+
+<div id="banner" class="banner" hidden></div>
+
+<div class="filters">
+  <div class="seg" role="tablist" id="seg">
+    <button data-f="plays" class="on">Plays</button><button data-f="all">All games</button><button data-f="live">Live</button>
+  </div>
+  <input id="q" type="search" placeholder="Search team" aria-label="Search team">
+</div>
+
+<main id="list" aria-live="polite"></main>
+
+<p class="foot muted">Fair ¢ is the sportsbook moneyline with the margin removed (what a Kalshi contract is worth). A play needs the model to beat fair by at least 2.5 points. Buy only at or below the listed price. Lines from ESPN/DraftKings, model from ESPN Analytics (FPI/BPI), live prices and fees from Kalshi. NHL plays come from manual goalie overrides. For entertainment; bet responsibly.</p>
+
+<nav class="tabs" id="tabs">
+  <button data-l="top" class="on"><b>★</b><span>Top</span></button>
+  <button data-l="nfl"><b>NFL</b><span>Pro FB</span></button>
+  <button data-l="ncaaf"><b>CFB</b><span>College FB</span></button>
+  <button data-l="ncaab"><b>CBB</b><span>College BB</span></button>
+  <button data-l="nhl"><b>NHL</b><span>Hockey</span></button>
+</nav>
+<script src="./app.js"></script>
+</body>
+</html>

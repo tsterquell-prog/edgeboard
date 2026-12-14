@@ -1,0 +1,522 @@
+{
+ "generated": "2026-12-11T08:31-06:00",
+ "slateDate": "2026-12-11",
+ "games": {
+  "401892905": {
+   "league": "nhl",
+   "fairAway": 48.26358742837298,
+   "fairHome": 51.736412571627014,
+   "modelAway": 48.8,
+   "modelHome": 51.2,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": false,
+   "note": "Tarasov is confirmed for DET (+6.5 GSAx), and Korpisalo is expected for NYR. Priced fairly, so pass."
+  },
+  "401892906": {
+   "league": "nhl",
+   "fairAway": 36.905965621840245,
+   "fairHome": 63.094034378159755,
+   "modelAway": 39.9,
+   "modelHome": 60.1,
+   "pick": "Flames to win",
+   "buyAt": 36,
+   "rating": "Lean",
+   "side": "away",
+   "auto": false,
+   "note": "Cooley expected (rested goalie on CGY back-to-back). Woll has a .884 save % and -2.9 GSAx. The model is 3 points above market, so this is a small edge.",
+   "sources": [
+    [
+     "Edgehalla goalies",
+     "https://www.edgehalla.com/nhl/starting-goalies/2026-12-11"
+    ],
+    [
+     "FS Roundup",
+     "https://www.fsroundup.com/nhl/starting-goalies"
+    ]
+   ]
+  },
+  "401892907": {
+   "league": "nhl",
+   "fairAway": 23.409789548356585,
+   "fairHome": 76.59021045164342,
+   "modelAway": 27.7,
+   "modelHome": 72.2,
+   "pick": "Islanders to win",
+   "buyAt": 23,
+   "rating": "Lean",
+   "side": "away",
+   "auto": false,
+   "note": "Downgraded from Value. Varlamov is expected instead of Sorokin, with NYI on a back-to-back. Varlamov is +5.9 GSAx, but Carolina's Kochetkov (.913) is at home. Small stake only.",
+   "sources": [
+    [
+     "Edgehalla goalies",
+     "https://www.edgehalla.com/nhl/starting-goalies/2026-12-11"
+    ]
+   ]
+  },
+  "401892908": {
+   "league": "nhl",
+   "fairAway": 55.1441114716549,
+   "fairHome": 44.8558885283451,
+   "modelAway": 54.8,
+   "modelHome": 45.2,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": false,
+   "note": "Kuemper vs Askarov are expected but unconfirmed. Priced fairly. If Forsberg starts, the Kings edge is unchanged."
+  },
+  "401927372": {
+   "league": "ncaab",
+   "fairAway": null,
+   "fairHome": null,
+   "modelAway": null,
+   "modelHome": null,
+   "netAway": null,
+   "netHome": 156,
+   "pick": "No line yet",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401926231": {
+   "league": "ncaab",
+   "fairAway": 45.28389518906994,
+   "fairHome": 54.716104810930055,
+   "modelAway": 46.1,
+   "modelHome": 53.9,
+   "netAway": 209,
+   "netHome": 286,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401929375": {
+   "league": "ncaab",
+   "fairAway": null,
+   "fairHome": null,
+   "modelAway": null,
+   "modelHome": null,
+   "netAway": null,
+   "netHome": 225,
+   "pick": "No line yet",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401926798": {
+   "league": "ncaab",
+   "fairAway": null,
+   "fairHome": null,
+   "modelAway": null,
+   "modelHome": null,
+   "netAway": null,
+   "netHome": 136,
+   "pick": "No line yet",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401925928": {
+   "league": "ncaab",
+   "fairAway": 23.834314504389365,
+   "fairHome": 76.16568549561063,
+   "modelAway": 20.0,
+   "modelHome": 80.0,
+   "netAway": 309,
+   "netHome": 289,
+   "pick": "N Kentucky to win",
+   "buyAt": 77,
+   "rating": "Lean",
+   "side": "home",
+   "auto": true
+  },
+  "401918963": {
+   "league": "ncaab",
+   "fairAway": 4.241948153967007,
+   "fairHome": 95.75805184603298,
+   "modelAway": null,
+   "modelHome": null,
+   "netAway": null,
+   "netHome": null,
+   "pick": "Pass (no model read)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401912236": {
+   "league": "ncaab",
+   "fairAway": 17.81502286567368,
+   "fairHome": 82.18497713432632,
+   "modelAway": 14.5,
+   "modelHome": 85.5,
+   "netAway": 339,
+   "netHome": 155,
+   "pick": "Columbia to win",
+   "buyAt": 82,
+   "rating": "Lean",
+   "side": "home",
+   "auto": true
+  },
+  "401911710": {
+   "league": "ncaab",
+   "fairAway": 85.26892771497087,
+   "fairHome": 14.73107228502912,
+   "modelAway": 87.4,
+   "modelHome": 12.6,
+   "netAway": 147,
+   "netHome": 341,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401927355": {
+   "league": "ncaab",
+   "fairAway": 7.042253521126759,
+   "fairHome": 92.95774647887323,
+   "modelAway": 6.2,
+   "modelHome": 93.8,
+   "netAway": 340,
+   "netHome": 222,
+   "pick": "Skip (heavy favorite, little upside)",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401906856": {
+   "league": "ncaab",
+   "fairAway": 57.16276429198135,
+   "fairHome": 42.837235708018646,
+   "modelAway": 59.2,
+   "modelHome": 40.8,
+   "netAway": 35,
+   "netHome": 108,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401924923": {
+   "league": "ncaab",
+   "fairAway": 49.89102005231037,
+   "fairHome": 50.108979947689626,
+   "modelAway": 49.0,
+   "modelHome": 51.0,
+   "netAway": 64,
+   "netHome": 122,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401911402": {
+   "league": "ncaab",
+   "fairAway": 46.457369735172534,
+   "fairHome": 53.54263026482749,
+   "modelAway": 45.4,
+   "modelHome": 54.6,
+   "netAway": 71,
+   "netHome": 60,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401909803": {
+   "league": "ncaab",
+   "fairAway": 71.3731376066186,
+   "fairHome": 28.62686239338141,
+   "modelAway": 76.7,
+   "modelHome": 23.3,
+   "netAway": 27,
+   "netHome": 175,
+   "pick": "Wichita St to win",
+   "buyAt": 74,
+   "rating": "Value",
+   "side": "away",
+   "auto": true
+  },
+  "401925016": {
+   "league": "ncaab",
+   "fairAway": 11.00070972320795,
+   "fairHome": 88.99929027679205,
+   "modelAway": 11.7,
+   "modelHome": 88.3,
+   "netAway": 154,
+   "netHome": 45,
+   "pick": "Skip (heavy favorite, little upside)",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401917566": {
+   "league": "ncaab",
+   "fairAway": 5.9335443037974684,
+   "fairHome": 94.06645569620254,
+   "modelAway": 4.1,
+   "modelHome": 95.9,
+   "netAway": 302,
+   "netHome": 95,
+   "pick": "Skip (heavy favorite, little upside)",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401927391": {
+   "league": "ncaab",
+   "fairAway": 15.69484454157147,
+   "fairHome": 84.30515545842853,
+   "modelAway": 15.8,
+   "modelHome": 84.2,
+   "netAway": 275,
+   "netHome": 121,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401925883": {
+   "league": "ncaab",
+   "fairAway": 10.756302521008402,
+   "fairHome": 89.24369747899159,
+   "modelAway": 9.8,
+   "modelHome": 90.2,
+   "netAway": 124,
+   "netHome": 37,
+   "pick": "Skip (heavy favorite, little upside)",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401873119": {
+   "league": "nfl",
+   "fairAway": 57.07105961189446,
+   "fairHome": 42.928940388105545,
+   "modelAway": 57.6,
+   "modelHome": 42.4,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873110": {
+   "league": "nfl",
+   "fairAway": 39.12993439981586,
+   "fairHome": 60.87006560018414,
+   "modelAway": 40.8,
+   "modelHome": 59.2,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873117": {
+   "league": "nfl",
+   "fairAway": 17.669367350456817,
+   "fairHome": 82.33063264954318,
+   "modelAway": 19.9,
+   "modelHome": 80.1,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873111": {
+   "league": "nfl",
+   "fairAway": 89.07455012853471,
+   "fairHome": 10.925449871465295,
+   "modelAway": 88.5,
+   "modelHome": 11.5,
+   "pick": "Skip (heavy favorite, little upside)",
+   "rating": "Skip",
+   "auto": true
+  },
+  "401873112": {
+   "league": "nfl",
+   "fairAway": 58.46583165682393,
+   "fairHome": 41.53416834317606,
+   "modelAway": 55.2,
+   "modelHome": 44.8,
+   "pick": "Jets to win",
+   "buyAt": 42,
+   "rating": "Lean",
+   "side": "home",
+   "auto": true
+  },
+  "401873114": {
+   "league": "nfl",
+   "fairAway": 41.76257809930944,
+   "fairHome": 58.23742190069056,
+   "modelAway": 40.6,
+   "modelHome": 59.4,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873113": {
+   "league": "nfl",
+   "fairAway": 58.73540887268991,
+   "fairHome": 41.26459112731009,
+   "modelAway": 59.9,
+   "modelHome": 40.1,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873115": {
+   "league": "nfl",
+   "fairAway": 30.99083369707551,
+   "fairHome": 69.00916630292448,
+   "modelAway": 30.0,
+   "modelHome": 70.0,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873116": {
+   "league": "nfl",
+   "fairAway": 44.094313862957094,
+   "fairHome": 55.90568613704292,
+   "modelAway": 39.9,
+   "modelHome": 60.1,
+   "pick": "Ravens to win",
+   "buyAt": 58,
+   "rating": "Value",
+   "side": "home",
+   "auto": true
+  },
+  "401873118": {
+   "league": "nfl",
+   "fairAway": 39.22699740409576,
+   "fairHome": 60.77300259590424,
+   "modelAway": 37.0,
+   "modelHome": 63.0,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873120": {
+   "league": "nfl",
+   "fairAway": 30.42221325803416,
+   "fairHome": 69.57778674196585,
+   "modelAway": 29.5,
+   "modelHome": 70.5,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401873121": {
+   "league": "nfl",
+   "fairAway": 22.404392815053676,
+   "fairHome": 77.59560718494632,
+   "modelAway": 26.6,
+   "modelHome": 73.4,
+   "pick": "Giants to win",
+   "buyAt": 24,
+   "rating": "Value",
+   "side": "away",
+   "auto": true
+  },
+  "401873122": {
+   "league": "nfl",
+   "fairAway": 56.89275974311604,
+   "fairHome": 43.10724025688397,
+   "modelAway": 59.5,
+   "modelHome": 40.5,
+   "pick": "Bills to win",
+   "buyAt": 57,
+   "rating": "Lean",
+   "side": "away",
+   "auto": true
+  },
+  "401873123": {
+   "league": "nfl",
+   "fairAway": 27.618657937806873,
+   "fairHome": 72.38134206219313,
+   "modelAway": 27.6,
+   "modelHome": 72.4,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401862844": {
+   "league": "ncaaf",
+   "fairAway": 57.20596355604638,
+   "fairHome": 42.794036443953615,
+   "modelAway": 57.5,
+   "modelHome": 42.5,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401874421": {
+   "league": "ncaaf",
+   "fairAway": 27.37079375301884,
+   "fairHome": 72.62920624698116,
+   "modelAway": 26.7,
+   "modelHome": 73.3,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401874403": {
+   "league": "ncaaf",
+   "fairAway": 28.644876973925815,
+   "fairHome": 71.35512302607418,
+   "modelAway": null,
+   "modelHome": null,
+   "pick": "Pass (no model read)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401874404": {
+   "league": "ncaaf",
+   "fairAway": 21.809369951534734,
+   "fairHome": 78.19063004846527,
+   "modelAway": null,
+   "modelHome": null,
+   "pick": "Pass (no model read)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401932016": {
+   "league": "ncaaf",
+   "fairAway": 35.527082119976704,
+   "fairHome": 64.47291788002329,
+   "modelAway": null,
+   "modelHome": null,
+   "pick": "Pass (no model read)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401934111": {
+   "league": "ncaaf",
+   "fairAway": 14.593375491973646,
+   "fairHome": 85.40662450802637,
+   "modelAway": 12.1,
+   "modelHome": 87.9,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401934112": {
+   "league": "ncaaf",
+   "fairAway": 20.122333550872074,
+   "fairHome": 79.87766644912793,
+   "modelAway": 18.5,
+   "modelHome": 81.5,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  },
+  "401934114": {
+   "league": "ncaaf",
+   "fairAway": 23.109937273027402,
+   "fairHome": 76.8900627269726,
+   "modelAway": 18.7,
+   "modelHome": 81.3,
+   "pick": "SF Austin to win",
+   "buyAt": 79,
+   "rating": "Value",
+   "side": "home",
+   "auto": true
+  },
+  "401934113": {
+   "league": "ncaaf",
+   "fairAway": 30.92635818958616,
+   "fairHome": 69.07364181041385,
+   "modelAway": 29.0,
+   "modelHome": 71.0,
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
+   "auto": true
+  }
+ },
+ "topPlays": [],
+ "notes": "Dec 11: 4 NHL, 17 NCAAB, NFL Week 15 on Sunday, Army-Navy and FCS playoffs Saturday. Goalies per Edgehalla/FS Roundup as of morning; recheck at 5:30 PM CT."
+}
