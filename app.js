@@ -120,7 +120,7 @@ function banner(){
   if(!p?.generated)msg='The analysis file is missing. Live lines and fair prices still load.';
   else if(p.slateDate!==S.date&&S.date!==today)msg=`Picks cover the ${fmtDay(p.slateDate)} slate. Other dates show live lines and fair prices only.`;
   else if(p.slateDate<today)msg=`Today's analysis hasn't posted yet (last run ${fmtDay(p.slateDate)}). It usually lands by 9:30 AM CT.`;
-  if(S.snapshot)msg=(msg?msg+' ':'')+`Live feed unavailable; showing lines saved ${new Date(S.snapshot).toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'})} CT.`;
+  if(S.snapshot)msg=(msg?msg+' ':'')+`Lines and Kalshi prices as of ${new Date(S.snapshot).toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'})} CT (refreshed every 30 min). Check the price on Kalshi before buying.`;
   if(p?.notes&&p.slateDate===S.date)msg=(msg?msg+' ':'')+p.notes;
   b.hidden=!msg;b.textContent=msg;
 }
