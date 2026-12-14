@@ -64,6 +64,7 @@ function card(g){
   const net=p&&(p.netAway||p.netHome)?`<span>NET <b>${p.netAway??'–'}</b> / <b>${p.netHome??'–'}</b></span>`:'';
   const kal=p&&(p.kalshiAway!=null||p.kalshiHome!=null)?`<span>Kalshi <b>${p.kalshiAway??'–'}¢</b> / <b>${p.kalshiHome??'–'}¢</b></span>`:'';
   const netE=p&&p.netEdge!=null&&p.side?`<span>After fee <b>${p.netEdge>0?'+':''}${p.netEdge} pts</b></span>`:'';
+  const mods=p?.models?Object.entries(p.models).map(([k,v])=>`<span>${esc(k)} <b>${Math.round(v[0])}/${Math.round(v[1])}%</b></span>`).join(''):'';
   const e=edgeOf(g,p);
   let pk='';
   if(p&&p.pick){pk=`<div class="pick"><span class="badge b-${esc(p.rating)}">${esc(p.rating)}</span><span class="pt">${esc(p.pick)}</span>${p.buyAt?`<span class="buy">buy ≤ <b>${p.buyAt}¢</b></span>`:''}</div>`}
@@ -73,7 +74,7 @@ function card(g){
   <div class="meta"><span><span class="lg">${LEAGUES[g.lg].name}</span>${esc(g.note)}</span><span>${status}</span></div>
   <div class="grid"><span></span><span class="gh">${g.state==='pre'?'ML':'Score'}</span><span class="gh">Fair</span><span class="gh">Model</span>
   ${teamRow(g.away,g.am,g.fa,p?.modelAway,true,g)}${teamRow(g.home,g.hm,g.fh,p?.modelHome,false,g)}</div>
-  <div class="lines">${g.spread?`<span>Line <b>${esc(g.spread)}</b></span>`:''}${g.ou?`<span>Total <b>${esc(g.ou)}</b></span>`:''}${e!=null?`<span>Edge <b>${e>0?'+':''}${e.toFixed(1)} pts</b></span>`:''}${netE}${kal}${net}${g.neutral?'<span>Neutral site</span>':''}</div>
+  <div class="lines">${g.spread?`<span>Line <b>${esc(g.spread)}</b></span>`:''}${g.ou?`<span>Total <b>${esc(g.ou)}</b></span>`:''}${e!=null?`<span>Edge <b>${e>0?'+':''}${e.toFixed(1)} pts</b></span>`:''}${netE}${kal}${mods}${net}${g.neutral?'<span>Neutral site</span>':''}</div>
   ${pk}${note}${src?`<div class="src">${src}</div>`:''}</article>`;
 }
 function filterList(list){

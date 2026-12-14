@@ -171,7 +171,9 @@ MONTHS = {m: i for i, m in enumerate(["JAN", "FEB", "MAR", "APR", "MAY", "JUN", 
 
 
 def norm(s):
-    s = (s or "").lower().replace("&", " and ").replace(".", "")
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()
+    s = s.lower().replace("&", " and ").replace(".", "")
     s = re.sub(r"\bst\b", "state", s)
     s = re.sub(r"[^a-z0-9 ]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -246,6 +248,37 @@ def kalshi_for(g, events):
     return None, None, None
 
 
+# ---------------------------------------------------------------- MoneyPuck (NHL)
+def get_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) EdgeBoard/1.0"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def moneypuck_games(day):
+    """MoneyPuck's daily page: win % for each team and confirmed starting goalies. Left team = away."""
+    html = get_text(f"https://moneypuck.com/moneypuck/dates/{day:%Y%m%d}.htm")
+    out = []
+    for row in re.split(r"<tr[ >]", html, flags=re.I)[1:]:
+        teams = re.findall(r'alt="([^"]+)"', row)
+        pcts = [float(x) for x in re.findall(r"<h2>\s*([\d.]+)%\s*</h2>", row, flags=re.I)]
+        if len(teams) < 2 or len(pcts) < 2:
+            continue
+        starters = re.findall(r"Starter:\s*([^<]+)<", row)
+        live = "Chance of Winning" in row  # game already started: these are in-game odds, skip
+        out.append({"away": teams[0], "home": teams[1], "pa": pcts[0], "ph": pcts[1],
+                    "starters": [x.strip() for x in starters], "live": live})
+    return out
+
+
+def moneypuck_for(g, mp):
+    for m in mp:
+        if team_matches(g["away"], m["away"]) and team_matches(g["home"], m["home"]) and not m["live"]:
+            tot = m["pa"] + m["ph"]
+            return m["pa"] / tot * 100, m["ph"] / tot * 100, m["starters"]
+    return None, None, []
+
+
 # ---------------------------------------------------------------- rules
 def team_label(t, lg):
     if lg in ("ncaab", "ncaaf"):
@@ -253,9 +286,13 @@ def team_label(t, lg):
     return t.get("shortDisplayName") or t.get("name")
 
 
-def rate(lg, g, ma, mh, ka, kh, cfg):
+def rate(lg, g, ma, mh, ka, kh, cfg, sources=None, extra_note=None):
     fa, fh = g["fairAway"], g["fairHome"]
     rec = {"league": lg, "fairAway": fa, "fairHome": fh, "modelAway": ma, "modelHome": mh, "auto": True}
+    if sources:
+        rec["models"] = {k: [round(a, 1), round(h, 1)] for k, (a, h) in sources.items()}
+    if extra_note:
+        rec["note"] = extra_note
     if ka is not None:
         rec["kalshiAway"], rec["kalshiHome"] = round(ka), (round(kh) if kh is not None else None)
     if fa is None or fh is None:
@@ -269,7 +306,7 @@ def rate(lg, g, ma, mh, ka, kh, cfg):
         return rec
     w = cfg["model_weight"]
     ba, bh = w * ma + (1 - w) * fa, w * mh + (1 - w) * fh
-    rec.update(modelAway=ba, modelHome=bh, espnAway=ma, espnHome=mh)
+    rec.update(modelAway=ba, modelHome=bh, rawAway=ma, rawHome=mh)
     best = None
     for side, model, raw, fair, k in (("away", ba, ma, fa, ka), ("home", bh, mh, fh, kh)):
         price = k if k is not None and 1 <= k <= 99 else fair
@@ -296,7 +333,7 @@ def rate(lg, g, ma, mh, ka, kh, cfg):
     rating = "Value" if net >= cfg["value_edge"] else "Lean"
     if g.get("bowl") and rating == "Value" and cfg.get("bowl_max_rating") == "Lean":
         rating = "Lean"
-        rec["note"] = "Bowl game: capped at Lean until opt-out news settles."
+        rec["note"] = ((rec.get("note") or "") + " Bowl game: capped at Lean until opt-out news settles.").strip()
     rec.update(pick=f"{team_label(team, lg)} to win", side=side, buyAt=buy, rating=rating)
     return rec
 
@@ -329,19 +366,36 @@ def main():
                 kal = kalshi_markets(L["kalshi"])
             except Exception as e:
                 log(f"  ! kalshi {lg}: {e}")
+        mp = []
+        if lg == "nhl":
+            try:
+                mp = moneypuck_games(day)
+                log(f"  moneypuck: {len(mp)} games")
+            except Exception as e:
+                log(f"  ! moneypuck: {e}")
         n = matched = 0
         for e in evs:
             g = parse_game(e)
             if g["state"] != "pre":
                 continue
             n += 1
-            ma = mh = None
+            sources, note = {}, None
             if g["fairAway"] is not None:
-                ma, mh = espn_model(lg, g)
-                time.sleep(0.15)
+                if lg != "nhl":
+                    a, h = espn_model(lg, g)
+                    time.sleep(0.15)
+                    if a is not None:
+                        sources["ESPN"] = (a, h)
+                else:
+                    a, h, st = moneypuck_for(g, mp)
+                    if a is not None:
+                        sources["MoneyPuck"] = (a, h)
+                        note = ("Starters: " + " vs ".join(st) + " (MoneyPuck)") if len(st) == 2 else "Goalies not confirmed yet; recheck before buying."
+            ma = sum(v[0] for v in sources.values()) / len(sources) if sources else None
+            mh = sum(v[1] for v in sources.values()) / len(sources) if sources else None
             ka, kh, tk = kalshi_for(g, kal) if kal else (None, None, None)
             matched += tk is not None
-            games[g["id"]] = rate(lg, g, ma, mh, ka, kh, cfg)
+            games[g["id"]] = rate(lg, g, ma, mh, ka, kh, cfg, sources, note)
         counts[lg] = n
         log(f"  {lg}: {n} upcoming games, {matched} matched to Kalshi, {len(kal)} Kalshi events open")
 
