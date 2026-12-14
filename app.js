@@ -26,7 +26,8 @@ async function loadLeague(lg){
   const evs={};
   const res=await Promise.allSettled(L.urls(d).map(u=>fetch(u).then(r=>r.json())));
   res.forEach(r=>{if(r.status==='fulfilled')(r.value.events||[]).forEach(e=>evs[e.id]=e)});
-  if(!Object.keys(evs).length){try{const r=await fetch(`./data/espn_${lg}.json?v=`+Date.now());const j=await r.json();(j.events||[]).forEach(e=>evs[e.id]=e);S.snapshot=j.fetched}catch(e){}}
+  const reached=res.some(r=>r.status==='fulfilled'&&r.value&&Array.isArray(r.value.events));
+  if(!reached){try{const r=await fetch(`./data/espn_${lg}.json?v=`+Date.now());const j=await r.json();(j.events||[]).forEach(e=>evs[e.id]=e);S.snapshot=j.fetched}catch(e){}}
   let list=Object.values(evs).map(e=>parse(e,lg));
   if(L.week){const end=addDays(S.date,6);list=list.filter(g=>g.day>=S.date&&g.day<=end)}
   else list=list.filter(g=>g.day===S.date);
