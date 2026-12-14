@@ -69,3 +69,15 @@ h1{font-size:20px;font-weight:700;letter-spacing:-.01em}
 .tabs button.on b{color:var(--value)}
 .count{font-size:11px;font-family:var(--font-num);}
 @media (max-width:380px){.seg button{padding:7px 8px;font-size:13px}.team .rec{display:none}}
+.more{display:block;width:100%;margin-top:10px;padding:8px 0 2px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);text-align:left}
+.more b{color:var(--lean);font-weight:600}
+.detail{margin-top:6px;font-size:13px;line-height:1.45}
+.detail h4{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 6px}
+.dsm{font-size:12.5px;margin-top:6px}
+.dl{display:flex;flex-direction:column;gap:6px}
+.lr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:7px 9px;border-radius:9px;background:var(--surface2)}
+.lr .lp{font-weight:600;flex:1;min-width:120px}.lr .num{font-size:12.5px;color:var(--muted)}.lr .num b{color:var(--text)}
+.lr.lean .num b{color:var(--lean)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two b{display:block;margin-bottom:3px}.num.sm{font-size:12px;text-align:left}
+.st{width:100%;border-collapse:collapse;font-size:12.5px}.st th{font-weight:600;text-align:right;color:var(--muted);padding:3px 0}.st th:first-child{text-align:left}
+.st td{padding:4px 0;border-top:1px solid var(--line)}.st td.num{font-size:12.5px}

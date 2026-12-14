@@ -17,6 +17,7 @@ function imp(m){m=parseFloat(String(m).replace(/even/i,'100'));if(!isFinite(m))r
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 async function loadPicks(){
+  S.details=null;
   try{const r=await fetch('./data/picks.json?v='+Date.now(),{cache:'no-store'});S.picks=await r.json()}catch(e){S.picks={games:{}}}
   const g=S.picks.generated;
   document.getElementById('stamp').textContent=g?('Analysis '+new Date(g).toLocaleString('en-US',{timeZone:TZ,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' CT'):'No analysis file yet';
@@ -70,13 +71,39 @@ function card(g){
   if(p&&p.pick){pk=`<div class="pick"><span class="badge b-${esc(p.rating)}">${esc(p.rating)}</span><span class="pt">${esc(p.pick)}</span>${p.buyAt?`<span class="buy">buy ≤ <b>${p.buyAt}¢</b></span>`:''}</div>`}
   const note=p?.note?`<p class="note">${esc(p.note)}</p>`:'';
   const src=[...(p?.sources||[]),...(g.link?[['ESPN game page',g.link]]:[])].map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('');
-  return `<article class="card ${cls}">
+  return `<article class="card ${cls}" data-id="${esc(g.id)}">
   <div class="meta"><span><span class="lg">${LEAGUES[g.lg].name}</span>${esc(g.note)}</span><span>${status}</span></div>
   <div class="grid"><span></span><span class="gh">${g.state==='pre'?'ML':'Score'}</span><span class="gh">Fair</span><span class="gh">Model</span>
   ${teamRow(g.away,g.am,g.fa,p?.modelAway,true,g)}${teamRow(g.home,g.hm,g.fh,p?.modelHome,false,g)}</div>
   <div class="lines">${g.spread?`<span>Line <b>${esc(g.spread)}</b></span>`:''}${g.ou?`<span>Total <b>${esc(g.ou)}</b></span>`:''}${e!=null?`<span>Edge <b>${e>0?'+':''}${e.toFixed(1)} pts</b></span>`:''}${netE}${kal}${mods}${net}${g.neutral?'<span>Neutral site</span>':''}</div>
-  ${pk}${note}${src?`<div class="src">${src}</div>`:''}</article>`;
+  ${pk}${note}${src?`<div class="src">${src}</div>`:''}<button class="more" aria-expanded="false">Details${p?.sideLeans?` · <b>${p.sideLeans} spread/total lean${p.sideLeans>1?'s':''}</b>`:''} ▾</button><div class="detail" hidden></div></article>`;
 }
+async function loadDetails(){
+  if(S.details)return S.details;
+  try{const r=await fetch('./data/details.json?v='+Date.now(),{cache:'no-store'});S.details=(await r.json()).games||{}}catch(e){S.details={}}
+  return S.details;
+}
+function detailHTML(d,g){
+  if(!d)return '<p class="muted dsm">No details for this game yet (it may have started or have no lines).</p>';
+  const A=esc(g.away.name),H=esc(g.home.name);let h='';
+  if(d.leans?.length){
+    h+=`<h4>Spread &amp; total</h4><div class="dl">`+d.leans.map(r=>`<div class="lr ${r.rating==='Lean'?'lean':''}"><span class="badge b-${esc(r.rating)}">${esc(r.rating)}</span><span class="lp">${esc(r.pick)}</span><span class="num">fair ${Math.round(r.fair)}¢ · ${esc(r.src)} ${r.price}¢ · <b>${r.edge>0?'+':''}${r.edge}</b>${r.buyAt&&r.rating==='Lean'?` · buy ≤ ${r.buyAt}¢`:''}</span></div>`).join('')+`</div><p class="muted dsm">${esc(d.leans[0].line)}. Pinnacle pulled once a day at 8 AM; edges are after Kalshi's fee.</p>`;
+  } else if(!d.pinnacle) h+='<p class="muted dsm">No Pinnacle line for this game, so no spread/total lean.</p>';
+  if(d.injuries){h+=`<h4>Injuries</h4><div class="two"><div><b>${A}</b>${(d.injuries.away||['None listed']).map(x=>`<div>${esc(x)}</div>`).join('')}</div><div><b>${H}</b>${(d.injuries.home||['None listed']).map(x=>`<div>${esc(x)}</div>`).join('')}</div></div>`}
+  if(d.last5){h+=`<h4>Last 5</h4><div class="two"><div><b>${A}</b>${(d.last5.away||[]).map(x=>`<div class="num sm">${esc(x)}</div>`).join('')}</div><div><b>${H}</b>${(d.last5.home||[]).map(x=>`<div class="num sm">${esc(x)}</div>`).join('')}</div></div>`}
+  if(d.series?.length)h+=`<h4>Season series</h4><p class="dsm">${d.series.map(esc).join(' · ')}</p>`;
+  if(d.stats?.length)h+=`<h4>Team stats</h4><table class="st"><tr><th></th><th>${A}</th><th>${H}</th></tr>${d.stats.map(([k,a,b])=>`<tr><td>${esc(k)}</td><td class="num">${esc(a)}</td><td class="num">${esc(b)}</td></tr>`).join('')}</table>`;
+  return h||'<p class="muted dsm">ESPN has no extra details for this game.</p>';
+}
+document.getElementById('list').addEventListener('click',async e=>{
+  const b=e.target.closest('button.more');if(!b)return;
+  const card=b.closest('.card'),box=card.querySelector('.detail');
+  if(!box.hidden){box.hidden=true;b.setAttribute('aria-expanded','false');return}
+  box.hidden=false;b.setAttribute('aria-expanded','true');box.innerHTML='<p class="muted dsm">Loading…</p>';
+  const d=(await loadDetails())[card.dataset.id];
+  const g=S.lastList?.find(x=>x.id===card.dataset.id)||{away:{name:'Away'},home:{name:'Home'}};
+  box.innerHTML=detailHTML(d,g);
+});
 function filterList(list){
   const q=S.q.trim().toLowerCase();
   return list.filter(g=>{
@@ -97,6 +124,7 @@ async function render(){
   el.innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>';
   const lgs=S.league==='top'?Object.keys(LEAGUES):[S.league];
   const all=(await Promise.all(lgs.map(l=>loadLeague(l).catch(()=>[])))).flat();
+  S.lastList=all;
   let list=filterList(all);
   if(S.league==='top'){
     if(S.filter==='plays'){

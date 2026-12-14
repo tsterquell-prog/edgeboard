@@ -47,7 +47,8 @@ DEFAULT_CONFIG = {
     "skip_favorite_at": 88,  # skip games where either side's fair price is this high or higher
     "kalshi_fee_coef": 0.07, # Kalshi taker fee = coef * P * (1-P) per $1 contract
     "use_kalshi": True,
-    "pinnacle_hours": [8, 17],  # CT hours to pull Pinnacle (each pull = 4 of your 500 free monthly requests)
+    "pinnacle_hours": [8, 17],
+    "pinnacle_veto": True,      # no play unless Pinnacle also beats the Kalshi price after fee  # CT hours to pull Pinnacle (each pull = 4 of your 500 free monthly requests)
 }
 
 LOG = []
@@ -144,27 +145,87 @@ def parse_game(e):
     }
 
 
-def espn_model(lg, g):
-    """ESPN Analytics pregame projection (FPI for football, BPI for college hoops)."""
+def espn_summary(lg, g):
     try:
-        j = get_json(f"{ESPN}{LEAGUES[lg]['path']}/summary?event={g['id']}")
+        return get_json(f"{ESPN}{LEAGUES[lg]['path']}/summary?event={g['id']}")
     except Exception as e:
         log(f"  ! summary {g['id']}: {e}")
-        return None, None
-    p = j.get("predictor") or {}
+        return {}
+
+
+def espn_model(j, g):
+    """ESPN Analytics pregame projection (FPI for football, BPI for college hoops)."""
+    p = (j or {}).get("predictor") or {}
     h, a = p.get("homeTeam") or {}, p.get("awayTeam") or {}
     hp, ap = num(h.get("gameProjection")), num(a.get("gameProjection"))
     if hp is None and ap is None:
         return None, None
-    # make sure ESPN didn't label them the other way round
     if str(h.get("id", g["home"]["id"])) == str(g["away"]["id"]):
         hp, ap = ap, hp
     if hp is None:
         hp = 100 - ap
     if ap is None:
         ap = 100 - hp
-    tot = hp + ap  # strip tie probability if any
+    tot = hp + ap
     return ap / tot * 100, hp / tot * 100
+
+
+def espn_details(j, g):
+    """Injuries, last five, season series and team stat comparison from the ESPN summary."""
+    out = {}
+    abbr = {str(g["away"]["id"]): "away", str(g["home"]["id"]): "home"}
+    try:
+        inj = {}
+        for t in j.get("injuries") or []:
+            side = abbr.get(str((t.get("team") or {}).get("id")))
+            if not side:
+                continue
+            rows = []
+            for i in t.get("injuries") or []:
+                ath = i.get("athlete") or {}
+                st = i.get("status") or ((i.get("type") or {}).get("description")) or ""
+                if str(st).lower() in ("active",):
+                    continue
+                pos = ((ath.get("position") or {}).get("abbreviation")) or ""
+                rows.append(f"{ath.get('displayName', '?')}{' ' + pos if pos else ''}: {st}")
+            inj[side] = rows[:8]
+        if inj:
+            out["injuries"] = inj
+    except Exception:
+        pass
+    try:
+        l5 = {}
+        for t in j.get("lastFiveGames") or []:
+            side = abbr.get(str((t.get("team") or {}).get("id")))
+            if not side:
+                continue
+            rows = []
+            for e in t.get("events") or []:
+                opp = (e.get("opponent") or {}).get("abbreviation", "")
+                rows.append(f"{e.get('gameResult', '')} {e.get('score', '')} {e.get('atVs', 'vs')} {opp}".strip())
+            l5[side] = rows[:5]
+        if l5:
+            out["last5"] = l5
+    except Exception:
+        pass
+    try:
+        ss = j.get("seasonseries") or []
+        if ss:
+            out["series"] = [x.get("summary") or x.get("description") for x in ss if x.get("summary") or x.get("description")][:2]
+    except Exception:
+        pass
+    try:
+        stats = {}
+        for t in (j.get("boxscore") or {}).get("teams") or []:
+            side = abbr.get(str((t.get("team") or {}).get("id")))
+            if side:
+                stats[side] = {s.get("label") or s.get("name"): s.get("displayValue") for s in t.get("statistics") or [] if s.get("displayValue") not in (None, "")}
+        if stats.get("away") and stats.get("home"):
+            keys = [k for k in stats["away"] if k in stats["home"]][:10]
+            out["stats"] = [[k, stats["away"][k], stats["home"][k]] for k in keys]
+    except Exception:
+        pass
+    return out
 
 
 # ---------------------------------------------------------------- Kalshi
@@ -301,7 +362,7 @@ def pinnacle_all(now, cfg):
         return cache.get("data", {})
     data = {}
     for lg, sport in ODDS_SPORT.items():
-        q = urllib.parse.urlencode({"apiKey": key, "bookmakers": "pinnacle", "markets": "h2h", "oddsFormat": "american"})
+        q = urllib.parse.urlencode({"apiKey": key, "bookmakers": "pinnacle", "markets": "h2h,spreads,totals", "oddsFormat": "american"})
         try:
             data[lg] = get_json(f"https://api.the-odds-api.com/v4/sports/{sport}/odds?{q}", tries=1)
         except Exception as e:
@@ -312,29 +373,205 @@ def pinnacle_all(now, cfg):
     return data or cache.get("data", {})
 
 
-def pinnacle_for(g, events):
+def pinnacle_event(g, events):
     gt = dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00"))
     for ev in events or []:
         try:
             et = dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
         except Exception:
             continue
-        if abs((et - gt).total_seconds()) > 12 * 3600:
-            continue
-        if not (team_matches(g["away"], ev.get("away_team")) and team_matches(g["home"], ev.get("home_team"))):
-            continue
-        for bk in ev.get("bookmakers", []):
-            for mk in bk.get("markets", []):
-                if mk.get("key") != "h2h":
-                    continue
-                px = {o["name"]: implied(o["price"]) for o in mk.get("outcomes", [])}
+        if abs((et - gt).total_seconds()) <= 12 * 3600 and team_matches(g["away"], ev.get("away_team")) \
+                and team_matches(g["home"], ev.get("home_team")):
+            return ev
+    return None
+
+
+def pinnacle_markets(ev):
+    """No-vig Pinnacle numbers: ml (away%, home%), spread (home line, away cover%, home cover%), total (line, over%, under%)."""
+    out = {}
+    if not ev:
+        return out
+    for bk in ev.get("bookmakers", []):
+        for mk in bk.get("markets", []):
+            oc = mk.get("outcomes", [])
+            if mk.get("key") == "h2h":
+                px = {o["name"]: implied(o["price"]) for o in oc}
                 ia, ih = px.get(ev["away_team"]), px.get(ev["home_team"])
                 if ia and ih:
-                    return ia / (ia + ih) * 100, ih / (ia + ih) * 100
-    return None, None
+                    out["ml"] = (ia / (ia + ih) * 100, ih / (ia + ih) * 100)
+            elif mk.get("key") == "spreads":
+                d = {o["name"]: o for o in oc}
+                a, h = d.get(ev["away_team"]), d.get(ev["home_team"])
+                if a and h and h.get("point") is not None:
+                    ia, ih = implied(a["price"]), implied(h["price"])
+                    if ia and ih:
+                        out["spread"] = (float(h["point"]), ia / (ia + ih) * 100, ih / (ia + ih) * 100)
+            elif mk.get("key") == "totals":
+                d = {o["name"].lower(): o for o in oc}
+                o_, u_ = d.get("over"), d.get("under")
+                if o_ and u_ and o_.get("point") is not None:
+                    io, iu = implied(o_["price"]), implied(u_["price"])
+                    if io and iu:
+                        out["total"] = (float(o_["point"]), io / (io + iu) * 100, iu / (io + iu) * 100)
+    return out
 
 
-# ---------------------------------------------------------------- rules
+def pinnacle_for(g, events):
+    return pinnacle_markets(pinnacle_event(g, events)).get("ml", (None, None))
+
+
+# ---------------------------------------------------------------- spreads & totals
+SD = {"nfl": (13.5, 13.5), "ncaaf": (16.0, 16.0), "ncaab": (11.0, 11.0), "nhl": (2.3, 2.2)}  # (margin, total)
+
+
+def ncdf(x):
+    return 0.5 * (1 + math.erf(x / math.sqrt(2)))
+
+
+def shift_prob(p_at_line, line, strike, sd):
+    """Move a probability of 'more than line' to 'more than strike' with a normal approximation."""
+    p = min(max(p_at_line / 100, 0.01), 0.99)
+    lo, hi = -10.0, 10.0
+    for _ in range(60):  # z such that 1-ncdf(z) = p
+        mid = (lo + hi) / 2
+        if 1 - ncdf(mid) > p:
+            lo = mid
+        else:
+            hi = mid
+    mean = line - lo * sd  # P(X > line) = p  ->  (line - mean)/sd = z
+    return (1 - ncdf((strike - mean) / sd)) * 100
+
+
+def kalshi_series(lg, kind):
+    base = LEAGUES[lg]["kalshi"].replace("GAME", "")
+    return f"{base}{kind}"
+
+
+def kalshi_lines(g, events):
+    """Kalshi markets for this game in a spread or total series: list of (team_or_None, strike, yes_ask, no_ask, ticker)."""
+    gd = dt.datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York")).date()
+    keys_a, keys_h = team_keys(g["away"]), team_keys(g["home"])
+    out = []
+    for tk, mkts in events.items():
+        d = ticker_date(tk)
+        if d and abs((d - gd).days) > 1:
+            continue
+        title = norm(" ".join(filter(None, [mkts[0].get("title"), mkts[0].get("event_title")])))
+        has_a = any(k and k in title for k in keys_a if len(k) > 3)
+        has_h = any(k and k in title for k in keys_h if len(k) > 3)
+        if not (has_a and has_h):
+            # fall back to the market labels
+            labels = " ".join(norm(m.get("yes_sub_title") or "") for m in mkts)
+            has_a = has_a or any(k in labels for k in keys_a if len(k) > 3)
+            has_h = has_h or any(k in labels for k in keys_h if len(k) > 3)
+        if not (has_a and has_h):
+            continue
+        for m in mkts:
+            strike = num(m.get("floor_strike"))
+            if strike is None:
+                mm = re.search(r"(\d+(?:\.\d+)?)", m.get("yes_sub_title") or m.get("subtitle") or "")
+                strike = float(mm.group(1)) if mm else None
+            if strike is None:
+                continue
+            lab = m.get("yes_sub_title") or m.get("title") or ""
+            team = "away" if team_matches(g["away"], re.sub(r"\s*(wins by|by|over)\b.*$", "", lab, flags=re.I)) else \
+                   "home" if team_matches(g["home"], re.sub(r"\s*(wins by|by|over)\b.*$", "", lab, flags=re.I)) else None
+            out.append((team, strike, ask_cents(m), ask_cents(m, "no"), m.get("ticker")))
+    return out
+
+
+def lean_rows(lg, g, pm, dk, ksp, ktot, cfg):
+    """Spread and total leans: Pinnacle no-vig probability vs Kalshi ask (or DraftKings price if no Kalshi market)."""
+    rows, coef = [], cfg["kalshi_fee_coef"]
+    sd_m, sd_t = SD[lg]
+
+    def add(market, pick, fair, price, src, line_note):
+        if fair is None or price is None:
+            return
+        fee = fee_cents(price, coef) if src == "Kalshi" else 0
+        edge = fair - price - fee
+        buy = None
+        for c in range(99, 0, -1):
+            if fair - c - (fee_cents(c, coef) if src == "Kalshi" else 0) >= cfg["lean_edge"]:
+                buy = c
+                break
+        rows.append({"market": market, "pick": pick, "fair": round(fair, 1), "price": round(price), "src": src,
+                     "edge": round(edge, 1), "buyAt": buy if src == "Kalshi" else None,
+                     "rating": "Lean" if edge >= cfg["lean_edge"] else "Pass", "line": line_note})
+
+    an, hn = team_label(g["away"], lg), team_label(g["home"], lg)
+    if "total" in pm:
+        line, po, pu = pm["total"]
+        note = f"Pinnacle total {line:g}: Over {po:.0f}% / Under {pu:.0f}%"
+        used = False
+        for team, strike, ya, na, tk in ktot:
+            if abs(strike - line) > 3:
+                continue
+            p_over = shift_prob(po, line, strike, sd_t)
+            add("Total", f"Over {strike:g}", p_over, ya, "Kalshi", note)
+            add("Total", f"Under {strike:g}", 100 - p_over, na, "Kalshi", note)
+            used = True
+        if not used and dk.get("total"):
+            dl, do, du = dk["total"]
+            p_over = shift_prob(po, line, dl, sd_t)
+            add("Total", f"Over {dl:g} (DraftKings)", p_over, do, "DraftKings", note)
+            add("Total", f"Under {dl:g} (DraftKings)", 100 - p_over, du, "DraftKings", note)
+    if "spread" in pm:
+        hline, pa, ph = pm["spread"]  # home line, e.g. -3.5 means home favored by 3.5
+        note = f"Pinnacle spread {hn} {hline:+g}: {an} {pa:.0f}% / {hn} {ph:.0f}%"
+        used = False
+        for team, strike, ya, na, tk in ksp:
+            if team is None:
+                continue
+            # Kalshi: YES = team wins by more than strike. P(home margin > s) from Pinnacle home cover at -hline.
+            if team == "home":
+                p_yes = shift_prob(ph, -hline, strike, sd_m)
+                nm = hn
+            else:
+                p_yes = shift_prob(pa, hline, strike, sd_m)
+                nm = an
+            if abs(strike - (-hline if team == "home" else hline)) > 7:
+                continue
+            add("Spread", f"{nm} by {strike:g}+", p_yes, ya, "Kalshi", note)
+            add("Spread", f"{nm} NOT by {strike:g}+", 100 - p_yes, na, "Kalshi", note)
+            used = True
+        if not used and dk.get("spread"):
+            dhl, dpa, dph = dk["spread"]
+            p_h = shift_prob(ph, -hline, -dhl, sd_m)
+            add("Spread", f"{hn} {dhl:+g} (DraftKings)", p_h, dph, "DraftKings", note)
+            add("Spread", f"{an} {-dhl:+g} (DraftKings)", 100 - p_h, dpa, "DraftKings", note)
+    rows = [r for r in rows if r["edge"] > -50]
+    best = {}
+    for r in rows:  # keep the best row per market+side direction
+        k = (r["market"], re.sub(r"[\d.+-]+", "", r["pick"]).strip())
+        if k not in best or r["edge"] > best[k]["edge"]:
+            best[k] = r
+    return sorted(best.values(), key=lambda r: -r["edge"])
+
+
+def dk_lines(e):
+    """DraftKings spread/total prices from the ESPN scoreboard, as implied cents (with vig)."""
+    out = {}
+    try:
+        o = (e["competitions"][0].get("odds") or [{}])[0]
+        ps = o.get("pointSpread") or {}
+        hl = num(((ps.get("home") or {}).get("close") or {}).get("line"))
+        ho = implied(((ps.get("home") or {}).get("close") or {}).get("odds"))
+        ao = implied(((ps.get("away") or {}).get("close") or {}).get("odds"))
+        if hl is not None and ho and ao:
+            out["spread"] = (hl, ao * 100, ho * 100)
+        tt = o.get("total") or {}
+        ov, un = (tt.get("over") or {}).get("close") or {}, (tt.get("under") or {}).get("close") or {}
+        line = num(re.sub(r"[ou]", "", str(ov.get("line") or ""))) or num(o.get("overUnder"))
+        io, iu = implied(ov.get("odds")), implied(un.get("odds"))
+        if line is not None and io and iu:
+            out["total"] = (line, io * 100, iu * 100)
+    except Exception:
+        pass
+    return out
+
+
+# ---------------------------------------------------------------- rules# ---------------------------------------------------------------- rules
 def team_label(t, lg):
     if lg in ("ncaab", "ncaaf"):
         return t.get("shortDisplayName") or t.get("location")
@@ -380,6 +617,12 @@ def rate(lg, g, ma, mh, ka, kh, cfg, sources=None, extra_note=None):
     if net < cfg["lean_edge"]:
         rec.update(pick="Pass (priced fairly)", rating="Pass")
         return rec
+    if sources and "Pinnacle" in sources and cfg.get("pinnacle_veto", True):
+        pin = sources["Pinnacle"][0 if side == "away" else 1]
+        if pin - price - fee_cents(price, cfg["kalshi_fee_coef"]) < 0:
+            rec.update(pick="Pass (Pinnacle says Kalshi is priced right)", rating="Pass",
+                       note=f"Model likes {team_label(team, lg)}, but Pinnacle has them at {pin:.0f}% vs Kalshi {price:.0f}¢. The sharp market disagrees with the model.")
+            return rec
     buy = None
     for c in range(99, 0, -1):
         if model - c - fee_cents(c, cfg["kalshi_fee_coef"]) >= cfg["buy_margin"]:
@@ -411,17 +654,23 @@ def main():
 
     games, counts, fetched = {}, {}, dt.datetime.now(TZ).isoformat(timespec="minutes")
     pin = pinnacle_all(dt.datetime.now(TZ), cfg)
+    details = {}
     for lg, L in LEAGUES.items():
         evs = load_board(lg, day)
         if evs:
             with open(os.path.join(DATA, f"espn_{lg}.json"), "w") as f:
                 json.dump({"fetched": fetched, "events": evs}, f)
-        kal = {}
+        kal, ksp_ev, ktot_ev = {}, {}, {}
         if cfg["use_kalshi"]:
             try:
                 kal = kalshi_markets(L["kalshi"])
             except Exception as e:
                 log(f"  ! kalshi {lg}: {e}")
+            for kind, store in (("SPREAD", ksp_ev), ("TOTAL", ktot_ev)):
+                try:
+                    store.update(kalshi_markets(kalshi_series(lg, kind)))
+                except Exception as e:
+                    log(f"  ! kalshi {lg} {kind.lower()}: {e}")
         mp = []
         if lg == "nhl":
             try:
@@ -429,17 +678,18 @@ def main():
                 log(f"  moneypuck: {len(mp)} games")
             except Exception as e:
                 log(f"  ! moneypuck: {e}")
-        n = matched = 0
+        n = matched = leans = 0
         for e in evs:
             g = parse_game(e)
             if g["state"] != "pre":
                 continue
             n += 1
             sources, note = {}, None
+            summ = espn_summary(lg, g)
+            time.sleep(0.15)
             if g["fairAway"] is not None:
                 if lg != "nhl":
-                    a, h = espn_model(lg, g)
-                    time.sleep(0.15)
+                    a, h = espn_model(summ, g)
                     if a is not None:
                         sources["ESPN"] = (a, h)
                 else:
@@ -447,16 +697,26 @@ def main():
                     if a is not None:
                         sources["MoneyPuck"] = (a, h)
                         note = ("Starters: " + " vs ".join(st) + " (MoneyPuck)") if len(st) == 2 else "Goalies not confirmed yet; recheck before buying."
-                a, h = pinnacle_for(g, pin.get(lg))
-                if a is not None:
-                    sources["Pinnacle"] = (a, h)
+            pm = pinnacle_markets(pinnacle_event(g, pin.get(lg)))
+            if g["fairAway"] is not None and "ml" in pm:
+                sources["Pinnacle"] = pm["ml"]
             ma = sum(v[0] for v in sources.values()) / len(sources) if sources else None
             mh = sum(v[1] for v in sources.values()) / len(sources) if sources else None
             ka, kh, tk = kalshi_for(g, kal) if kal else (None, None, None)
             matched += tk is not None
             games[g["id"]] = rate(lg, g, ma, mh, ka, kh, cfg, sources, note)
+            det = espn_details(summ, g)
+            rows = lean_rows(lg, g, pm, dk_lines(e), kalshi_lines(g, ksp_ev), kalshi_lines(g, ktot_ev), cfg) if pm else []
+            if rows:
+                det["leans"] = rows
+                leans += sum(r["rating"] == "Lean" for r in rows)
+                games[g["id"]]["sideLeans"] = sum(r["rating"] == "Lean" for r in rows)
+            if pm:
+                det["pinnacle"] = {k: [round(x, 1) for x in v] for k, v in pm.items()}
+            details[g["id"]] = det
         counts[lg] = n
-        log(f"  {lg}: {n} upcoming games, {matched} matched to Kalshi, {len(kal)} Kalshi events open")
+        log(f"  {lg}: {n} upcoming games, {matched} matched to Kalshi, {len(kal)} Kalshi events open, "
+            f"{len(ksp_ev)}/{len(ktot_ev)} spread/total events, {leans} spread/total leans")
 
     # manual overrides win (goalies, injuries, your own read)
     for gid, o in (ov.get("games") or {}).items():
@@ -475,6 +735,8 @@ def main():
     }
     with open(os.path.join(DATA, "picks.json"), "w") as f:
         json.dump(out, f, indent=1)
+    with open(os.path.join(DATA, "details.json"), "w") as f:
+        json.dump({"generated": fetched, "games": details}, f)
     log(summary)
 
 
