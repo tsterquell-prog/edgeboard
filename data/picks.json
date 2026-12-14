@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T13:58-06:00",
+ "generated": "2026-12-14T14:00-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401873123": {
@@ -241,7 +241,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 28,
-   "kalshiHome": 77,
+   "kalshiHome": 78,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -537,25 +537,20 @@
    "league": "nhl",
    "fairAway": 52.60865852617197,
    "fairHome": 47.39134147382802,
-   "modelAway": 53.5598683225157,
-   "modelHome": 46.44013167748429,
+   "modelAway": 52.615407381945424,
+   "modelHome": 47.38459261805457,
    "auto": true,
    "models": {
-    "MoneyPuck": [
-     56.4,
-     43.6
-    ],
     "Pinnacle": [
      52.6,
      47.4
     ]
    },
-   "note": "Starters: Schmid vs Woll (MoneyPuck)",
    "kalshiAway": 53,
    "kalshiHome": 47,
-   "rawAway": 54.51107811885943,
-   "rawHome": 45.48892188114056,
-   "netEdge": -1.2,
+   "rawAway": 52.622156237718876,
+   "rawHome": 47.377843762281124,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -564,25 +559,20 @@
    "league": "nhl",
    "fairAway": 48.91657638136511,
    "fairHome": 51.08342361863488,
-   "modelAway": 48.523592899823825,
-   "modelHome": 51.47640710017617,
+   "modelAway": 48.93889760896511,
+   "modelHome": 51.06110239103489,
    "auto": true,
    "models": {
-    "MoneyPuck": [
-     47.3,
-     52.7
-    ],
     "Pinnacle": [
      49.0,
      51.0
     ]
    },
-   "note": "Starters: Levi vs Dobes (MoneyPuck)",
-   "kalshiAway": 49,
+   "kalshiAway": 50,
    "kalshiHome": 52,
-   "rawAway": 48.130609418282546,
-   "rawHome": 51.869390581717454,
-   "netEdge": -2.2,
+   "rawAway": 48.9612188365651,
+   "rawHome": 51.03878116343491,
+   "netEdge": -2.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -591,25 +581,20 @@
    "league": "nhl",
    "fairAway": 41.70073589533933,
    "fairHome": 58.299264104660665,
-   "modelAway": 40.91508671592469,
-   "modelHome": 59.0849132840753,
+   "modelAway": 41.62980548417971,
+   "modelHome": 58.37019451582027,
    "auto": true,
    "models": {
-    "MoneyPuck": [
-     38.7,
-     61.3
-    ],
     "Pinnacle": [
      41.6,
      58.4
     ]
    },
-   "note": "Starters: Vejmelka vs Wedgewood (MoneyPuck)",
    "kalshiAway": 42,
    "kalshiHome": 59,
-   "rawAway": 40.12943753651005,
-   "rawHome": 59.87056246348994,
-   "netEdge": -1.6,
+   "rawAway": 41.558875073020104,
+   "rawHome": 58.44112492697988,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -618,24 +603,19 @@
    "league": "nhl",
    "fairAway": 34.252477380439466,
    "fairHome": 65.74752261956054,
-   "modelAway": 34.88711064277848,
-   "modelHome": 65.11288935722152,
+   "modelAway": 34.14798259533724,
+   "modelHome": 65.85201740466276,
    "auto": true,
    "models": {
-    "MoneyPuck": [
-     37.0,
-     63.0
-    ],
     "Pinnacle": [
      34.0,
      66.0
     ]
    },
-   "note": "Starters: Lankinen vs Askarov (MoneyPuck)",
    "kalshiAway": 35,
    "kalshiHome": 66,
-   "rawAway": 35.5217439051175,
-   "rawHome": 64.47825609488248,
+   "rawAway": 34.04348781023501,
+   "rawHome": 65.95651218976498,
    "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
