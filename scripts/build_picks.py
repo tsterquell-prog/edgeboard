@@ -38,9 +38,12 @@ LEAGUES = {
 }
 
 DEFAULT_CONFIG = {
-    "lean_edge": 2.5,        # model minus price, in points, after Kalshi fee
-    "value_edge": 4.0,
-    "buy_margin": 2.0,       # buyAt = highest price that still leaves this many points after fee
+    "model_weight": 0.5,     # blended model = weight*ESPN + (1-weight)*market fair price
+    "lean_edge": 1.0,        # blended model minus Kalshi price, in points, after Kalshi fee
+    "value_edge": 2.0,
+    "max_raw_edge": 10,      # ESPN this far off the market = stale model or news; flag "Check", don't play
+    "bowl_max_rating": "Lean",  # bowl games capped at Lean (opt-outs, coaching changes)
+    "buy_margin": 1.0,       # buyAt = highest price that still leaves this many points after fee
     "skip_favorite_at": 88,  # skip games where either side's fair price is this high or higher
     "kalshi_fee_coef": 0.07, # Kalshi taker fee = coef * P * (1-P) per $1 contract
     "use_kalshi": True,
@@ -136,6 +139,7 @@ def parse_game(e):
         "id": e["id"], "date": e["date"], "state": st.get("state"),
         "away": cs["away"]["team"], "home": cs["home"]["team"],
         "fairAway": fa, "fairHome": fh,
+        "bowl": (c.get("type") or {}).get("abbreviation") == "Bowl Game",
     }
 
 
@@ -263,15 +267,24 @@ def rate(lg, g, ma, mh, ka, kh, cfg):
     if ma is None:
         rec.update(pick="Pass (no model read)", rating="Pass")
         return rec
+    w = cfg["model_weight"]
+    ba, bh = w * ma + (1 - w) * fa, w * mh + (1 - w) * fh
+    rec.update(modelAway=ba, modelHome=bh, espnAway=ma, espnHome=mh)
     best = None
-    for side, model, fair, k in (("away", ma, fa, ka), ("home", mh, fh, kh)):
+    for side, model, raw, fair, k in (("away", ba, ma, fa, ka), ("home", bh, mh, fh, kh)):
         price = k if k is not None and 1 <= k <= 99 else fair
         net = model - price - fee_cents(price, cfg["kalshi_fee_coef"])
         if best is None or net > best[1]:
-            best = (side, net, model, price, k is not None)
-    side, net, model, price, live = best
+            best = (side, net, model, price, k is not None, raw - price)
+    side, net, model, price, live, raw_edge = best
     rec["netEdge"] = round(net, 1)
     rec["priceSource"] = "Kalshi ask" if live else "fair (no Kalshi market found)"
+    team = g[side]
+    if raw_edge > cfg["max_raw_edge"]:
+        rec.update(pick=f"Check news: ESPN is {raw_edge:.0f} pts above market on {team_label(team, lg)}",
+                   rating="Check", side=side,
+                   note="A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.")
+        return rec
     if net < cfg["lean_edge"]:
         rec.update(pick="Pass (priced fairly)", rating="Pass")
         return rec
@@ -280,9 +293,11 @@ def rate(lg, g, ma, mh, ka, kh, cfg):
         if model - c - fee_cents(c, cfg["kalshi_fee_coef"]) >= cfg["buy_margin"]:
             buy = c
             break
-    team = g[side]
-    rec.update(pick=f"{team_label(team, lg)} to win", side=side, buyAt=buy,
-               rating="Value" if net >= cfg["value_edge"] else "Lean")
+    rating = "Value" if net >= cfg["value_edge"] else "Lean"
+    if g.get("bowl") and rating == "Value" and cfg.get("bowl_max_rating") == "Lean":
+        rating = "Lean"
+        rec["note"] = "Bowl game: capped at Lean until opt-out news settles."
+    rec.update(pick=f"{team_label(team, lg)} to win", side=side, buyAt=buy, rating=rating)
     return rec
 
 

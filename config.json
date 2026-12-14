@@ -1,7 +1,10 @@
 {
- "lean_edge": 2.5,
- "value_edge": 4.0,
- "buy_margin": 2.0,
+ "model_weight": 0.5,
+ "lean_edge": 1.0,
+ "value_edge": 2.0,
+ "max_raw_edge": 10,
+ "bowl_max_rating": "Lean",
+ "buy_margin": 1.0,
  "skip_favorite_at": 88,
  "kalshi_fee_coef": 0.07,
  "use_kalshi": true
