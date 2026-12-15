@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T12:30-06:00",
+ "generated": "2026-12-15T13:00-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401874403": {
@@ -219,8 +219,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 28,
-   "kalshiHome": 74,
+   "kalshiAway": 21,
+   "kalshiHome": 80,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -331,10 +331,10 @@
   },
   "401924885": {
    "league": "ncaab",
-   "fairAway": 71.53019755000327,
-   "fairHome": 28.469802449996738,
-   "modelAway": 65.97442654816534,
-   "modelHome": 34.02557345183466,
+   "fairAway": 72.35598964877845,
+   "fairHome": 27.64401035122157,
+   "modelAway": 66.38732259755292,
+   "modelHome": 33.612677402447076,
    "auto": true,
    "models": {
     "ESPN": [
@@ -346,17 +346,17 @@
      29.3
     ]
    },
-   "kalshiAway": 74,
+   "kalshiAway": 73,
    "kalshiHome": 28,
    "rawAway": 60.418655546327415,
    "rawHome": 39.581344453672585,
-   "netEdge": 4.6,
+   "netEdge": 4.2,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 12 pts above market on Monmouth",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401920968": {
    "league": "ncaab",
@@ -398,8 +398,8 @@
      93.9
     ]
    },
-   "kalshiAway": 36,
-   "kalshiHome": 66,
+   "kalshiAway": 37,
+   "kalshiHome": 67,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -476,11 +476,11 @@
      74.4
     ]
    },
-   "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiAway": 23,
+   "kalshiHome": 78,
    "rawAway": 24.55899138675568,
    "rawHome": 75.44100861324432,
-   "netEdge": -0.8,
+   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -772,7 +772,7 @@
    "kalshiHome": null,
    "pick": "No line yet",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401926872": {
    "league": "ncaab",
@@ -1255,11 +1255,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 50,
-   "kalshiHome": 52,
+   "kalshiAway": 49,
+   "kalshiHome": 51,
    "rawAway": 50.414921660700166,
    "rawHome": 49.585078339299834,
-   "netEdge": -1.8,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1312,7 +1312,7 @@
    },
    "note": "Starters: Grubauer vs Saros (MoneyPuck)",
    "kalshiAway": 33,
-   "kalshiHome": 68,
+   "kalshiHome": 67,
    "rawAway": 32.93500592982862,
    "rawHome": 67.0649940701714,
    "netEdge": -1.0,
@@ -1339,11 +1339,11 @@
     ]
    },
    "note": "Starters: Stolarz vs Wallstedt (MoneyPuck)",
-   "kalshiAway": 38,
-   "kalshiHome": 63,
+   "kalshiAway": 39,
+   "kalshiHome": 62,
    "rawAway": 35.22164577220592,
    "rawHome": 64.77835422779408,
-   "netEdge": -0.7,
+   "netEdge": 0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
