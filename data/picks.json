@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:30-06:00",
+ "generated": "2026-12-14T22:00-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401874403": {
@@ -152,11 +152,11 @@
      50.5
     ]
    },
-   "kalshiAway": 49,
+   "kalshiAway": 50,
    "kalshiHome": 52,
    "rawAway": 48.97421539850983,
    "rawHome": 51.02578460149017,
-   "netEdge": -1.5,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -220,7 +220,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 31,
-   "kalshiHome": 73,
+   "kalshiHome": 72,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -258,8 +258,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 21,
-   "kalshiHome": 87,
+   "kalshiAway": 20,
+   "kalshiHome": 86,
    "pick": "No line yet",
    "rating": "Skip"
   }
