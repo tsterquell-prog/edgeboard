@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:30-06:00",
+ "generated": "2026-12-14T21:00-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401874403": {
@@ -70,10 +70,10 @@
     ]
    },
    "kalshiAway": 38,
-   "kalshiHome": 64,
+   "kalshiHome": 63,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
-   "netEdge": 2.1,
+   "netEdge": 3.1,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Fresno St to win",
@@ -258,8 +258,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 20,
-   "kalshiHome": 83,
+   "kalshiAway": 23,
+   "kalshiHome": 84,
    "pick": "No line yet",
    "rating": "Skip"
   },
