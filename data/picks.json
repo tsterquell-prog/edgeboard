@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:00-06:00",
+ "generated": "2026-12-14T21:30-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401874403": {
@@ -206,7 +206,7 @@
      88.9
     ]
    },
-   "kalshiAway": 72,
+   "kalshiAway": 71,
    "kalshiHome": 30,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -220,7 +220,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 31,
-   "kalshiHome": 72,
+   "kalshiHome": 73,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -258,88 +258,14 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 23,
-   "kalshiHome": 84,
+   "kalshiAway": 21,
+   "kalshiHome": 87,
    "pick": "No line yet",
    "rating": "Skip"
-  },
-  "401921737": {
-   "league": "ncaab",
-   "fairAway": 51.30072840790842,
-   "fairHome": 48.69927159209156,
-   "modelAway": 48.99810119611387,
-   "modelHome": 51.00189880388612,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     42.5,
-     57.5
-    ],
-    "Pinnacle": [
-     50.9,
-     49.1
-    ]
-   },
-   "kalshiAway": 52,
-   "kalshiHome": 50,
-   "rawAway": 46.69547398431932,
-   "rawHome": 53.30452601568068,
-   "netEdge": -0.8,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401921730": {
-   "league": "ncaab",
-   "fairAway": 4.641775983854692,
-   "fairHome": 95.35822401614531,
-   "modelAway": 6.4,
-   "modelHome": 93.6,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     6.4,
-     93.6
-    ]
-   },
-   "kalshiAway": 3,
-   "kalshiHome": 98,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 1
-  },
-  "401892930": {
-   "league": "nhl",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 35.039774324709725,
-   "modelHome": 64.96022567529027,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     37.0,
-     63.0
-    ],
-    "Pinnacle": [
-     34.7,
-     65.3
-    ]
-   },
-   "note": "Starters: Lankinen vs Askarov (MoneyPuck)",
-   "kalshiAway": 35,
-   "kalshiHome": 66,
-   "rawAway": 35.827071268979985,
-   "rawHome": 64.17292873102002,
-   "netEdge": -1.6,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
   }
  },
  "topPlays": [],
- "notes": "Dec 14: 11 CFB, 2 CBB, 1 NHL. 1 plays after Kalshi fees.",
+ "notes": "Dec 14: 11 CFB. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
