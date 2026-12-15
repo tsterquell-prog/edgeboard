@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-14T18:30-06:00",
+ "generated": "2026-12-14T19:00-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401873123": {
    "league": "nfl",
-   "fairAway": 30.99083369707551,
-   "fairHome": 69.00916630292448,
-   "modelAway": 31.454142628310706,
-   "modelHome": 68.5458573716893,
+   "fairAway": 30.692417519471306,
+   "fairHome": 69.3075824805287,
+   "modelAway": 31.3049345395086,
+   "modelHome": 68.6950654604914,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 70,
    "rawAway": 31.9174515595459,
    "rawHome": 68.0825484404541,
-   "netEdge": -1.0,
+   "netEdge": -1.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -247,7 +247,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 32,
-   "kalshiHome": 71,
+   "kalshiHome": 73,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -285,45 +285,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 27,
-   "kalshiHome": 78,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401920764": {
-   "league": "ncaab",
-   "fairAway": 51.08342361863488,
-   "fairHome": 48.91657638136511,
-   "modelAway": 49.243974817157785,
-   "modelHome": 50.75602518284221,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     45.7,
-     54.3
-    ],
-    "Pinnacle": [
-     49.1,
-     50.9
-    ]
-   },
-   "kalshiAway": 52,
-   "kalshiHome": 50,
-   "rawAway": 47.40452601568069,
-   "rawHome": 52.59547398431931,
-   "netEdge": -1.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401919036": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
+   "kalshiAway": 26,
+   "kalshiHome": 76,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -384,21 +347,21 @@
     ]
    },
    "kalshiAway": 46,
-   "kalshiHome": 54,
+   "kalshiHome": 55,
    "rawAway": 44.50404151596163,
    "rawHome": 55.49595848403837,
-   "netEdge": -0.5,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401917573": {
    "league": "ncaab",
-   "fairAway": 57.09639471316864,
-   "fairHome": 42.90360528683136,
-   "modelAway": 60.09819735658432,
-   "modelHome": 39.90180264341568,
+   "fairAway": 58.08678500986193,
+   "fairHome": 41.91321499013807,
+   "modelAway": 60.59339250493096,
+   "modelHome": 39.40660749506904,
    "auto": true,
    "models": {
     "ESPN": [
@@ -410,7 +373,7 @@
    "kalshiHome": 41,
    "rawAway": 63.1,
    "rawHome": 36.9,
-   "netEdge": -1.6,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -428,7 +391,7 @@
      65.5
     ]
    },
-   "kalshiAway": 44,
+   "kalshiAway": 45,
    "kalshiHome": 57,
    "rawAway": 34.5,
    "rawHome": 65.5,
@@ -484,34 +447,6 @@
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
-  },
-  "401892928": {
-   "league": "nhl",
-   "fairAway": 47.82608695652174,
-   "fairHome": 52.17391304347826,
-   "modelAway": 47.4738747395144,
-   "modelHome": 52.52612526048559,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     47.3,
-     52.7
-    ],
-    "Pinnacle": [
-     46.9,
-     53.1
-    ]
-   },
-   "note": "Starters: Levi vs Dobes (MoneyPuck)",
-   "kalshiAway": 49,
-   "kalshiHome": 53,
-   "rawAway": 47.121662522507066,
-   "rawHome": 52.87833747749293,
-   "netEdge": -2.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
   },
   "401892929": {
    "league": "nhl",
@@ -571,7 +506,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 14: 1 NFL, 11 CFB, 10 CBB, 3 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 14: 1 NFL, 11 CFB, 8 CBB, 2 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
