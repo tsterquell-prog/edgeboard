@@ -1,34 +1,7 @@
 {
- "generated": "2026-12-14T19:00-06:00",
+ "generated": "2026-12-14T19:30-06:00",
  "slateDate": "2026-12-14",
  "games": {
-  "401873123": {
-   "league": "nfl",
-   "fairAway": 30.692417519471306,
-   "fairHome": 69.3075824805287,
-   "modelAway": 31.3049345395086,
-   "modelHome": 68.6950654604914,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     32.6,
-     67.4
-    ],
-    "Pinnacle": [
-     31.3,
-     68.7
-    ]
-   },
-   "kalshiAway": 31,
-   "kalshiHome": 70,
-   "rawAway": 31.9174515595459,
-   "rawHome": 68.0825484404541,
-   "netEdge": -1.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
   "401874403": {
    "league": "ncaaf",
    "fairAway": 36.30958183058778,
@@ -233,7 +206,7 @@
      88.9
     ]
    },
-   "kalshiAway": 72,
+   "kalshiAway": 71,
    "kalshiHome": 30,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -246,8 +219,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 32,
-   "kalshiHome": 73,
+   "kalshiAway": 31,
+   "kalshiHome": 72,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -285,28 +258,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 26,
-   "kalshiHome": 76,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401929443": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401929435": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
+   "kalshiAway": 25,
+   "kalshiHome": 78,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -331,10 +284,10 @@
   },
   "401925945": {
    "league": "ncaab",
-   "fairAway": 45.08825786646201,
-   "fairHome": 54.911742133538,
-   "modelAway": 44.79614969121182,
-   "modelHome": 55.203850308788184,
+   "fairAway": 44.24778761061947,
+   "fairHome": 55.75221238938054,
+   "modelAway": 44.37591456329055,
+   "modelHome": 55.62408543670945,
    "auto": true,
    "models": {
     "ESPN": [
@@ -350,11 +303,11 @@
    "kalshiHome": 55,
    "rawAway": 44.50404151596163,
    "rawHome": 55.49595848403837,
-   "netEdge": -1.5,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401917573": {
    "league": "ncaab",
@@ -446,7 +399,7 @@
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401892929": {
    "league": "nhl",
@@ -494,11 +447,11 @@
     ]
    },
    "note": "Starters: Lankinen vs Askarov (MoneyPuck)",
-   "kalshiAway": 34,
+   "kalshiAway": 35,
    "kalshiHome": 66,
    "rawAway": 35.827071268979985,
    "rawHome": 64.17292873102002,
-   "netEdge": -0.5,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -506,7 +459,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 14: 1 NFL, 11 CFB, 8 CBB, 2 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 14: 11 CFB, 6 CBB, 2 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
