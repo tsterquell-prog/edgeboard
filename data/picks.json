@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:00-06:00",
+ "generated": "2026-12-14T22:30-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401874403": {
@@ -164,10 +164,10 @@
   },
   "401874296": {
    "league": "ncaaf",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 35.30967731067389,
-   "modelHome": 64.69032268932611,
+   "fairAway": 33.63518758085382,
+   "fairHome": 66.36481241914618,
+   "modelAway": 35.001032410881066,
+   "modelHome": 64.99896758911893,
    "auto": true,
    "models": {
     "ESPN": [
@@ -183,7 +183,7 @@
    "kalshiHome": 66,
    "rawAway": 36.36687724090831,
    "rawHome": 63.63312275909168,
-   "netEdge": -1.3,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -258,8 +258,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 20,
-   "kalshiHome": 86,
+   "kalshiAway": 23,
+   "kalshiHome": 85,
    "pick": "No line yet",
    "rating": "Skip"
   }
