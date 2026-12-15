@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:00-06:00",
+ "generated": "2026-12-14T20:30-06:00",
  "slateDate": "2026-12-14",
  "games": {
   "401874403": {
@@ -258,83 +258,10 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 25,
-   "kalshiHome": 78,
+   "kalshiAway": 20,
+   "kalshiHome": 83,
    "pick": "No line yet",
    "rating": "Skip"
-  },
-  "401925945": {
-   "league": "ncaab",
-   "fairAway": 44.24778761061947,
-   "fairHome": 55.75221238938054,
-   "modelAway": 44.37591456329055,
-   "modelHome": 55.62408543670945,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     43.6,
-     56.4
-    ],
-    "Pinnacle": [
-     45.4,
-     54.6
-    ]
-   },
-   "kalshiAway": 46,
-   "kalshiHome": 55,
-   "rawAway": 44.50404151596163,
-   "rawHome": 55.49595848403837,
-   "netEdge": -1.1,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401917573": {
-   "league": "ncaab",
-   "fairAway": 58.08678500986193,
-   "fairHome": 41.91321499013807,
-   "modelAway": 60.59339250493096,
-   "modelHome": 39.40660749506904,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     63.1,
-     36.9
-    ]
-   },
-   "kalshiAway": 60,
-   "kalshiHome": 42,
-   "rawAway": 63.1,
-   "rawHome": 36.9,
-   "netEdge": -1.1,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass"
-  },
-  "401911527": {
-   "league": "ncaab",
-   "fairAway": 42.727709520214155,
-   "fairHome": 57.272290479785845,
-   "modelAway": 38.613854760107074,
-   "modelHome": 61.386145239892926,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     34.5,
-     65.5
-    ]
-   },
-   "kalshiAway": 45,
-   "kalshiHome": 57,
-   "rawAway": 34.5,
-   "rawHome": 65.5,
-   "netEdge": 2.7,
-   "priceSource": "Kalshi ask",
-   "pick": "UC Davis to win",
-   "side": "home",
-   "buyAt": 58,
-   "rating": "Value"
   },
   "401921737": {
    "league": "ncaab",
@@ -382,34 +309,6 @@
    "rating": "Skip",
    "sideLeans": 1
   },
-  "401892929": {
-   "league": "nhl",
-   "fairAway": 41.70073589533933,
-   "fairHome": 58.299264104660665,
-   "modelAway": 40.692832062502205,
-   "modelHome": 59.307167937497795,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     38.7,
-     61.3
-    ],
-    "Pinnacle": [
-     40.7,
-     59.3
-    ]
-   },
-   "note": "Starters: Vejmelka vs Wedgewood (MoneyPuck)",
-   "kalshiAway": 41,
-   "kalshiHome": 60,
-   "rawAway": 39.684928229665076,
-   "rawHome": 60.315071770334924,
-   "netEdge": -2.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
   "401892930": {
    "league": "nhl",
    "fairAway": 34.252477380439466,
@@ -440,7 +339,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 14: 11 CFB, 5 CBB, 2 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 14: 11 CFB, 2 CBB, 1 NHL. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
