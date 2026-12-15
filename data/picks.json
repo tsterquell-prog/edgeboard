@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:00-06:00",
+ "generated": "2026-12-15T13:30-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401874403": {
@@ -58,10 +58,10 @@
   },
   "401932016": {
    "league": "ncaaf",
-   "fairAway": 36.905965621840245,
-   "fairHome": 63.094034378159755,
-   "modelAway": 32.30298281092012,
-   "modelHome": 67.69701718907987,
+   "fairAway": 38.35616438356164,
+   "fairHome": 61.64383561643836,
+   "modelAway": 33.02808219178082,
+   "modelHome": 66.97191780821917,
    "auto": true,
    "models": {
     "ESPN": [
@@ -73,12 +73,12 @@
    "kalshiHome": 63,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
-   "netEdge": 3.1,
+   "netEdge": 2.3,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Fresno St to win",
    "side": "home",
-   "buyAt": 65,
+   "buyAt": 64,
    "rating": "Lean"
   },
   "401874405": {
@@ -98,7 +98,7 @@
      45.8
     ]
    },
-   "kalshiAway": 55,
+   "kalshiAway": 54,
    "kalshiHome": 46,
    "rawAway": 48.41211050433665,
    "rawHome": 51.58788949566335,
@@ -206,23 +206,23 @@
      88.9
     ]
    },
-   "kalshiAway": 72,
-   "kalshiHome": 30,
+   "kalshiAway": 77,
+   "kalshiHome": 24,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
   },
   "401935634": {
    "league": "ncaaf",
-   "fairAway": null,
-   "fairHome": null,
+   "fairAway": 23.8645403234971,
+   "fairHome": 76.1354596765029,
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 21,
-   "kalshiHome": 80,
-   "pick": "No line yet",
-   "rating": "Skip"
+   "kalshiAway": 24,
+   "kalshiHome": 78,
+   "pick": "Pass (no model read)",
+   "rating": "Pass"
   },
   "401874298": {
    "league": "ncaaf",
@@ -241,15 +241,17 @@
      71.0
     ]
    },
-   "kalshiAway": 30,
-   "kalshiHome": 71,
+   "kalshiAway": 24,
+   "kalshiHome": 77,
    "rawAway": 28.02007723768834,
    "rawHome": 71.97992276231165,
-   "netEdge": -1.2,
+   "netEdge": 3.5,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
+   "pick": "Texas Tech to win",
+   "side": "away",
+   "buyAt": 26,
+   "rating": "Value",
+   "sideLeans": 1
   },
   "401935635": {
    "league": "ncaaf",
@@ -259,7 +261,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 26,
-   "kalshiHome": 77,
+   "kalshiHome": 76,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -324,7 +326,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 94,
+   "kalshiAway": 93,
    "kalshiHome": 9,
    "pick": "No line yet",
    "rating": "Skip"
@@ -346,13 +348,13 @@
      29.3
     ]
    },
-   "kalshiAway": 73,
-   "kalshiHome": 28,
+   "kalshiAway": 74,
+   "kalshiHome": 27,
    "rawAway": 60.418655546327415,
    "rawHome": 39.581344453672585,
-   "netEdge": 4.2,
+   "netEdge": 5.2,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on Monmouth",
+   "pick": "Check news: ESPN is 13 pts above market on Monmouth",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -399,7 +401,7 @@
     ]
    },
    "kalshiAway": 37,
-   "kalshiHome": 67,
+   "kalshiHome": 66,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -484,7 +486,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401922512": {
    "league": "ncaab",
@@ -607,7 +609,7 @@
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401920418": {
    "league": "ncaab",
@@ -624,8 +626,8 @@
   },
   "401920206": {
    "league": "ncaab",
-   "fairAway": 3.9077514413837284,
-   "fairHome": 96.09224855861626,
+   "fairAway": 4.430929626411816,
+   "fairHome": 95.56907037358818,
    "modelAway": 1.7000000000000002,
    "modelHome": 98.3,
    "auto": true,
@@ -719,7 +721,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 9,
-   "kalshiHome": 94,
+   "kalshiHome": 93,
    "pick": "No line yet",
    "rating": "Skip",
    "sideLeans": 1
@@ -805,7 +807,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 76,
    "pick": "No line yet",
    "rating": "Skip"
@@ -877,10 +879,10 @@
   },
   "401920375": {
    "league": "ncaab",
-   "fairAway": 31.22298858685106,
-   "fairHome": 68.77701141314894,
-   "modelAway": 29.67579049456335,
-   "modelHome": 70.32420950543664,
+   "fairAway": 30.51233905579399,
+   "fairHome": 69.48766094420601,
+   "modelAway": 29.32046572903482,
+   "modelHome": 70.67953427096518,
    "auto": true,
    "models": {
     "ESPN": [
@@ -900,7 +902,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401916300": {
    "league": "ncaab",
@@ -957,11 +959,11 @@
      33.2
     ]
    },
-   "kalshiAway": 70,
+   "kalshiAway": 71,
    "kalshiHome": 30,
    "rawAway": 71.09107397595272,
    "rawHome": 28.90892602404728,
-   "netEdge": -1.1,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1016,7 +1018,7 @@
      57.9
     ]
    },
-   "kalshiAway": 88,
+   "kalshiAway": 89,
    "kalshiHome": 15,
    "rawAway": 39.62917274083011,
    "rawHome": 60.370827259169886,
@@ -1143,7 +1145,7 @@
     ]
    },
    "note": "Starters: Wolf vs Luukkonen (MoneyPuck)",
-   "kalshiAway": 41,
+   "kalshiAway": 42,
    "kalshiHome": 59,
    "rawAway": 39.9977800823152,
    "rawHome": 60.0022199176848,
@@ -1207,7 +1209,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401892936": {
    "league": "nhl",
@@ -1283,7 +1285,7 @@
     ]
    },
    "note": "Starters: Skinner vs Hofer (MoneyPuck)",
-   "kalshiAway": 49,
+   "kalshiAway": 48,
    "kalshiHome": 52,
    "rawAway": 44.8073715623899,
    "rawHome": 55.192628437610104,
@@ -1319,7 +1321,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892939": {
    "league": "nhl",
@@ -1408,7 +1410,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 13 CFB, 41 CBB, 11 NHL. 4 plays after Kalshi fees.",
+ "notes": "Dec 15: 13 CFB, 41 CBB, 11 NHL. 5 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
