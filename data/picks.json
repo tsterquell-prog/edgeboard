@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:30-06:00",
+ "generated": "2026-12-15T23:00-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401932016": {
@@ -15,7 +15,7 @@
      72.3
     ]
    },
-   "kalshiAway": 38,
+   "kalshiAway": 39,
    "kalshiHome": 62,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
@@ -164,7 +164,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 22,
+   "kalshiAway": 23,
    "kalshiHome": 79,
    "pick": "Pass (no model read)",
    "rating": "Pass"
