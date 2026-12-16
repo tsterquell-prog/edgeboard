@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:00-06:00",
+ "generated": "2026-12-15T21:30-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401932016": {
@@ -164,8 +164,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 22,
-   "kalshiHome": 79,
+   "kalshiAway": 23,
+   "kalshiHome": 78,
    "pick": "Pass (no model read)",
    "rating": "Pass"
   },
@@ -249,40 +249,20 @@
      78.6
     ]
    },
-   "kalshiAway": 20,
+   "kalshiAway": 21,
    "kalshiHome": 80,
    "rawAway": 25.96904513587114,
    "rawHome": 74.03095486412886,
-   "netEdge": 2.8,
+   "netEdge": 1.7,
    "priceSource": "Kalshi ask",
-   "note": "Bowl game: capped at Lean until opt-out news settles.",
-   "pick": "W Michigan to win",
-   "side": "away",
-   "buyAt": 21,
-   "rating": "Lean",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "rating": "Pass",
+   "note": "Model likes W Michigan, but Pinnacle has them at 21% vs Kalshi 21\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
-  },
-  "401917574": {
-   "league": "ncaab",
-   "fairAway": 9.891334633602675,
-   "fairHome": 90.10866536639732,
-   "modelAway": 9.1,
-   "modelHome": 90.9,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     9.1,
-     90.9
-    ]
-   },
-   "kalshiAway": 10,
-   "kalshiHome": 91,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip"
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 11 CFB, 1 CBB. 2 plays after Kalshi fees.",
+ "notes": "Dec 15: 11 CFB. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
