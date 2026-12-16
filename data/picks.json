@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:00-06:00",
+ "generated": "2026-12-15T19:30-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401874404": {
@@ -71,11 +71,11 @@
      45.9
     ]
    },
-   "kalshiAway": 54,
-   "kalshiHome": 47,
+   "kalshiAway": 55,
+   "kalshiHome": 46,
    "rawAway": 48.36931733236358,
    "rawHome": 51.63068266763642,
-   "netEdge": -0.1,
+   "netEdge": 0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -179,8 +179,8 @@
      88.9
     ]
    },
-   "kalshiAway": 75,
-   "kalshiHome": 26,
+   "kalshiAway": 74,
+   "kalshiHome": 27,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -214,11 +214,11 @@
      74.3
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 27,
    "kalshiHome": 75,
    "rawAway": 26.372680144547644,
    "rawHome": 73.62731985545236,
-   "netEdge": -1.4,
+   "netEdge": -2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -290,157 +290,6 @@
    "rating": "Lean",
    "sideLeans": 0
   },
-  "401926872": {
-   "league": "ncaab",
-   "fairAway": 36.78304239401496,
-   "fairHome": 63.21695760598504,
-   "modelAway": 39.541521197007484,
-   "modelHome": 60.45847880299252,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     42.3,
-     57.7
-    ]
-   },
-   "kalshiAway": 37,
-   "kalshiHome": 64,
-   "rawAway": 42.3,
-   "rawHome": 57.70000000000001,
-   "netEdge": 0.9,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass"
-  },
-  "401922511": {
-   "league": "ncaab",
-   "fairAway": 60.47890270835755,
-   "fairHome": 39.521097291642455,
-   "modelAway": 61.681726286155595,
-   "modelHome": 38.31827371384442,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     65.4,
-     34.6
-    ],
-    "Pinnacle": [
-     60.4,
-     39.6
-    ]
-   },
-   "kalshiAway": 62,
-   "kalshiHome": 39,
-   "rawAway": 62.88454986395364,
-   "rawHome": 37.11545013604638,
-   "netEdge": -2.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401921039": {
-   "league": "ncaab",
-   "fairAway": 4.432624113475177,
-   "fairHome": 95.56737588652483,
-   "modelAway": 2.9,
-   "modelHome": 97.1,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     2.9,
-     97.1
-    ]
-   },
-   "kalshiAway": 3,
-   "kalshiHome": 98,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401920802": {
-   "league": "ncaab",
-   "fairAway": 4.4381491973559966,
-   "fairHome": 95.561850802644,
-   "modelAway": 96.6,
-   "modelHome": 3.4000000000000004,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     96.6,
-     3.4
-    ]
-   },
-   "kalshiAway": 98,
-   "kalshiHome": 3,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip"
-  },
-  "401920375": {
-   "league": "ncaab",
-   "fairAway": 29.58069173309899,
-   "fairHome": 70.41930826690101,
-   "modelAway": 28.235389868402205,
-   "modelHome": 71.7646101315978,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     24.6,
-     75.4
-    ],
-    "Pinnacle": [
-     29.2,
-     70.8
-    ]
-   },
-   "kalshiAway": 29,
-   "kalshiHome": 73,
-   "rawAway": 26.89008800370542,
-   "rawHome": 73.10991199629458,
-   "netEdge": -2.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401916300": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 99,
-   "kalshiHome": 2,
-   "pick": "No line yet",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401911258": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 1,
-   "kalshiHome": null,
-   "pick": "No line yet",
-   "rating": "Skip",
-   "sideLeans": 1
-  },
-  "401909499": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 1,
-   "kalshiHome": null,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
   "401928798": {
    "league": "ncaab",
    "fairAway": 71.6429880843263,
@@ -494,11 +343,11 @@
      93.3
     ]
    },
-   "kalshiAway": 4,
+   "kalshiAway": 3,
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401918080": {
    "league": "ncaab",
@@ -531,10 +380,10 @@
   },
   "401917575": {
    "league": "ncaab",
-   "fairAway": 42.837235708018646,
-   "fairHome": 57.16276429198135,
-   "modelAway": 46.218617854009324,
-   "modelHome": 53.781382145990676,
+   "fairAway": 41.91321499013807,
+   "fairHome": 58.08678500986193,
+   "modelAway": 45.756607495069034,
+   "modelHome": 54.243392504930966,
    "auto": true,
    "models": {
     "ESPN": [
@@ -546,7 +395,7 @@
    "kalshiHome": 98,
    "rawAway": 49.6,
    "rawHome": 50.4,
-   "netEdge": 43.0,
+   "netEdge": 42.5,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 47 pts above market on Pacific",
    "rating": "Check",
@@ -609,90 +458,6 @@
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip"
   },
-  "401892937": {
-   "league": "nhl",
-   "fairAway": 48.91657638136511,
-   "fairHome": 51.08342361863488,
-   "modelAway": 47.57582736033247,
-   "modelHome": 52.424172639667525,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     43.4,
-     56.6
-    ],
-    "Pinnacle": [
-     49.1,
-     50.9
-    ]
-   },
-   "note": "Starters: Skinner vs Hofer (MoneyPuck)",
-   "kalshiAway": 49,
-   "kalshiHome": 52,
-   "rawAway": 46.23507833929983,
-   "rawHome": 53.76492166070017,
-   "netEdge": -1.3,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401892938": {
-   "league": "nhl",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 33.795770198700666,
-   "modelHome": 66.20422980129933,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     32.6,
-     67.4
-    ],
-    "Pinnacle": [
-     34.1,
-     65.9
-    ]
-   },
-   "note": "Starters: Grubauer vs Saros (MoneyPuck)",
-   "kalshiAway": 33,
-   "kalshiHome": 68,
-   "rawAway": 33.339063016961866,
-   "rawHome": 66.66093698303814,
-   "netEdge": -0.8,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401892939": {
-   "league": "nhl",
-   "fairAway": 40.66302458405761,
-   "fairHome": 59.3369754159424,
-   "modelAway": 38.16332808702985,
-   "modelHome": 61.83667191297015,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     33.1,
-     66.9
-    ],
-    "Pinnacle": [
-     38.2,
-     61.8
-    ]
-   },
-   "note": "Starters: Stolarz vs Wallstedt (MoneyPuck)",
-   "kalshiAway": 41,
-   "kalshiHome": 61,
-   "rawAway": 35.663631590002105,
-   "rawHome": 64.3363684099979,
-   "netEdge": -0.8,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
   "401892940": {
    "league": "nhl",
    "fairAway": 48.91657638136511,
@@ -724,10 +489,10 @@
   },
   "401892941": {
    "league": "nhl",
-   "fairAway": 46.75324675324675,
-   "fairHome": 53.24675324675325,
-   "modelAway": 46.2354471542933,
-   "modelHome": 53.7645528457067,
+   "fairAway": 45.72564612326044,
+   "fairHome": 54.27435387673957,
+   "modelAway": 45.721646839300135,
+   "modelHome": 54.27835316069986,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -744,7 +509,7 @@
    "kalshiHome": 54,
    "rawAway": 45.71764755533984,
    "rawHome": 54.28235244466015,
-   "netEdge": -2.0,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -752,7 +517,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 12 CFB, 16 CBB, 5 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 15: 12 CFB, 8 CBB, 2 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
