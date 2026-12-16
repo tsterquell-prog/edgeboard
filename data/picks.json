@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:00-06:00",
+ "generated": "2026-12-15T22:30-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401932016": {
@@ -15,16 +15,16 @@
      72.3
     ]
    },
-   "kalshiAway": 39,
-   "kalshiHome": 63,
+   "kalshiAway": 38,
+   "kalshiHome": 62,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
-   "netEdge": 2.0,
+   "netEdge": 3.0,
    "priceSource": "Kalshi ask",
-   "pick": "Fresno St to win",
+   "pick": "Check news: ESPN is 10 pts above market on Fresno St",
+   "rating": "Check",
    "side": "home",
-   "buyAt": 63,
-   "rating": "Lean"
+   "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise."
   },
   "401874405": {
    "league": "ncaaf",
@@ -264,7 +264,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 11 CFB. 2 plays after Kalshi fees.",
+ "notes": "Dec 15: 11 CFB. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
