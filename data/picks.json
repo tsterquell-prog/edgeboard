@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:30-06:00",
+ "generated": "2026-12-15T21:00-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401932016": {
@@ -15,7 +15,7 @@
      72.3
     ]
    },
-   "kalshiAway": 38,
+   "kalshiAway": 39,
    "kalshiHome": 63,
    "rawAway": 27.699999999999996,
    "rawHome": 72.3,
@@ -71,7 +71,7 @@
     ]
    },
    "kalshiAway": 17,
-   "kalshiHome": 84,
+   "kalshiHome": 85,
    "rawAway": 14.723201475712237,
    "rawHome": 85.27679852428776,
    "netEdge": -1.2,
@@ -152,7 +152,7 @@
     ]
    },
    "kalshiAway": 75,
-   "kalshiHome": 26,
+   "kalshiHome": 27,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -186,11 +186,11 @@
      74.3
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 27,
    "kalshiHome": 75,
    "rawAway": 26.372680144547644,
    "rawHome": 73.62731985545236,
-   "netEdge": -1.4,
+   "netEdge": -2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -203,7 +203,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 27,
+   "kalshiAway": 28,
    "kalshiHome": 74,
    "pick": "Pass (no model read)",
    "rating": "Pass"
@@ -279,38 +279,10 @@
    "kalshiHome": 91,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip"
-  },
-  "401892941": {
-   "league": "nhl",
-   "fairAway": 48.26358742837298,
-   "fairHome": 51.736412571627014,
-   "modelAway": 46.99061749185641,
-   "modelHome": 53.00938250814358,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     44.8,
-     55.2
-    ],
-    "Pinnacle": [
-     46.6,
-     53.4
-    ]
-   },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 49,
-   "kalshiHome": 51,
-   "rawAway": 45.71764755533984,
-   "rawHome": 54.28235244466015,
-   "netEdge": 0.3,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 11 CFB, 1 CBB, 1 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 15: 11 CFB, 1 CBB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
