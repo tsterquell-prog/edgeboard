@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:30-06:00",
+ "generated": "2026-12-15T22:00-06:00",
  "slateDate": "2026-12-15",
  "games": {
   "401932016": {
@@ -164,8 +164,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 23,
-   "kalshiHome": 78,
+   "kalshiAway": 22,
+   "kalshiHome": 79,
    "pick": "Pass (no model read)",
    "rating": "Pass"
   },
@@ -221,7 +221,7 @@
      42.4
     ]
    },
-   "kalshiAway": 70,
+   "kalshiAway": 69,
    "kalshiHome": 32,
    "rawAway": 57.60000000000001,
    "rawHome": 42.4,
@@ -249,20 +249,22 @@
      78.6
     ]
    },
-   "kalshiAway": 21,
+   "kalshiAway": 20,
    "kalshiHome": 80,
    "rawAway": 25.96904513587114,
    "rawHome": 74.03095486412886,
-   "netEdge": 1.7,
+   "netEdge": 2.8,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
-   "rating": "Pass",
-   "note": "Model likes W Michigan, but Pinnacle has them at 21% vs Kalshi 21\u00a2. The sharp market disagrees with the model.",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
+   "pick": "W Michigan to win",
+   "side": "away",
+   "buyAt": 21,
+   "rating": "Lean",
    "sideLeans": 0
   }
  },
  "topPlays": [],
- "notes": "Dec 15: 11 CFB. 1 plays after Kalshi fees.",
+ "notes": "Dec 15: 11 CFB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
