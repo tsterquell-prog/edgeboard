@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:30-06:00",
+ "generated": "2026-12-16T23:00-06:00",
  "slateDate": "2026-12-16",
  "games": {
   "401873124": {
@@ -135,7 +135,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873130": {
    "league": "nfl",
@@ -164,7 +164,7 @@
    "side": "away",
    "buyAt": 38,
    "rating": "Value",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401873128": {
    "league": "nfl",
@@ -210,7 +210,7 @@
      72.2
     ]
    },
-   "kalshiAway": 27,
+   "kalshiAway": 28,
    "kalshiHome": 74,
    "rawAway": 25.095425280548127,
    "rawHome": 74.90457471945186,
@@ -222,10 +222,10 @@
   },
   "401873127": {
    "league": "nfl",
-   "fairAway": 31.923903837383538,
-   "fairHome": 68.07609616261645,
-   "modelAway": 29.10434157973134,
-   "modelHome": 70.89565842026866,
+   "fairAway": 31.825919621049515,
+   "fairHome": 68.17408037895049,
+   "modelAway": 29.055349471564327,
+   "modelHome": 70.94465052843567,
    "auto": true,
    "models": {
     "ESPN": [
@@ -241,7 +241,7 @@
    "kalshiHome": 71,
    "rawAway": 26.28477932207914,
    "rawHome": 73.71522067792085,
-   "netEdge": -1.6,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -319,15 +319,13 @@
     ]
    },
    "kalshiAway": 68,
-   "kalshiHome": 32,
+   "kalshiHome": 33,
    "rawAway": 63.70462069076355,
    "rawHome": 36.29537930923645,
-   "netEdge": 1.9,
+   "netEdge": 0.8,
    "priceSource": "Kalshi ask",
-   "pick": "Cardinals to win",
-   "side": "home",
-   "buyAt": 32,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 2
   },
   "401873137": {
@@ -414,10 +412,10 @@
   },
   "401873139": {
    "league": "nfl",
-   "fairAway": 17.2010129485403,
-   "fairHome": 82.79898705145969,
-   "modelAway": 16.410725550663606,
-   "modelHome": 83.58927444933639,
+   "fairAway": 17.226528854435834,
+   "fairHome": 82.77347114556419,
+   "modelAway": 16.423483503611372,
+   "modelHome": 83.57651649638865,
    "auto": true,
    "models": {
     "ESPN": [
@@ -510,11 +508,11 @@
      46.9
     ]
    },
-   "kalshiAway": 53,
-   "kalshiHome": 48,
+   "kalshiAway": 54,
+   "kalshiHome": 47,
    "rawAway": 50.71266570513501,
    "rawHome": 49.287334294865,
-   "netEdge": -1.0,
+   "netEdge": 0.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -757,7 +755,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 16: 16 NFL, 13 CFB. 3 plays after Kalshi fees.",
+ "notes": "Dec 16: 16 NFL, 13 CFB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
