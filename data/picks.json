@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:30-06:00",
+ "generated": "2026-12-16T22:00-06:00",
  "slateDate": "2026-12-16",
  "games": {
   "401873124": {
@@ -328,7 +328,7 @@
    "side": "home",
    "buyAt": 32,
    "rating": "Lean",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401873137": {
    "league": "nfl",
@@ -484,10 +484,10 @@
     ]
    },
    "kalshiAway": 16,
-   "kalshiHome": 85,
+   "kalshiHome": 86,
    "rawAway": 13.860409445113175,
    "rawHome": 86.13959055488682,
-   "netEdge": -1.2,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -564,8 +564,8 @@
      87.6
     ]
    },
-   "kalshiAway": 75,
-   "kalshiHome": 26,
+   "kalshiAway": 76,
+   "kalshiHome": 25,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -599,11 +599,11 @@
      73.2
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 25,
    "kalshiHome": 76,
    "rawAway": 26.876067823771923,
    "rawHome": 73.12393217622808,
-   "netEdge": -1.1,
+   "netEdge": -0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -616,7 +616,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 28,
+   "kalshiAway": 29,
    "kalshiHome": 73,
    "pick": "Pass (no model read)",
    "rating": "Pass"
@@ -746,7 +746,7 @@
     ]
    },
    "kalshiAway": 32,
-   "kalshiHome": 68,
+   "kalshiHome": 69,
    "rawAway": 34.80113636363636,
    "rawHome": 65.19886363636363,
    "netEdge": 0.4,
@@ -754,29 +754,10 @@
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
    "sideLeans": 0
-  },
-  "401926075": {
-   "league": "ncaab",
-   "fairAway": 2.9697147897677154,
-   "fairHome": 97.0302852102323,
-   "modelAway": 2.8,
-   "modelHome": 97.2,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     2.8,
-     97.2
-    ]
-   },
-   "kalshiAway": 3,
-   "kalshiHome": 98,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 1
   }
  },
  "topPlays": [],
- "notes": "Dec 16: 16 NFL, 13 CFB, 1 CBB. 3 plays after Kalshi fees.",
+ "notes": "Dec 16: 16 NFL, 13 CFB. 3 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
