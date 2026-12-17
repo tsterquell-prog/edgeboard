@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:30-06:00",
+ "generated": "2026-12-16T21:00-06:00",
  "slateDate": "2026-12-16",
  "games": {
   "401873124": {
@@ -249,10 +249,10 @@
   },
   "401873129": {
    "league": "nfl",
-   "fairAway": 63.44283902414761,
-   "fairHome": 36.557160975852376,
-   "modelAway": 63.113208096922605,
-   "modelHome": 36.886791903077395,
+   "fairAway": 63.35443984643765,
+   "fairHome": 36.64556015356235,
+   "modelAway": 63.069008508067625,
+   "modelHome": 36.930991491932375,
    "auto": true,
    "models": {
     "ESPN": [
@@ -268,7 +268,7 @@
    "kalshiHome": 37,
    "rawAway": 62.783577169697594,
    "rawHome": 37.216422830302406,
-   "netEdge": -1.8,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -565,7 +565,7 @@
     ]
    },
    "kalshiAway": 76,
-   "kalshiHome": 25,
+   "kalshiHome": 26,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -599,11 +599,11 @@
      73.2
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 76,
    "rawAway": 26.876067823771923,
    "rawHome": 73.12393217622808,
-   "netEdge": -0.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -611,12 +611,12 @@
   },
   "401935635": {
    "league": "ncaaf",
-   "fairAway": 26.906052001835068,
-   "fairHome": 73.09394799816494,
+   "fairAway": 26.592376851969103,
+   "fairHome": 73.40762314803091,
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 28,
+   "kalshiAway": 29,
    "kalshiHome": 74,
    "pick": "Pass (no model read)",
    "rating": "Pass"
@@ -772,7 +772,7 @@
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401892945": {
    "league": "nhl",
@@ -791,8 +791,8 @@
      68.2
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 32,
+   "note": "Starters: Askarov vs Hill (MoneyPuck)",
+   "kalshiAway": 33,
    "kalshiHome": 69,
    "rawAway": 30.318086387885046,
    "rawHome": 69.68191361211495,
