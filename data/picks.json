@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:00-06:00",
+ "generated": "2026-12-17T22:30-06:00",
  "slateDate": "2026-12-17",
  "games": {
   "401873125": {
@@ -112,10 +112,10 @@
   },
   "401873130": {
    "league": "nfl",
-   "fairAway": 42.101042502004816,
-   "fairHome": 57.8989574979952,
-   "modelAway": 40.391095370373286,
-   "modelHome": 59.60890462962672,
+   "fairAway": 42.16503158177664,
+   "fairHome": 57.83496841822336,
+   "modelAway": 40.42308991025919,
+   "modelHome": 59.5769100897408,
    "auto": true,
    "models": {
     "ESPN": [
@@ -265,7 +265,7 @@
     ]
    },
    "kalshiAway": 40,
-   "kalshiHome": 62,
+   "kalshiHome": 61,
    "rawAway": 42.26325466296167,
    "rawHome": 57.736745337038336,
    "netEdge": -0.9,
@@ -520,10 +520,10 @@
   },
   "401874297": {
    "league": "ncaaf",
-   "fairAway": 12.790697674418606,
-   "fairHome": 87.20930232558139,
-   "modelAway": 13.006920300803321,
-   "modelHome": 86.99307969919667,
+   "fairAway": 13.228346456692913,
+   "fairHome": 86.7716535433071,
+   "modelAway": 13.225744691940474,
+   "modelHome": 86.77425530805954,
    "auto": true,
    "models": {
     "ESPN": [
@@ -539,7 +539,7 @@
    "kalshiHome": 30,
    "rawAway": 13.223142927188036,
    "rawHome": 86.77685707281196,
-   "netEdge": 55.5,
+   "netEdge": 55.3,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 57 pts above market on Texas",
    "rating": "Check",
@@ -584,7 +584,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 3
   },
   "401935635": {
    "league": "ncaaf",
@@ -749,7 +749,7 @@
      41.8
     ]
    },
-   "kalshiAway": 60,
+   "kalshiAway": 61,
    "kalshiHome": 42,
    "rawAway": 55.026707624080956,
    "rawHome": 44.973292375919044,
@@ -757,7 +757,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874413": {
    "league": "ncaaf",
@@ -841,7 +841,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes New Mexico, but Pinnacle has them at 42% vs Kalshi 42\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 2
+   "sideLeans": 1
   }
  },
  "topPlays": [],
