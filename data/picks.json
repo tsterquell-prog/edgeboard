@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:30-06:00",
+ "generated": "2026-12-17T21:00-06:00",
  "slateDate": "2026-12-17",
  "games": {
   "401873125": {
@@ -554,8 +554,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 22,
-   "kalshiHome": 79,
+   "kalshiAway": 21,
+   "kalshiHome": 80,
    "pick": "Pass (no model read)",
    "rating": "Pass"
   },
@@ -841,29 +841,10 @@
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
    "sideLeans": 2
-  },
-  "401921172": {
-   "league": "ncaab",
-   "fairAway": 4.641775983854692,
-   "fairHome": 95.35822401614531,
-   "modelAway": 3.5000000000000004,
-   "modelHome": 96.5,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     3.5,
-     96.5
-    ]
-   },
-   "kalshiAway": 3,
-   "kalshiHome": 98,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 2
   }
  },
  "topPlays": [],
- "notes": "Dec 17: 15 NFL, 17 CFB, 1 CBB. 1 plays after Kalshi fees.",
+ "notes": "Dec 17: 15 NFL, 17 CFB. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
