@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:30-06:00",
+ "generated": "2026-12-17T22:00-06:00",
  "slateDate": "2026-12-17",
  "games": {
   "401873125": {
@@ -561,10 +561,10 @@
   },
   "401874298": {
    "league": "ncaaf",
-   "fairAway": 28.20294784580499,
-   "fairHome": 71.797052154195,
-   "modelAway": 27.45026728640174,
-   "modelHome": 72.54973271359825,
+   "fairAway": 29.49668357393679,
+   "fairHome": 70.50331642606321,
+   "modelAway": 28.097135150467643,
+   "modelHome": 71.90286484953236,
    "auto": true,
    "models": {
     "ESPN": [
@@ -580,11 +580,11 @@
    "kalshiHome": 71,
    "rawAway": 26.697586726998495,
    "rawHome": 73.3024132730015,
-   "netEdge": 0.1,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401935635": {
    "league": "ncaaf",
@@ -833,14 +833,15 @@
     ]
    },
    "kalshiAway": 59,
-   "kalshiHome": 43,
+   "kalshiHome": 42,
    "rawAway": 50.36115374437682,
    "rawHome": 49.638846255623186,
-   "netEdge": 0.9,
+   "netEdge": 2.0,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "sideLeans": 1
+   "note": "Model likes New Mexico, but Pinnacle has them at 42% vs Kalshi 42\u00a2. The sharp market disagrees with the model.",
+   "sideLeans": 2
   }
  },
  "topPlays": [],
