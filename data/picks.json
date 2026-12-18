@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T20:00-06:00",
+ "generated": "2026-12-17T20:30-06:00",
  "slateDate": "2026-12-17",
  "games": {
   "401873125": {
@@ -535,7 +535,7 @@
      87.2
     ]
    },
-   "kalshiAway": 74,
+   "kalshiAway": 75,
    "kalshiHome": 27,
    "rawAway": 13.223142927188036,
    "rawHome": 86.77685707281196,
@@ -624,10 +624,10 @@
   },
   "401874408": {
    "league": "ncaaf",
-   "fairAway": 21.809369951534734,
-   "fairHome": 78.19063004846527,
-   "modelAway": 23.749926010509547,
-   "modelHome": 76.25007398949045,
+   "fairAway": 20.863836017569547,
+   "fairHome": 79.13616398243045,
+   "modelAway": 23.277159043526957,
+   "modelHome": 76.72284095647304,
    "auto": true,
    "models": {
     "ESPN": [
@@ -643,7 +643,7 @@
    "kalshiHome": 80,
    "rawAway": 25.690482069484364,
    "rawHome": 74.30951793051563,
-   "netEdge": 1.6,
+   "netEdge": 1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -749,7 +749,7 @@
      41.8
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 60,
    "kalshiHome": 42,
    "rawAway": 55.026707624080956,
    "rawHome": 44.973292375919044,
@@ -757,7 +757,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874413": {
    "league": "ncaaf",
@@ -842,81 +842,6 @@
    "rating": "Pass",
    "sideLeans": 2
   },
-  "401920730": {
-   "league": "ncaab",
-   "fairAway": 3.3735943356934612,
-   "fairHome": 96.62640566430653,
-   "modelAway": 2.7,
-   "modelHome": 97.3,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     2.7,
-     97.3
-    ]
-   },
-   "kalshiAway": 1,
-   "kalshiHome": null,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401920724": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401911528": {
-   "league": "ncaab",
-   "fairAway": 32.90834926202535,
-   "fairHome": 67.09165073797466,
-   "modelAway": 31.508637643036312,
-   "modelHome": 68.49136235696369,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     27.0,
-     73.0
-    ],
-    "Pinnacle": [
-     33.2,
-     66.8
-    ]
-   },
-   "kalshiAway": 33,
-   "kalshiHome": 68,
-   "rawAway": 30.10892602404728,
-   "rawHome": 69.89107397595271,
-   "netEdge": -1.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401906812": {
-   "league": "ncaab",
-   "fairAway": 2.8047764509858375,
-   "fairHome": 97.19522354901417,
-   "modelAway": 1.6,
-   "modelHome": 98.4,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     1.6,
-     98.4
-    ]
-   },
-   "kalshiAway": 2,
-   "kalshiHome": 99,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
   "401921172": {
    "league": "ncaab",
    "fairAway": 4.641775983854692,
@@ -935,40 +860,10 @@
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 2
-  },
-  "401892953": {
-   "league": "nhl",
-   "fairAway": 63.094034378159755,
-   "fairHome": 36.905965621840245,
-   "modelAway": 63.11427345220811,
-   "modelHome": 36.88572654779189,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     62.9,
-     37.1
-    ],
-    "Pinnacle": [
-     63.4,
-     36.6
-    ]
-   },
-   "note": "Starters: Bussi vs Vejmelka (MoneyPuck)",
-   "kalshiAway": 55,
-   "kalshiHome": 47,
-   "rawAway": 63.13451252625647,
-   "rawHome": 36.865487473743535,
-   "netEdge": 6.4,
-   "priceSource": "Kalshi ask",
-   "pick": "Hurricanes to win",
-   "side": "away",
-   "buyAt": 60,
-   "rating": "Value",
-   "sideLeans": 1
   }
  },
  "topPlays": [],
- "notes": "Dec 17: 15 NFL, 17 CFB, 5 CBB, 1 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 17: 15 NFL, 17 CFB, 1 CBB. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
