@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T21:00-06:00",
+ "generated": "2026-12-17T21:30-06:00",
  "slateDate": "2026-12-17",
  "games": {
   "401873125": {
    "league": "nfl",
-   "fairAway": 83.26266458379827,
-   "fairHome": 16.73733541620174,
-   "modelAway": 84.46373394825918,
-   "modelHome": 15.536266051740832,
+   "fairAway": 83.23835065370432,
+   "fairHome": 16.761649346295673,
+   "modelAway": 84.45157698321219,
+   "modelHome": 15.548423016787797,
    "auto": true,
    "models": {
     "ESPN": [
@@ -303,10 +303,10 @@
   },
   "401873137": {
    "league": "nfl",
-   "fairAway": 72.23332276867532,
-   "fairHome": 27.76667723132467,
-   "modelAway": 75.00646269841795,
-   "modelHome": 24.993537301582055,
+   "fairAway": 72.2911696151704,
+   "fairHome": 27.708830384829586,
+   "modelAway": 75.03538612166548,
+   "modelHome": 24.96461387833451,
    "auto": true,
    "models": {
     "ESPN": [
@@ -535,13 +535,13 @@
      87.2
     ]
    },
-   "kalshiAway": 75,
-   "kalshiHome": 27,
+   "kalshiAway": 71,
+   "kalshiHome": 30,
    "rawAway": 13.223142927188036,
    "rawHome": 86.77685707281196,
-   "netEdge": 58.6,
+   "netEdge": 55.5,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 60 pts above market on Texas",
+   "pick": "Check news: ESPN is 57 pts above market on Texas",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -561,10 +561,10 @@
   },
   "401874298": {
    "league": "ncaaf",
-   "fairAway": 25.91283863368669,
-   "fairHome": 74.0871613663133,
-   "modelAway": 26.305212680342592,
-   "modelHome": 73.6947873196574,
+   "fairAway": 28.20294784580499,
+   "fairHome": 71.797052154195,
+   "modelAway": 27.45026728640174,
+   "modelHome": 72.54973271359825,
    "auto": true,
    "models": {
     "ESPN": [
@@ -576,15 +576,15 @@
      73.6
     ]
    },
-   "kalshiAway": 27,
-   "kalshiHome": 74,
+   "kalshiAway": 30,
+   "kalshiHome": 71,
    "rawAway": 26.697586726998495,
    "rawHome": 73.3024132730015,
-   "netEdge": -1.7,
+   "netEdge": 0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401935635": {
    "league": "ncaaf",
@@ -840,7 +840,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   }
  },
  "topPlays": [],
