@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-18T21:30-06:00",
+ "generated": "2026-12-18T22:00-06:00",
  "slateDate": "2026-12-18",
  "games": {
   "401873125": {
    "league": "nfl",
-   "fairAway": 84.26603989821487,
-   "fairHome": 15.733960101785124,
-   "modelAway": 84.66292883914686,
-   "modelHome": 15.337071160853146,
+   "fairAway": 84.2877094972067,
+   "fairHome": 15.712290502793296,
+   "modelAway": 84.67376363864278,
+   "modelHome": 15.326236361357232,
    "auto": true,
    "models": {
     "ESPN": [
@@ -85,10 +85,10 @@
   },
   "401873131": {
    "league": "nfl",
-   "fairAway": 52.078774617067836,
-   "fairHome": 47.921225382932164,
-   "modelAway": 53.33575271167212,
-   "modelHome": 46.664247288327886,
+   "fairAway": 51.76079587973764,
+   "fairHome": 48.239204120262364,
+   "modelAway": 53.176763343007025,
+   "modelHome": 46.82323665699298,
    "auto": true,
    "models": {
     "ESPN": [
@@ -104,7 +104,7 @@
    "kalshiHome": 49,
    "rawAway": 54.59273080627641,
    "rawHome": 45.4072691937236,
-   "netEdge": -0.4,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -141,10 +141,10 @@
   },
   "401873128": {
    "league": "nfl",
-   "fairAway": 44.47196577347444,
-   "fairHome": 55.528034226525556,
-   "modelAway": 41.1580371900579,
-   "modelHome": 58.8419628099421,
+   "fairAway": 44.28236519927064,
+   "fairHome": 55.717634800729364,
+   "modelAway": 41.063236902956,
+   "modelHome": 58.93676309704401,
    "auto": true,
    "models": {
     "ESPN": [
@@ -160,7 +160,7 @@
    "kalshiHome": 58,
    "rawAway": 37.844108606641356,
    "rawHome": 62.155891393358644,
-   "netEdge": -0.9,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -237,11 +237,11 @@
      37.3
     ]
    },
-   "kalshiAway": 63,
+   "kalshiAway": 64,
    "kalshiHome": 38,
    "rawAway": 62.44541478943948,
    "rawHome": 37.55458521056052,
-   "netEdge": -2.0,
+   "netEdge": -2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
