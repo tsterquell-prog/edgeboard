@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T23:00-06:00",
+ "generated": "2026-12-18T23:30-06:00",
  "slateDate": "2026-12-18",
  "games": {
   "401873125": {
@@ -31,10 +31,10 @@
   },
   "401873126": {
    "league": "nfl",
-   "fairAway": 39.22699740409576,
-   "fairHome": 60.77300259590424,
-   "modelAway": 39.469013447592374,
-   "modelHome": 60.530986552407626,
+   "fairAway": 39.17629331993973,
+   "fairHome": 60.823706680060276,
+   "modelAway": 39.44366140551436,
+   "modelHome": 60.55633859448564,
    "auto": true,
    "models": {
     "ESPN": [
@@ -54,7 +54,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401873133": {
    "league": "nfl",
@@ -195,10 +195,10 @@
   },
   "401873127": {
    "league": "nfl",
-   "fairAway": 30.898486321344258,
-   "fairHome": 69.10151367865575,
-   "modelAway": 28.694498914398082,
-   "modelHome": 71.30550108560192,
+   "fairAway": 30.87514161917199,
+   "fairHome": 69.124858380828,
+   "modelAway": 28.68282656331195,
+   "modelHome": 71.31717343668805,
    "auto": true,
    "models": {
     "ESPN": [
@@ -357,10 +357,10 @@
   },
   "401873138": {
    "league": "nfl",
-   "fairAway": 35.32182103610675,
-   "fairHome": 64.67817896389325,
-   "modelAway": 38.66588307389273,
-   "modelHome": 61.334116926107264,
+   "fairAway": 35.358219336888475,
+   "fairHome": 64.64178066311152,
+   "modelAway": 38.68408222428359,
+   "modelHome": 61.3159177757164,
    "auto": true,
    "models": {
     "ESPN": [
@@ -385,10 +385,10 @@
   },
   "401873139": {
    "league": "nfl",
-   "fairAway": 17.605633802816904,
-   "fairHome": 82.3943661971831,
-   "modelAway": 16.52515520737485,
-   "modelHome": 83.47484479262515,
+   "fairAway": 17.518752467429927,
+   "fairHome": 82.48124753257008,
+   "modelAway": 16.481714539681363,
+   "modelHome": 83.51828546031864,
    "auto": true,
    "models": {
     "ESPN": [
@@ -648,7 +648,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874412": {
    "league": "ncaaf",
