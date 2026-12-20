@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T15:30-06:00",
+ "generated": "2026-12-20T16:00-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873138": {
    "league": "nfl",
-   "fairAway": 38.07517822423849,
-   "fairHome": 61.92482177576151,
-   "modelAway": 40.153625006871465,
-   "modelHome": 59.846374993128535,
+   "fairAway": 38.40330350997935,
+   "fairHome": 61.59669649002064,
+   "modelAway": 40.3176876497419,
+   "modelHome": 59.6823123502581,
    "auto": true,
    "models": {
     "ESPN": [
@@ -19,15 +19,15 @@
      64.8
     ]
    },
-   "kalshiAway": 36,
+   "kalshiAway": 37,
    "kalshiHome": 65,
    "rawAway": 42.232071789504445,
    "rawHome": 57.767928210495555,
-   "netEdge": 2.5,
+   "netEdge": 1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Lions, but Pinnacle has them at 35% vs Kalshi 36\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Lions, but Pinnacle has them at 35% vs Kalshi 37\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401873139": {
@@ -404,14 +404,14 @@
     ]
    },
    "kalshiAway": 63,
-   "kalshiHome": 39,
+   "kalshiHome": 38,
    "rawAway": 60.71418338108883,
    "rawHome": 39.28581661891118,
    "netEdge": -2.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874419": {
    "league": "ncaaf",
@@ -493,29 +493,6 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401925920": {
-   "league": "ncaab",
-   "fairAway": 10.410192666252332,
-   "fairHome": 89.58980733374767,
-   "modelAway": 11.739912493116877,
-   "modelHome": 88.26008750688312,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     12.5,
-     87.5
-    ],
-    "Pinnacle": [
-     11.0,
-     89.0
-    ]
-   },
-   "kalshiAway": 55,
-   "kalshiHome": 47,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
    "sideLeans": 0
   },
   "401920163": {
@@ -658,7 +635,7 @@
     ]
    },
    "kalshiAway": 75,
-   "kalshiHome": 27,
+   "kalshiHome": 26,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -741,10 +718,10 @@
   },
   "401892971": {
    "league": "nhl",
-   "fairAway": 50.43297540699688,
-   "fairHome": 49.56702459300312,
-   "modelAway": 52.147026762928164,
-   "modelHome": 47.852973237071836,
+   "fairAway": 48.91657638136511,
+   "fairHome": 51.08342361863488,
+   "modelAway": 51.38882725011227,
+   "modelHome": 48.61117274988772,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -756,12 +733,12 @@
      47.4
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Sogaard vs Postava (MoneyPuck)",
    "kalshiAway": 50,
    "kalshiHome": 51,
    "rawAway": 53.86107811885944,
    "rawHome": 46.13892188114056,
-   "netEdge": 0.4,
+   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -769,10 +746,10 @@
   },
   "401892973": {
    "league": "nhl",
-   "fairAway": 52.17391304347826,
-   "fairHome": 47.82608695652174,
-   "modelAway": 54.28327074054418,
-   "modelHome": 45.71672925945582,
+   "fairAway": 54.27435387673957,
+   "fairHome": 45.72564612326044,
+   "modelAway": 55.333491157174834,
+   "modelHome": 44.666508842825166,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -784,16 +761,16 @@
      46.2
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 52,
-   "kalshiHome": 47,
+   "note": "Starters: DeSmith vs Skinner (MoneyPuck)",
+   "kalshiAway": 54,
+   "kalshiHome": 46,
    "rawAway": 56.3926284376101,
    "rawHome": 43.6073715623899,
-   "netEdge": 0.5,
+   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892972": {
    "league": "nhl",
@@ -939,7 +916,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 20: 2 NFL, 16 CFB, 10 CBB, 7 NHL. 3 plays after Kalshi fees.",
+ "notes": "Dec 20: 2 NFL, 16 CFB, 9 CBB, 7 NHL. 3 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
