@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:00-06:00",
+ "generated": "2026-12-20T16:30-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873138": {
@@ -136,7 +136,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874410": {
    "league": "ncaaf",
@@ -357,7 +357,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874417": {
    "league": "ncaaf",
@@ -438,7 +438,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874420": {
    "league": "ncaaf",
@@ -495,30 +495,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401920163": {
-   "league": "ncaab",
-   "fairAway": 22.674428923874267,
-   "fairHome": 77.32557107612573,
-   "modelAway": 26.237214461937132,
-   "modelHome": 73.76278553806287,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     29.8,
-     70.2
-    ]
-   },
-   "kalshiAway": 23,
-   "kalshiHome": 79,
-   "rawAway": 29.799999999999997,
-   "rawHome": 70.2,
-   "netEdge": 2.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Utah Tech to win",
-   "side": "away",
-   "buyAt": 23,
-   "rating": "Lean"
-  },
   "401925884": {
    "league": "ncaab",
    "fairAway": 17.20794958797867,
@@ -548,10 +524,10 @@
   },
   "401923266": {
    "league": "ncaab",
-   "fairAway": 66.64064163531835,
-   "fairHome": 33.359358364681675,
-   "modelAway": 71.17032081765917,
-   "modelHome": 28.82967918234084,
+   "fairAway": 65.69929355598327,
+   "fairHome": 34.30070644401673,
+   "modelAway": 70.69964677799163,
+   "modelHome": 29.30035322200837,
    "auto": true,
    "models": {
     "ESPN": [
@@ -563,7 +539,7 @@
    "kalshiHome": null,
    "rawAway": 75.7,
    "rawHome": 24.3,
-   "netEdge": 70.1,
+   "netEdge": 69.6,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 75 pts above market on Colorado St",
    "rating": "Check",
@@ -635,7 +611,7 @@
     ]
    },
    "kalshiAway": 75,
-   "kalshiHome": 26,
+   "kalshiHome": 27,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 0
@@ -680,7 +656,7 @@
     ]
    },
    "kalshiAway": 27,
-   "kalshiHome": 74,
+   "kalshiHome": 73,
    "rawAway": 27.838857394772504,
    "rawHome": 72.1611426052275,
    "netEdge": -0.3,
@@ -711,62 +687,6 @@
    "rawAway": 52.24539996019196,
    "rawHome": 47.75460003980804,
    "netEdge": -0.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401892971": {
-   "league": "nhl",
-   "fairAway": 48.91657638136511,
-   "fairHome": 51.08342361863488,
-   "modelAway": 51.38882725011227,
-   "modelHome": 48.61117274988772,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     55.1,
-     44.9
-    ],
-    "Pinnacle": [
-     52.6,
-     47.4
-    ]
-   },
-   "note": "Starters: Sogaard vs Postava (MoneyPuck)",
-   "kalshiAway": 50,
-   "kalshiHome": 51,
-   "rawAway": 53.86107811885944,
-   "rawHome": 46.13892188114056,
-   "netEdge": -0.4,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401892973": {
-   "league": "nhl",
-   "fairAway": 54.27435387673957,
-   "fairHome": 45.72564612326044,
-   "modelAway": 55.333491157174834,
-   "modelHome": 44.666508842825166,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     59.0,
-     41.0
-    ],
-    "Pinnacle": [
-     53.8,
-     46.2
-    ]
-   },
-   "note": "Starters: DeSmith vs Skinner (MoneyPuck)",
-   "kalshiAway": 54,
-   "kalshiHome": 46,
-   "rawAway": 56.3926284376101,
-   "rawHome": 43.6073715623899,
-   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -846,11 +766,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 53,
-   "kalshiHome": 48,
+   "kalshiAway": 52,
+   "kalshiHome": 49,
    "rawAway": 44.60076335877863,
    "rawHome": 55.39923664122138,
-   "netEdge": 4.0,
+   "netEdge": 3.0,
    "priceSource": "Kalshi ask",
    "pick": "Islanders to win",
    "side": "home",
@@ -916,7 +836,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 20: 2 NFL, 16 CFB, 9 CBB, 7 NHL. 3 plays after Kalshi fees.",
+ "notes": "Dec 20: 2 NFL, 16 CFB, 8 CBB, 5 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
