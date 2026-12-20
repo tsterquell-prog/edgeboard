@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T10:00-06:00",
+ "generated": "2026-12-20T10:30-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873133": {
    "league": "nfl",
-   "fairAway": 12.623985572587914,
-   "fairHome": 87.37601442741207,
-   "modelAway": 12.86891903616365,
-   "modelHome": 87.13108096383635,
+   "fairAway": 12.480499219968799,
+   "fairHome": 87.51950078003121,
+   "modelAway": 12.797175859854091,
+   "modelHome": 87.2028241401459,
    "auto": true,
    "models": {
     "ESPN": [
@@ -19,11 +19,11 @@
      86.7
     ]
    },
-   "kalshiAway": 12,
+   "kalshiAway": 13,
    "kalshiHome": 89,
    "rawAway": 13.113852499739384,
    "rawHome": 86.88614750026062,
-   "netEdge": 0.1,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -142,10 +142,10 @@
   },
   "401873127": {
    "league": "nfl",
-   "fairAway": 28.505398528800658,
-   "fairHome": 71.49460147119933,
-   "modelAway": 27.523515175887514,
-   "modelHome": 72.47648482411248,
+   "fairAway": 28.523367220068746,
+   "fairHome": 71.47663277993125,
+   "modelAway": 27.532499521521558,
+   "modelHome": 72.46750047847843,
    "auto": true,
    "models": {
     "ESPN": [
@@ -169,10 +169,10 @@
   },
   "401873129": {
    "league": "nfl",
-   "fairAway": 60.823706680060276,
-   "fairHome": 39.17629331993973,
-   "modelAway": 61.39097171309312,
-   "modelHome": 38.60902828690688,
+   "fairAway": 60.77300259590424,
+   "fairHome": 39.22699740409576,
+   "modelAway": 61.36561967101511,
+   "modelHome": 38.63438032898489,
    "auto": true,
    "models": {
     "ESPN": [
@@ -196,10 +196,10 @@
   },
   "401873132": {
    "league": "nfl",
-   "fairAway": 35.44244959618849,
-   "fairHome": 64.55755040381152,
-   "modelAway": 34.85216947806997,
-   "modelHome": 65.14783052193005,
+   "fairAway": 35.5638745905475,
+   "fairHome": 64.43612540945252,
+   "modelAway": 34.91288197524947,
+   "modelHome": 65.08711802475054,
    "auto": true,
    "models": {
     "ESPN": [
@@ -223,10 +223,10 @@
   },
   "401873135": {
    "league": "nfl",
-   "fairAway": 67.3177032369173,
-   "fairHome": 32.682296763082704,
-   "modelAway": 65.28305971165099,
-   "modelHome": 34.716940288349015,
+   "fairAway": 66.01936576584254,
+   "fairHome": 33.98063423415746,
+   "modelAway": 64.6338909761136,
+   "modelHome": 35.366109023886395,
    "auto": true,
    "models": {
     "ESPN": [
@@ -242,7 +242,7 @@
    "kalshiHome": 34,
    "rawAway": 63.248416186384674,
    "rawHome": 36.751583813615326,
-   "netEdge": -0.9,
+   "netEdge": -0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -304,10 +304,10 @@
   },
   "401873138": {
    "league": "nfl",
-   "fairAway": 37.346335390839776,
-   "fairHome": 62.65366460916022,
-   "modelAway": 39.78920359017211,
-   "modelHome": 60.210796409827886,
+   "fairAway": 37.98184413975163,
+   "fairHome": 62.018155860248356,
+   "modelAway": 40.10695796462804,
+   "modelHome": 59.893042035371955,
    "auto": true,
    "models": {
     "ESPN": [
@@ -319,23 +319,23 @@
      64.8
     ]
    },
-   "kalshiAway": 35,
+   "kalshiAway": 36,
    "kalshiHome": 65,
    "rawAway": 42.232071789504445,
    "rawHome": 57.767928210495555,
-   "netEdge": 3.2,
+   "netEdge": 2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Lions, but Pinnacle has them at 35% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Lions, but Pinnacle has them at 35% vs Kalshi 36\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401873139": {
    "league": "nfl",
-   "fairAway": 17.967700292436177,
-   "fairHome": 82.03229970756382,
-   "modelAway": 16.71377113624814,
-   "modelHome": 83.28622886375186,
+   "fairAway": 17.905384180436013,
+   "fairHome": 82.094615819564,
+   "modelAway": 16.68261308024806,
+   "modelHome": 83.31738691975195,
    "auto": true,
    "models": {
     "ESPN": [
@@ -454,7 +454,7 @@
     ]
    },
    "kalshiAway": 25,
-   "kalshiHome": 76,
+   "kalshiHome": 77,
    "rawAway": 26.717614508763884,
    "rawHome": 73.28238549123611,
    "netEdge": -1.8,
@@ -621,10 +621,10 @@
     ]
    },
    "kalshiAway": 54,
-   "kalshiHome": 46,
+   "kalshiHome": 47,
    "rawAway": 51.85821096332744,
    "rawHome": 48.14178903667256,
-   "netEdge": -0.8,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -675,14 +675,14 @@
     ]
    },
    "kalshiAway": 42,
-   "kalshiHome": 58,
+   "kalshiHome": 59,
    "rawAway": 40.69490304808887,
    "rawHome": 59.305096951911125,
    "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874418": {
    "league": "ncaaf",
@@ -755,7 +755,7 @@
      38.2
     ]
    },
-   "kalshiAway": 62,
+   "kalshiAway": 61,
    "kalshiHome": 40,
    "rawAway": 54.11550649421973,
    "rawHome": 45.88449350578027,
@@ -805,10 +805,10 @@
   },
   "401920779": {
    "league": "ncaab",
-   "fairAway": 61.73677069199457,
-   "fairHome": 38.26322930800543,
-   "modelAway": 53.90591074201325,
-   "modelHome": 46.09408925798675,
+   "fairAway": 63.474924367267626,
+   "fairHome": 36.525075632732374,
+   "modelAway": 54.774987579649775,
+   "modelHome": 45.225012420350225,
    "auto": true,
    "models": {
     "ESPN": [
@@ -824,7 +824,7 @@
    "kalshiHome": 38,
    "rawAway": 46.07505079203192,
    "rawHome": 53.92494920796807,
-   "netEdge": 6.4,
+   "netEdge": 5.6,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 16 pts above market on Colgate",
    "rating": "Check",
@@ -849,7 +849,7 @@
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401909560": {
    "league": "ncaab",
@@ -967,15 +967,14 @@
      42.4
     ]
    },
-   "kalshiAway": 58,
+   "kalshiAway": 59,
    "kalshiHome": 43,
    "rawAway": 64.92758913412564,
    "rawHome": 35.07241086587436,
-   "netEdge": 1.1,
+   "netEdge": 0.1,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Delaware, but Pinnacle has them at 58% vs Kalshi 58\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401919045": {
@@ -1168,7 +1167,7 @@
    "kalshiHome": 95,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401906789": {
    "league": "ncaab",
@@ -1216,7 +1215,7 @@
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401926014": {
    "league": "ncaab",
@@ -1468,10 +1467,10 @@
     ]
    },
    "kalshiAway": 19,
-   "kalshiHome": 83,
+   "kalshiHome": 82,
    "rawAway": 16.8,
    "rawHome": 83.2,
-   "netEdge": -2.0,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -1518,8 +1517,8 @@
      5.7
     ]
    },
-   "kalshiAway": 77,
-   "kalshiHome": 24,
+   "kalshiAway": 78,
+   "kalshiHome": 23,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
@@ -1537,11 +1536,11 @@
      24.6
     ]
    },
-   "kalshiAway": 76,
-   "kalshiHome": 26,
+   "kalshiAway": 74,
+   "kalshiHome": 27,
    "rawAway": 75.4,
    "rawHome": 24.6,
-   "netEdge": -2.1,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -1563,11 +1562,11 @@
      74.0
     ]
    },
-   "kalshiAway": 28,
-   "kalshiHome": 73,
+   "kalshiAway": 27,
+   "kalshiHome": 74,
    "rawAway": 27.838857394772504,
    "rawHome": 72.1611426052275,
-   "netEdge": -1.8,
+   "netEdge": -0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1602,10 +1601,10 @@
   },
   "401892970": {
    "league": "nhl",
-   "fairAway": 50.0,
-   "fairHome": 50.0,
-   "modelAway": 49.65807470730348,
-   "modelHome": 50.34192529269652,
+   "fairAway": 49.56702459300312,
+   "fairHome": 50.43297540699688,
+   "modelAway": 49.44158700380504,
+   "modelHome": 50.55841299619496,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -1622,7 +1621,7 @@
    "kalshiHome": 53,
    "rawAway": 49.316149414606954,
    "rawHome": 50.683850585393046,
-   "netEdge": -1.1,
+   "netEdge": -1.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1816,11 +1815,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 26,
+   "kalshiAway": 25,
    "kalshiHome": 76,
    "rawAway": 26.702642629368864,
    "rawHome": 73.29735737063115,
-   "netEdge": -0.7,
+   "netEdge": 0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
