@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T21:30-06:00",
+ "generated": "2026-12-19T22:00-06:00",
  "slateDate": "2026-12-19",
  "games": {
   "401873133": {
    "league": "nfl",
-   "fairAway": 13.161225006327513,
-   "fairHome": 86.83877499367249,
-   "modelAway": 13.082553580571613,
-   "modelHome": 86.91744641942839,
+   "fairAway": 13.17304003069446,
+   "fairHome": 86.82695996930553,
+   "modelAway": 13.088461092755086,
+   "modelHome": 86.91153890724492,
    "auto": true,
    "models": {
     "ESPN": [
@@ -58,10 +58,10 @@
   },
   "401873130": {
    "league": "nfl",
-   "fairAway": 43.038594772385316,
-   "fairHome": 56.961405227614684,
-   "modelAway": 41.106606216024986,
-   "modelHome": 58.893393783975014,
+   "fairAway": 42.928940388105545,
+   "fairHome": 57.07105961189446,
+   "modelAway": 41.0517790238851,
+   "modelHome": 58.9482209761149,
    "auto": true,
    "models": {
     "ESPN": [
@@ -77,7 +77,7 @@
    "kalshiHome": 68,
    "rawAway": 39.17461765966466,
    "rawHome": 60.82538234033534,
-   "netEdge": 6.6,
+   "netEdge": 6.5,
    "priceSource": "Kalshi ask",
    "pick": "Browns to win",
    "side": "away",
@@ -195,10 +195,10 @@
   },
   "401873132": {
    "league": "nfl",
-   "fairAway": 34.81239365989075,
-   "fairHome": 65.18760634010926,
-   "modelAway": 34.76662926727663,
-   "modelHome": 65.23337073272339,
+   "fairAway": 34.929577464788736,
+   "fairHome": 65.07042253521126,
+   "modelAway": 34.825221169725616,
+   "modelHome": 65.17477883027439,
    "auto": true,
    "models": {
     "ESPN": [
@@ -222,10 +222,10 @@
   },
   "401873135": {
    "league": "nfl",
-   "fairAway": 65.68201563857515,
-   "fairHome": 34.317984361424855,
-   "modelAway": 64.61809248763825,
-   "modelHome": 35.38190751236175,
+   "fairAway": 65.79518111289748,
+   "fairHome": 34.204818887102526,
+   "modelAway": 64.67467522479942,
+   "modelHome": 35.325324775200585,
    "auto": true,
    "models": {
     "ESPN": [
@@ -249,10 +249,10 @@
   },
   "401873137": {
    "league": "nfl",
-   "fairAway": 71.82216656230432,
-   "fairHome": 28.177833437695675,
-   "modelAway": 74.75838541157358,
-   "modelHome": 25.241614588426412,
+   "fairAway": 71.97459405410733,
+   "fairHome": 28.025405945892658,
+   "modelAway": 74.83459915747508,
+   "modelHome": 25.165400842524903,
    "auto": true,
    "models": {
     "ESPN": [
@@ -268,7 +268,7 @@
    "kalshiHome": 26,
    "rawAway": 77.69460426084285,
    "rawHome": 22.30539573915715,
-   "netEdge": -1.6,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -369,13 +369,13 @@
      42.9
     ]
    },
-   "kalshiAway": 72,
-   "kalshiHome": 30,
+   "kalshiAway": 73,
+   "kalshiHome": 29,
    "rawAway": 57.10000000000001,
    "rawHome": 42.9,
-   "netEdge": 5.0,
+   "netEdge": 6.0,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 13 pts above market on MTSU",
+   "pick": "Check news: ESPN is 14 pts above market on MTSU",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise."
@@ -397,15 +397,15 @@
      81.5
     ]
    },
-   "kalshiAway": 20,
+   "kalshiAway": 19,
    "kalshiHome": 81,
    "rawAway": 24.34477314748969,
    "rawHome": 75.65522685251031,
-   "netEdge": 1.0,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes W Michigan, but Pinnacle has them at 18% vs Kalshi 20\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes W Michigan, but Pinnacle has them at 18% vs Kalshi 19\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874409": {
@@ -452,14 +452,15 @@
      78.2
     ]
    },
-   "kalshiAway": 23,
+   "kalshiAway": 22,
    "kalshiHome": 80,
    "rawAway": 26.81338829554179,
    "rawHome": 73.18661170445822,
-   "netEdge": 0.3,
+   "netEdge": 1.4,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes Toledo, but Pinnacle has them at 22% vs Kalshi 22\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874411": {
