@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T20:00-06:00",
+ "generated": "2026-12-20T20:30-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873139": {
    "league": "nfl",
-   "fairAway": 17.80185758513932,
-   "fairHome": 82.19814241486068,
-   "modelAway": 16.653016682357155,
-   "modelHome": 83.34698331764285,
+   "fairAway": 17.771216801129537,
+   "fairHome": 82.22878319887045,
+   "modelAway": 16.637696290352267,
+   "modelHome": 83.36230370964773,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 85,
    "rawAway": 15.504175779574993,
    "rawHome": 84.49582422042502,
-   "netEdge": -1.3,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -100,7 +100,7 @@
      43.9
     ]
    },
-   "kalshiAway": 55,
+   "kalshiAway": 56,
    "kalshiHome": 45,
    "rawAway": 50.528064992614475,
    "rawHome": 49.471935007385525,
@@ -279,10 +279,10 @@
   },
   "401874415": {
    "league": "ncaaf",
-   "fairAway": 54.27435387673957,
-   "fairHome": 45.72564612326044,
-   "modelAway": 53.0662824200335,
-   "modelHome": 46.9337175799665,
+   "fairAway": 53.24675324675325,
+   "fairHome": 46.75324675324675,
+   "modelAway": 52.55248210504034,
+   "modelHome": 47.44751789495966,
    "auto": true,
    "models": {
     "ESPN": [
@@ -298,7 +298,7 @@
    "kalshiHome": 47,
    "rawAway": 51.85821096332744,
    "rawHome": 48.14178903667256,
-   "netEdge": -1.8,
+   "netEdge": -1.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -348,11 +348,11 @@
      56.6
     ]
    },
-   "kalshiAway": 42,
+   "kalshiAway": 43,
    "kalshiHome": 59,
    "rawAway": 40.69490304808887,
    "rawHome": 59.305096951911125,
-   "netEdge": -1.5,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -468,10 +468,10 @@
   },
   "401930158": {
    "league": "ncaab",
-   "fairAway": 28.3743983909202,
-   "fairHome": 71.62560160907981,
-   "modelAway": 28.566302116183326,
-   "modelHome": 71.43369788381668,
+   "fairAway": 29.228132460059992,
+   "fairHome": 70.77186753994002,
+   "modelAway": 28.993169150753225,
+   "modelHome": 71.00683084924678,
    "auto": true,
    "models": {
     "ESPN": [
@@ -484,14 +484,14 @@
     ]
    },
    "kalshiAway": 29,
-   "kalshiHome": 72,
+   "kalshiHome": 73,
    "rawAway": 28.758205841446454,
    "rawHome": 71.24179415855355,
-   "netEdge": -1.9,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401929008": {
    "league": "ncaab",
