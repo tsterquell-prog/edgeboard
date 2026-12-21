@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:30-06:00",
+ "generated": "2026-12-20T23:00-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873139": {
@@ -43,12 +43,12 @@
     ]
    },
    "kalshiAway": 71,
-   "kalshiHome": 31,
+   "kalshiHome": 30,
    "rawAway": 57.10000000000001,
    "rawHome": 42.9,
-   "netEdge": 3.9,
+   "netEdge": 5.0,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on MTSU",
+   "pick": "Check news: ESPN is 13 pts above market on MTSU",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise."
@@ -100,7 +100,7 @@
      43.9
     ]
    },
-   "kalshiAway": 55,
+   "kalshiAway": 56,
    "kalshiHome": 45,
    "rawAway": 50.528064992614475,
    "rawHome": 49.471935007385525,
@@ -108,7 +108,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874410": {
    "league": "ncaaf",
@@ -154,15 +154,15 @@
      74.7
     ]
    },
-   "kalshiAway": 26,
-   "kalshiHome": 75,
+   "kalshiAway": 25,
+   "kalshiHome": 76,
    "rawAway": 31.665353222628767,
    "rawHome": 68.33464677737123,
-   "netEdge": 1.8,
+   "netEdge": 2.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Arizona St, but Pinnacle has them at 25% vs Kalshi 26\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Arizona St, but Pinnacle has them at 25% vs Kalshi 25\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874412": {
@@ -209,13 +209,13 @@
      75.7
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 75,
    "rawAway": 36.84574898785425,
    "rawHome": 63.15425101214575,
-   "netEdge": 4.7,
+   "netEdge": 3.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on UTSA",
+   "pick": "Check news: ESPN is 11 pts above market on UTSA",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -238,7 +238,7 @@
      53.8
     ]
    },
-   "kalshiAway": 46,
+   "kalshiAway": 47,
    "kalshiHome": 55,
    "rawAway": 38.55779390785726,
    "rawHome": 61.44220609214274,
