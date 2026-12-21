@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:00-06:00",
+ "generated": "2026-12-20T22:30-06:00",
  "slateDate": "2026-12-20",
  "games": {
   "401873139": {
@@ -43,12 +43,12 @@
     ]
    },
    "kalshiAway": 71,
-   "kalshiHome": 30,
+   "kalshiHome": 31,
    "rawAway": 57.10000000000001,
    "rawHome": 42.9,
-   "netEdge": 5.0,
+   "netEdge": 3.9,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 13 pts above market on MTSU",
+   "pick": "Check news: ESPN is 12 pts above market on MTSU",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise."
@@ -100,7 +100,7 @@
      43.9
     ]
    },
-   "kalshiAway": 56,
+   "kalshiAway": 55,
    "kalshiHome": 45,
    "rawAway": 50.528064992614475,
    "rawHome": 49.471935007385525,
@@ -321,10 +321,10 @@
     ]
    },
    "kalshiAway": 47,
-   "kalshiHome": 55,
+   "kalshiHome": 54,
    "rawAway": 44.52862615876293,
    "rawHome": 55.47137384123707,
-   "netEdge": -1.9,
+   "netEdge": -0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -374,11 +374,11 @@
      35.1
     ]
    },
-   "kalshiAway": 63,
+   "kalshiAway": 64,
    "kalshiHome": 38,
    "rawAway": 60.71418338108883,
    "rawHome": 39.28581661891118,
-   "netEdge": -2.0,
+   "netEdge": -2.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -428,7 +428,7 @@
      38.2
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 62,
    "kalshiHome": 40,
    "rawAway": 54.11550649421973,
    "rawHome": 45.88449350578027,
