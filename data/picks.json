@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T11:30-06:00",
+ "generated": "2026-12-21T12:00-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401873139": {
    "league": "nfl",
-   "fairAway": 17.303532804614274,
-   "fairHome": 82.69646719538572,
-   "modelAway": 16.528409841509855,
-   "modelHome": 83.47159015849013,
+   "fairAway": 17.387897044057503,
+   "fairHome": 82.6121029559425,
+   "modelAway": 16.57059196123147,
+   "modelHome": 83.42940803876853,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 84,
    "rawAway": 15.753286878405437,
    "rawHome": 84.24671312159455,
-   "netEdge": -1.5,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -128,15 +128,14 @@
      75.2
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 75,
    "rawAway": 31.39975522561113,
    "rawHome": 68.60024477438887,
-   "netEdge": 2.0,
+   "netEdge": 1.0,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Arizona St, but Pinnacle has them at 25% vs Kalshi 25\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874412": {
@@ -447,7 +446,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 41,
+   "kalshiAway": 40,
    "kalshiHome": 65,
    "pick": "No line yet",
    "rating": "Skip",
@@ -740,8 +739,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 61,
-   "kalshiHome": 40,
+   "kalshiAway": 62,
+   "kalshiHome": 39,
    "pick": "No line yet",
    "rating": "Skip",
    "sideLeans": 1
@@ -993,7 +992,7 @@
      89.7
     ]
    },
-   "kalshiAway": 10,
+   "kalshiAway": 9,
    "kalshiHome": 92,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -1016,11 +1015,11 @@
      50.0
     ]
    },
-   "kalshiAway": 51,
-   "kalshiHome": 51,
+   "kalshiAway": 50,
+   "kalshiHome": 52,
    "rawAway": 52.3,
    "rawHome": 47.7,
-   "netEdge": -2.1,
+   "netEdge": -1.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1324,7 +1323,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401920823": {
    "league": "ncaab",
@@ -1496,7 +1495,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401913103": {
    "league": "ncaab",
@@ -1615,7 +1614,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 45,
-   "kalshiHome": 58,
+   "kalshiHome": 57,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -1659,7 +1658,7 @@
      64.2
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Binnington vs Markstrom (MoneyPuck)",
    "kalshiAway": 32,
    "kalshiHome": 69,
    "rawAway": 36.11041126705462,
