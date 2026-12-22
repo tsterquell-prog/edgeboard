@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:30-06:00",
+ "generated": "2026-12-21T20:00-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401874409": {
@@ -102,10 +102,10 @@
     ]
    },
    "kalshiAway": 58,
-   "kalshiHome": 43,
+   "kalshiHome": 42,
    "rawAway": 55.026707624080956,
    "rawHome": 44.973292375919044,
-   "netEdge": -1.9,
+   "netEdge": -0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -128,13 +128,13 @@
      75.6
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 25,
    "kalshiHome": 75,
    "rawAway": 36.90294111563838,
    "rawHome": 63.09705888436163,
-   "netEdge": 3.7,
+   "netEdge": 4.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 11 pts above market on UTSA",
+   "pick": "Check news: ESPN is 12 pts above market on UTSA",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -194,7 +194,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes New Mexico, but Pinnacle has them at 39% vs Kalshi 40\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401874415": {
    "league": "ncaaf",
@@ -213,7 +213,7 @@
      45.7
     ]
    },
-   "kalshiAway": 55,
+   "kalshiAway": 54,
    "kalshiHome": 47,
    "rawAway": 51.420778596603654,
    "rawHome": 48.579221403396346,
@@ -248,7 +248,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874417": {
    "league": "ncaaf",
@@ -348,7 +348,7 @@
      38.2
     ]
    },
-   "kalshiAway": 62,
+   "kalshiAway": 61,
    "kalshiHome": 40,
    "rawAway": 54.11550649421973,
    "rawHome": 45.88449350578027,
@@ -376,7 +376,7 @@
     ]
    },
    "kalshiAway": 41,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 42.67907191149355,
    "rawHome": 57.32092808850645,
    "netEdge": -1.0,
@@ -384,18 +384,6 @@
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
    "sideLeans": 0
-  },
-  "401942284": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 45,
-   "kalshiHome": 56,
-   "pick": "No line yet",
-   "rating": "Skip"
   },
   "401909748": {
    "league": "ncaab",
@@ -499,8 +487,8 @@
      28.6
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 73,
+   "note": "Starters: Vejmelka vs Merilainen (MoneyPuck)",
+   "kalshiAway": 72,
    "kalshiHome": 28,
    "rawAway": 70.29689592209374,
    "rawHome": 29.703104077906268,
@@ -508,7 +496,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892982": {
    "league": "nhl",
@@ -542,7 +530,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 21: 14 CFB, 5 CBB, 2 NHL. 1 plays after Kalshi fees.",
+ "notes": "Dec 21: 14 CFB, 4 CBB, 2 NHL. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
