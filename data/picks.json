@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:30-06:00",
+ "generated": "2026-12-21T23:00-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401874409": {
@@ -19,11 +19,11 @@
      45.4
     ]
    },
-   "kalshiAway": 54,
-   "kalshiHome": 47,
+   "kalshiAway": 55,
+   "kalshiHome": 46,
    "rawAway": 49.81307950286052,
    "rawHome": 50.18692049713948,
-   "netEdge": -0.8,
+   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -47,7 +47,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiHome": 78,
    "rawAway": 26.894193318883502,
    "rawHome": 73.10580668111649,
    "netEdge": -0.4,
@@ -73,15 +73,15 @@
      75.1
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 24,
    "kalshiHome": 76,
    "rawAway": 31.42949430022756,
    "rawHome": 68.57050569977244,
-   "netEdge": 2.0,
+   "netEdge": 3.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Arizona St, but Pinnacle has them at 25% vs Kalshi 25\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Arizona St, but Pinnacle has them at 25% vs Kalshi 24\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874412": {
@@ -128,13 +128,13 @@
      75.6
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 75,
    "rawAway": 36.90294111563838,
    "rawHome": 63.09705888436163,
-   "netEdge": 4.7,
+   "netEdge": 3.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on UTSA",
+   "pick": "Check news: ESPN is 11 pts above market on UTSA",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -225,10 +225,10 @@
   },
   "401874416": {
    "league": "ncaaf",
-   "fairAway": 44.8558885283451,
-   "fairHome": 55.1441114716549,
-   "modelAway": 44.427509727992685,
-   "modelHome": 55.57249027200731,
+   "fairAway": 43.650793650793645,
+   "fairHome": 56.34920634920635,
+   "modelAway": 43.82496228921696,
+   "modelHome": 56.17503771078303,
    "auto": true,
    "models": {
     "ESPN": [
@@ -244,7 +244,7 @@
    "kalshiHome": 55,
    "rawAway": 43.99913092764028,
    "rawHome": 56.00086907235971,
-   "netEdge": -1.2,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
