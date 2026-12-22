@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:30-06:00",
+ "generated": "2026-12-22T15:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874410": {
@@ -453,7 +453,7 @@
    "kalshiHome": 99,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401925844": {
    "league": "ncaab",
@@ -524,7 +524,7 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 32,
+   "kalshiAway": 31,
    "kalshiHome": 71,
    "pick": "No line yet",
    "rating": "Skip",
@@ -555,7 +555,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401909736": {
    "league": "ncaab",
@@ -570,8 +570,8 @@
      93.7
     ]
    },
-   "kalshiAway": 5,
-   "kalshiHome": 96,
+   "kalshiAway": 6,
+   "kalshiHome": 95,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
@@ -854,11 +854,11 @@
      70.5
     ]
    },
-   "kalshiAway": 28,
-   "kalshiHome": 73,
+   "kalshiAway": 29,
+   "kalshiHome": 72,
    "rawAway": 25.966662971701844,
    "rawHome": 74.03333702829815,
-   "netEdge": -1.9,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -900,7 +900,7 @@
      53.1
     ]
    },
-   "kalshiAway": 48,
+   "kalshiAway": 47,
    "kalshiHome": 54,
    "rawAway": 41.06627380827108,
    "rawHome": 58.93372619172892,
@@ -1122,7 +1122,7 @@
      42.2
     ]
    },
-   "kalshiAway": 58,
+   "kalshiAway": 59,
    "kalshiHome": 42,
    "rawAway": 55.18513513513514,
    "rawHome": 44.814864864864866,
@@ -1303,10 +1303,10 @@
   },
   "401911478": {
    "league": "ncaab",
-   "fairAway": 24.81069066289214,
-   "fairHome": 75.18930933710786,
-   "modelAway": 26.61673553281524,
-   "modelHome": 73.38326446718476,
+   "fairAway": 26.003701213307707,
+   "fairHome": 73.9962987866923,
+   "modelAway": 27.213240808023023,
+   "modelHome": 72.78675919197698,
    "auto": true,
    "models": {
     "ESPN": [
@@ -1318,16 +1318,14 @@
      74.3
     ]
    },
-   "kalshiAway": 24,
+   "kalshiAway": 25,
    "kalshiHome": 76,
    "rawAway": 28.42278040273834,
    "rawHome": 71.57721959726166,
-   "netEdge": 1.3,
+   "netEdge": 0.9,
    "priceSource": "Kalshi ask",
-   "pick": "UC San Diego to win",
-   "side": "away",
-   "buyAt": 24,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 1
   },
   "401929402": {
@@ -1891,11 +1889,11 @@
     ]
    },
    "note": "Starters: Ellis vs Murashov (MoneyPuck)",
-   "kalshiAway": 52,
+   "kalshiAway": 53,
    "kalshiHome": 48,
    "rawAway": 53.150969590127815,
    "rawHome": 46.849030409872185,
-   "netEdge": -1.3,
+   "netEdge": -2.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -2099,7 +2097,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 22: 15 CFB, 64 CBB, 11 NHL. 4 plays after Kalshi fees.",
+ "notes": "Dec 22: 15 CFB, 64 CBB, 11 NHL. 3 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
