@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:30-06:00",
+ "generated": "2026-12-22T12:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874409": {
@@ -19,15 +19,17 @@
      42.6
     ]
    },
-   "kalshiAway": 61,
-   "kalshiHome": 41,
+   "kalshiAway": 62,
+   "kalshiHome": 39,
    "rawAway": 51.20177222290392,
    "rawHome": 48.79822777709609,
-   "netEdge": 1.2,
+   "netEdge": 3.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
-   "rating": "Pass",
-   "note": "Model likes Miami OH, but Pinnacle has them at 43% vs Kalshi 41\u00a2. The sharp market disagrees with the model.",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
+   "pick": "Miami OH to win",
+   "side": "home",
+   "buyAt": 41,
+   "rating": "Lean",
    "sideLeans": 2
   },
   "401874410": {
@@ -509,10 +511,10 @@
   },
   "401923314": {
    "league": "ncaab",
-   "fairAway": 62.01583565161567,
-   "fairHome": 37.98416434838433,
-   "modelAway": 59.62002611986985,
-   "modelHome": 40.37997388013016,
+   "fairAway": 60.972850678733025,
+   "fairHome": 39.02714932126697,
+   "modelAway": 59.098533633428524,
+   "modelHome": 40.901466366571476,
    "auto": true,
    "models": {
     "ESPN": [
@@ -528,7 +530,7 @@
    "kalshiHome": 39,
    "rawAway": 57.22421658812402,
    "rawHome": 42.775783411875985,
-   "netEdge": -0.3,
+   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -536,10 +538,10 @@
   },
   "401921759": {
    "league": "ncaab",
-   "fairAway": 18.997109660740012,
-   "fairHome": 81.00289033925999,
-   "modelAway": 18.26834076763773,
-   "modelHome": 81.73165923236226,
+   "fairAway": 19.377765434358608,
+   "fairHome": 80.62223456564138,
+   "modelAway": 18.45866865444703,
+   "modelHome": 81.54133134555296,
    "auto": true,
    "models": {
     "ESPN": [
@@ -551,15 +553,15 @@
      81.1
     ]
    },
-   "kalshiAway": 18,
+   "kalshiAway": 19,
    "kalshiHome": 83,
    "rawAway": 17.539571874535454,
    "rawHome": 82.46042812546455,
-   "netEdge": -0.8,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401918965": {
    "league": "ncaab",
@@ -707,7 +709,7 @@
    "kalshiHome": 97,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401921040": {
    "league": "ncaab",
@@ -937,7 +939,7 @@
    "kalshiHome": null,
    "pick": "No line yet",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401917587": {
    "league": "ncaab",
@@ -956,7 +958,7 @@
      53.4
     ]
    },
-   "kalshiAway": 46,
+   "kalshiAway": 48,
    "kalshiHome": 54,
    "rawAway": 42.70032454023467,
    "rawHome": 57.29967545976534,
@@ -964,7 +966,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401921813": {
    "league": "ncaab",
@@ -1106,10 +1108,10 @@
   },
   "401917588": {
    "league": "ncaab",
-   "fairAway": 69.68745870225982,
-   "fairHome": 30.312541297740193,
-   "modelAway": 69.95444830343732,
-   "modelHome": 30.045551696562676,
+   "fairAway": 68.89417027820495,
+   "fairHome": 31.105829721795054,
+   "modelAway": 69.55780409140989,
+   "modelHome": 30.442195908590108,
    "auto": true,
    "models": {
     "ESPN": [
@@ -1121,15 +1123,15 @@
      28.7
     ]
    },
-   "kalshiAway": 71,
-   "kalshiHome": 30,
+   "kalshiAway": 70,
+   "kalshiHome": 31,
    "rawAway": 70.22143790461483,
    "rawHome": 29.778562095385162,
-   "netEdge": -1.4,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401912219": {
    "league": "ncaab",
@@ -1250,7 +1252,7 @@
      53.1
     ]
    },
-   "kalshiAway": 46,
+   "kalshiAway": 48,
    "kalshiHome": 55,
    "rawAway": 41.06627380827108,
    "rawHome": 58.93372619172892,
@@ -1398,10 +1400,10 @@
   },
   "401920314": {
    "league": "ncaab",
-   "fairAway": 17.46494446398955,
-   "fairHome": 82.53505553601046,
-   "modelAway": 19.19082574289066,
-   "modelHome": 80.80917425710933,
+   "fairAway": 19.183084343889167,
+   "fairHome": 80.81691565611084,
+   "modelAway": 20.049895682840464,
+   "modelHome": 79.95010431715953,
    "auto": true,
    "models": {
     "ESPN": [
@@ -1417,7 +1419,7 @@
    "kalshiHome": 82,
    "rawAway": 20.916707021791765,
    "rawHome": 79.08329297820822,
-   "netEdge": -0.9,
+   "netEdge": -0.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1553,16 +1555,14 @@
      51.1
     ]
    },
-   "kalshiAway": 46,
+   "kalshiAway": 47,
    "kalshiHome": 54,
    "rawAway": 51.092934177102364,
    "rawHome": 48.907065822897636,
-   "netEdge": 1.6,
+   "netEdge": 0.6,
    "priceSource": "Kalshi ask",
-   "pick": "Furman to win",
-   "side": "away",
-   "buyAt": 46,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 0
   },
   "401911064": {
@@ -1661,10 +1661,10 @@
   },
   "401911478": {
    "league": "ncaab",
-   "fairAway": 26.22759726067318,
-   "fairHome": 73.77240273932682,
-   "modelAway": 27.32518883170576,
-   "modelHome": 72.67481116829424,
+   "fairAway": 24.81069066289214,
+   "fairHome": 75.18930933710786,
+   "modelAway": 26.61673553281524,
+   "modelHome": 73.38326446718476,
    "auto": true,
    "models": {
     "ESPN": [
@@ -1680,12 +1680,12 @@
    "kalshiHome": 76,
    "rawAway": 28.42278040273834,
    "rawHome": 71.57721959726166,
-   "netEdge": 2.0,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
    "pick": "UC San Diego to win",
    "side": "away",
-   "buyAt": 25,
-   "rating": "Value",
+   "buyAt": 24,
+   "rating": "Lean",
    "sideLeans": 1
   },
   "401929402": {
@@ -1894,11 +1894,11 @@
      58.5
     ]
    },
-   "kalshiAway": 41,
-   "kalshiHome": 60,
+   "kalshiAway": 40,
+   "kalshiHome": 61,
    "rawAway": 41.69520013016596,
    "rawHome": 58.304799869834035,
-   "netEdge": -1.8,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1921,11 +1921,11 @@
      81.6
     ]
    },
-   "kalshiAway": 17,
+   "kalshiAway": 18,
    "kalshiHome": 83,
    "rawAway": 17.20758457180508,
    "rawHome": 82.79241542819491,
-   "netEdge": 0.0,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -2058,7 +2058,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401920127": {
    "league": "ncaab",
@@ -2250,10 +2250,10 @@
    },
    "note": "Starters: Ellis vs Murashov (MoneyPuck)",
    "kalshiAway": 53,
-   "kalshiHome": 49,
+   "kalshiHome": 48,
    "rawAway": 53.150969590127815,
    "rawHome": 46.849030409872185,
-   "netEdge": -2.3,
+   "netEdge": -2.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -2332,7 +2332,7 @@
      58.3
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Skinner vs Saros (MoneyPuck)",
    "kalshiAway": 40,
    "kalshiHome": 61,
    "rawAway": 39.93124184318844,
@@ -2341,7 +2341,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892990": {
    "league": "nhl",
@@ -2360,7 +2360,7 @@
      67.7
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Wolf vs Oettinger (MoneyPuck)",
    "kalshiAway": 33,
    "kalshiHome": 68,
    "rawAway": 29.932840166837178,
@@ -2389,11 +2389,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 36,
+   "kalshiAway": 35,
    "kalshiHome": 65,
    "rawAway": 35.47116727906598,
    "rawHome": 64.52883272093403,
-   "netEdge": -1.4,
+   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
