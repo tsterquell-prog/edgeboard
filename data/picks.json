@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:00-06:00",
+ "generated": "2026-12-21T22:30-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401874409": {
@@ -128,13 +128,13 @@
      75.6
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 25,
    "kalshiHome": 75,
    "rawAway": 36.90294111563838,
    "rawHome": 63.09705888436163,
-   "netEdge": 3.7,
+   "netEdge": 4.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 11 pts above market on UTSA",
+   "pick": "Check news: ESPN is 12 pts above market on UTSA",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -157,15 +157,15 @@
      54.5
     ]
    },
-   "kalshiAway": 47,
-   "kalshiHome": 54,
+   "kalshiAway": 48,
+   "kalshiHome": 53,
    "rawAway": 38.19409162422839,
    "rawHome": 61.80590837577161,
-   "netEdge": 1.8,
+   "netEdge": 2.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Oregon St, but Pinnacle has them at 55% vs Kalshi 54\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Oregon St, but Pinnacle has them at 55% vs Kalshi 53\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401874414": {
