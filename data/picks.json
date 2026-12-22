@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:00-06:00",
+ "generated": "2026-12-21T20:30-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401874409": {
@@ -102,10 +102,10 @@
     ]
    },
    "kalshiAway": 58,
-   "kalshiHome": 42,
+   "kalshiHome": 43,
    "rawAway": 55.026707624080956,
    "rawHome": 44.973292375919044,
-   "netEdge": -0.9,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -385,25 +385,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401909748": {
-   "league": "ncaab",
-   "fairAway": 3.618581907090464,
-   "fairHome": 96.38141809290953,
-   "modelAway": 1.6,
-   "modelHome": 98.4,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     1.6,
-     98.4
-    ]
-   },
-   "kalshiAway": 2,
-   "kalshiHome": 99,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
   "401932059": {
    "league": "ncaab",
    "fairAway": 40.49511002444988,
@@ -421,82 +402,15 @@
      59.5
     ]
    },
-   "kalshiAway": 41,
-   "kalshiHome": 60,
+   "kalshiAway": 42,
+   "kalshiHome": 59,
    "rawAway": 42.92978565692754,
    "rawHome": 57.07021434307245,
-   "netEdge": -1.0,
+   "netEdge": -2.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
    "sideLeans": 1
-  },
-  "401922517": {
-   "league": "ncaab",
-   "fairAway": 25.20745962344963,
-   "fairHome": 74.79254037655038,
-   "modelAway": 23.998485395835047,
-   "modelHome": 76.00151460416495,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     20.7,
-     79.3
-    ],
-    "Pinnacle": [
-     24.9,
-     75.1
-    ]
-   },
-   "kalshiAway": 25,
-   "kalshiHome": 76,
-   "rawAway": 22.789511168220464,
-   "rawHome": 77.21048883177954,
-   "netEdge": -1.3,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401922036": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 45,
-   "kalshiHome": 57,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401892981": {
-   "league": "nhl",
-   "fairAway": 71.35512302607418,
-   "fairHome": 28.644876973925815,
-   "modelAway": 70.82600947408396,
-   "modelHome": 29.17399052591604,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     69.2,
-     30.8
-    ],
-    "Pinnacle": [
-     71.4,
-     28.6
-    ]
-   },
-   "note": "Starters: Vejmelka vs Merilainen (MoneyPuck)",
-   "kalshiAway": 72,
-   "kalshiHome": 28,
-   "rawAway": 70.29689592209374,
-   "rawHome": 29.703104077906268,
-   "netEdge": -0.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
   },
   "401892982": {
    "league": "nhl",
@@ -530,7 +444,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 21: 14 CFB, 4 CBB, 2 NHL. 1 plays after Kalshi fees.",
+ "notes": "Dec 21: 14 CFB, 1 CBB, 1 NHL. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
