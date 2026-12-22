@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:30-06:00",
+ "generated": "2026-12-21T22:00-06:00",
  "slateDate": "2026-12-21",
  "games": {
   "401874409": {
@@ -102,10 +102,10 @@
     ]
    },
    "kalshiAway": 58,
-   "kalshiHome": 42,
+   "kalshiHome": 43,
    "rawAway": 55.026707624080956,
    "rawHome": 44.973292375919044,
-   "netEdge": -0.9,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -128,13 +128,13 @@
      75.6
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 26,
    "kalshiHome": 75,
    "rawAway": 36.90294111563838,
    "rawHome": 63.09705888436163,
-   "netEdge": 4.7,
+   "netEdge": 3.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on UTSA",
+   "pick": "Check news: ESPN is 11 pts above market on UTSA",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -157,7 +157,7 @@
      54.5
     ]
    },
-   "kalshiAway": 48,
+   "kalshiAway": 47,
    "kalshiHome": 54,
    "rawAway": 38.19409162422839,
    "rawHome": 61.80590837577161,
