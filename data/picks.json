@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:30-06:00",
+ "generated": "2026-12-22T19:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874411": {
@@ -322,11 +322,11 @@
      59.7
     ]
    },
-   "kalshiAway": 41,
+   "kalshiAway": 42,
    "kalshiHome": 59,
    "rawAway": 42.62907191149355,
    "rawHome": 57.37092808850646,
-   "netEdge": -1.1,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -381,60 +381,6 @@
    "rawAway": 36.37402792846393,
    "rawHome": 63.62597207153607,
    "netEdge": -0.6,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401911831": {
-   "league": "ncaab",
-   "fairAway": 12.563421116211645,
-   "fairHome": 87.43657888378836,
-   "modelAway": 13.709790769320307,
-   "modelHome": 86.2902092306797,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     16.7,
-     83.3
-    ],
-    "Pinnacle": [
-     13.0,
-     87.0
-    ]
-   },
-   "kalshiAway": 12,
-   "kalshiHome": 88,
-   "rawAway": 14.856160422428967,
-   "rawHome": 85.14383957757104,
-   "netEdge": 1.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401911478": {
-   "league": "ncaab",
-   "fairAway": 24.622716441620334,
-   "fairHome": 75.37728355837967,
-   "modelAway": 26.522748422179337,
-   "modelHome": 73.47725157782067,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     31.1,
-     68.9
-    ],
-    "Pinnacle": [
-     25.7,
-     74.3
-    ]
-   },
-   "kalshiAway": 25,
-   "kalshiHome": 76,
-   "rawAway": 28.42278040273834,
-   "rawHome": 71.57721959726166,
-   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -529,8 +475,8 @@
   },
   "401918990": {
    "league": "ncaab",
-   "fairAway": 7.710100231303008,
-   "fairHome": 92.289899768697,
+   "fairAway": 8.514386376981795,
+   "fairHome": 91.4856136230182,
    "modelAway": 4.8,
    "modelHome": 95.2,
    "auto": true,
@@ -681,7 +627,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401921762": {
    "league": "ncaab",
@@ -723,7 +669,7 @@
    "kalshiHome": 99,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401917585": {
    "league": "ncaab",
@@ -841,10 +787,10 @@
   },
   "401917586": {
    "league": "ncaab",
-   "fairAway": 54.31991809088762,
-   "fairHome": 45.68008190911239,
-   "modelAway": 55.03652909375299,
-   "modelHome": 44.96347090624701,
+   "fairAway": 53.00261096605744,
+   "fairHome": 46.997389033942554,
+   "modelAway": 54.37787553133789,
+   "modelHome": 45.62212446866209,
    "auto": true,
    "models": {
     "ESPN": [
@@ -856,15 +802,15 @@
      45.9
     ]
    },
-   "kalshiAway": 55,
+   "kalshiAway": 54,
    "kalshiHome": 46,
    "rawAway": 55.75314009661835,
    "rawHome": 44.24685990338164,
-   "netEdge": -1.7,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401911529": {
    "league": "ncaab",
@@ -957,7 +903,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892991": {
    "league": "nhl",
@@ -1045,7 +991,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 22: 14 CFB, 25 CBB, 5 NHL. 0 plays after Kalshi fees.",
+ "notes": "Dec 22: 14 CFB, 23 CBB, 5 NHL. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
