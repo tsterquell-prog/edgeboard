@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:30-06:00",
+ "generated": "2026-12-22T22:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874412": {
@@ -27,7 +27,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401874413": {
    "league": "ncaaf",
@@ -295,11 +295,11 @@
      59.7
     ]
    },
-   "kalshiAway": 42,
+   "kalshiAway": 41,
    "kalshiHome": 60,
    "rawAway": 42.62907191149355,
    "rawHome": 57.37092808850646,
-   "netEdge": -2.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -373,7 +373,7 @@
     ]
    },
    "kalshiAway": 4,
-   "kalshiHome": 98,
+   "kalshiHome": 97,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
