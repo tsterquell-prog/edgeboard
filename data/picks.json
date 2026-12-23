@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:00-06:00",
+ "generated": "2026-12-22T20:30-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874412": {
@@ -184,7 +184,7 @@
      56.6
     ]
    },
-   "kalshiAway": 44,
+   "kalshiAway": 45,
    "kalshiHome": 57,
    "rawAway": 40.74490304808887,
    "rawHome": 59.25509695191113,
@@ -220,7 +220,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes Pitt, but Pinnacle has them at 35% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874419": {
    "league": "ncaaf",
@@ -359,94 +359,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401922520": {
-   "league": "ncaab",
-   "fairAway": 18.28052139708677,
-   "fairHome": 81.71947860291323,
-   "modelAway": 17.82355048677978,
-   "modelHome": 82.17644951322022,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     16.0,
-     84.0
-    ],
-    "Pinnacle": [
-     18.7,
-     81.3
-    ]
-   },
-   "kalshiAway": 18,
-   "kalshiHome": 83,
-   "rawAway": 17.366579576472787,
-   "rawHome": 82.63342042352721,
-   "netEdge": -1.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
-  "401921762": {
-   "league": "ncaab",
-   "fairAway": 8.820403825717321,
-   "fairHome": 91.17959617428268,
-   "modelAway": 13.134019539446456,
-   "modelHome": 86.86598046055354,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     17.0,
-     83.0
-    ],
-    "Pinnacle": [
-     9.3,
-     90.7
-    ]
-   },
-   "kalshiAway": 9,
-   "kalshiHome": 92,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401921745": {
-   "league": "ncaab",
-   "fairAway": 3.260099220411056,
-   "fairHome": 96.73990077958894,
-   "modelAway": 1.6,
-   "modelHome": 98.4,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     1.6,
-     98.4
-    ]
-   },
-   "kalshiAway": 2,
-   "kalshiHome": 99,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401917585": {
-   "league": "ncaab",
-   "fairAway": 6.3950734249171015,
-   "fairHome": 93.6049265750829,
-   "modelAway": 5.0,
-   "modelHome": 95.0,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     5.0,
-     95.0
-    ]
-   },
-   "kalshiAway": 5,
-   "kalshiHome": 96,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
   "401926775": {
    "league": "ncaab",
    "fairAway": 4.427736006683376,
@@ -479,7 +391,7 @@
      37.2
     ]
    },
-   "kalshiAway": 67,
+   "kalshiAway": 66,
    "kalshiHome": 34,
    "rawAway": 62.8,
    "rawHome": 37.2,
@@ -540,7 +452,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401917586": {
    "league": "ncaab",
@@ -560,14 +472,14 @@
     ]
    },
    "kalshiAway": 53,
-   "kalshiHome": 47,
+   "kalshiHome": 48,
    "rawAway": 55.75314009661835,
    "rawHome": 44.24685990338164,
    "netEdge": -0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401911529": {
    "league": "ncaab",
@@ -600,7 +512,7 @@
      95.8
     ]
    },
-   "kalshiAway": 3,
+   "kalshiAway": 4,
    "kalshiHome": 98,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -623,7 +535,7 @@
      49.1
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Hart vs Husso (MoneyPuck)",
    "kalshiAway": 51,
    "kalshiHome": 50,
    "rawAway": 53.11492166070016,
@@ -653,10 +565,10 @@
    },
    "note": "Starters: Nedeljkovic vs Grubauer (MoneyPuck)",
    "kalshiAway": 53,
-   "kalshiHome": 47,
+   "kalshiHome": 48,
    "rawAway": 49.801194415301424,
    "rawHome": 50.19880558469856,
-   "netEdge": 0.0,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -664,7 +576,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 22: 13 CFB, 11 CBB, 2 NHL. 0 plays after Kalshi fees.",
+ "notes": "Dec 22: 13 CFB, 7 CBB, 2 NHL. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
