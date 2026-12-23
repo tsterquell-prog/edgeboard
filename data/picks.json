@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T17:30-06:00",
+ "generated": "2026-12-22T18:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874411": {
@@ -186,7 +186,7 @@
     ]
    },
    "kalshiAway": 43,
-   "kalshiHome": 57,
+   "kalshiHome": 58,
    "rawAway": 44.17193500738553,
    "rawHome": 55.82806499261448,
    "netEdge": -0.8,
@@ -323,7 +323,7 @@
     ]
    },
    "kalshiAway": 42,
-   "kalshiHome": 60,
+   "kalshiHome": 59,
    "rawAway": 42.62907191149355,
    "rawHome": 57.37092808850646,
    "netEdge": -2.1,
@@ -386,33 +386,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401920575": {
-   "league": "ncaab",
-   "fairAway": 47.82608695652174,
-   "fairHome": 52.17391304347826,
-   "modelAway": 44.68632877199083,
-   "modelHome": 55.31367122800917,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     35.2,
-     64.8
-    ],
-    "Pinnacle": [
-     47.9,
-     52.1
-    ]
-   },
-   "kalshiAway": 48,
-   "kalshiHome": 54,
-   "rawAway": 41.54657058745991,
-   "rawHome": 58.45342941254009,
-   "netEdge": -0.4,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
   "401916295": {
    "league": "ncaab",
    "fairAway": null,
@@ -471,11 +444,11 @@
      50.0
     ]
    },
-   "kalshiAway": 48,
-   "kalshiHome": 52,
+   "kalshiAway": 50,
+   "kalshiHome": 51,
    "rawAway": 46.5,
    "rawHome": 53.5,
-   "netEdge": -1.6,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -499,10 +472,10 @@
     ]
    },
    "kalshiAway": 38,
-   "kalshiHome": 63,
+   "kalshiHome": 64,
    "rawAway": 35.42950976739235,
    "rawHome": 64.57049023260765,
-   "netEdge": -1.7,
+   "netEdge": -2.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -523,10 +496,10 @@
   },
   "401921147": {
    "league": "ncaab",
-   "fairAway": 48.69927159209156,
-   "fairHome": 51.30072840790842,
-   "modelAway": 44.58028286010668,
-   "modelHome": 55.41971713989331,
+   "fairAway": 47.82608695652174,
+   "fairHome": 52.17391304347826,
+   "modelAway": 44.14369054232177,
+   "modelHome": 55.85630945767823,
    "auto": true,
    "models": {
     "ESPN": [
@@ -539,14 +512,14 @@
     ]
    },
    "kalshiAway": 50,
-   "kalshiHome": 51,
+   "kalshiHome": 53,
    "rawAway": 40.4612941281218,
    "rawHome": 59.5387058718782,
-   "netEdge": 2.7,
+   "netEdge": 1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Radford, but Pinnacle has them at 50% vs Kalshi 51\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Radford, but Pinnacle has them at 50% vs Kalshi 53\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401920314": {
@@ -575,7 +548,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes Longwood, but Pinnacle has them at 18% vs Kalshi 18\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401920208": {
    "league": "ncaab",
@@ -626,7 +599,7 @@
      41.2
     ]
    },
-   "kalshiAway": 59,
+   "kalshiAway": 60,
    "kalshiHome": 42,
    "rawAway": 55.71958422755374,
    "rawHome": 44.28041577244626,
@@ -653,11 +626,11 @@
      49.8
     ]
    },
-   "kalshiAway": 51,
-   "kalshiHome": 50,
+   "kalshiAway": 50,
+   "kalshiHome": 51,
    "rawAway": 44.761294128121804,
    "rawHome": 55.238705871878196,
-   "netEdge": 0.2,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -708,14 +681,14 @@
     ]
    },
    "kalshiAway": 48,
-   "kalshiHome": 54,
+   "kalshiHome": 53,
    "rawAway": 50.53465246735033,
    "rawHome": 49.46534753264966,
    "netEdge": -0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401911064": {
    "league": "ncaab",
@@ -761,7 +734,7 @@
    "kalshiHome": null,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401909561": {
    "league": "ncaab",
@@ -1000,10 +973,10 @@
   },
   "401920574": {
    "league": "ncaab",
-   "fairAway": 38.12320666011073,
-   "fairHome": 61.87679333988927,
-   "modelAway": 40.45072002753598,
-   "modelHome": 59.54927997246402,
+   "fairAway": 37.08595813858972,
+   "fairHome": 62.914041861410276,
+   "modelAway": 39.932095766775475,
+   "modelHome": 60.067904233224525,
    "auto": true,
    "models": {
     "ESPN": [
@@ -1019,7 +992,7 @@
    "kalshiHome": 63,
    "rawAway": 42.778233394961234,
    "rawHome": 57.221766605038766,
-   "netEdge": 0.8,
+   "netEdge": 0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1050,7 +1023,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401922520": {
    "league": "ncaab",
@@ -1427,10 +1400,10 @@
    },
    "note": "Starters: Fowler vs Greaves (MoneyPuck)",
    "kalshiAway": 61,
-   "kalshiHome": 40,
+   "kalshiHome": 41,
    "rawAway": 60.955081516646885,
    "rawHome": 39.044918483353115,
-   "netEdge": -1.8,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1438,10 +1411,10 @@
   },
   "401892988": {
    "league": "nhl",
-   "fairAway": 41.70073589533933,
-   "fairHome": 58.299264104660665,
-   "modelAway": 40.790988869263884,
-   "modelHome": 59.209011130736116,
+   "fairAway": 39.62430290578221,
+   "fairHome": 60.375697094217784,
+   "modelAway": 39.75277237448532,
+   "modelHome": 60.247227625514675,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -1453,12 +1426,12 @@
      58.3
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 42,
-   "kalshiHome": 59,
+   "note": "Starters: Bobrovsky vs Postava (MoneyPuck)",
+   "kalshiAway": 40,
+   "kalshiHome": 61,
    "rawAway": 39.881241843188434,
    "rawHome": 60.118758156811566,
-   "netEdge": -1.5,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1482,7 +1455,7 @@
     ]
    },
    "note": "Starters: Skinner vs Saros (MoneyPuck)",
-   "kalshiAway": 42,
+   "kalshiAway": 41,
    "kalshiHome": 60,
    "rawAway": 39.93124184318844,
    "rawHome": 60.06875815681157,
@@ -1606,7 +1579,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 22: 14 CFB, 42 CBB, 11 NHL. 1 plays after Kalshi fees.",
+ "notes": "Dec 22: 14 CFB, 41 CBB, 11 NHL. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
