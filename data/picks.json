@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:30-06:00",
+ "generated": "2026-12-22T21:00-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874412": {
@@ -220,7 +220,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes Pitt, but Pinnacle has them at 35% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874419": {
    "league": "ncaaf",
@@ -417,15 +417,15 @@
      68.6
     ]
    },
-   "kalshiAway": 31,
-   "kalshiHome": 70,
+   "kalshiAway": 30,
+   "kalshiHome": 71,
    "rawAway": 29.73471911732891,
    "rawHome": 70.26528088267109,
-   "netEdge": -1.9,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401920127": {
    "league": "ncaab",
@@ -479,7 +479,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401911529": {
    "league": "ncaab",
@@ -495,7 +495,7 @@
     ]
    },
    "kalshiAway": 8,
-   "kalshiHome": 93,
+   "kalshiHome": 92,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip"
   },
@@ -517,66 +517,10 @@
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
-  },
-  "401892993": {
-   "league": "nhl",
-   "fairAway": 51.08342361863488,
-   "fairHome": 48.91657638136511,
-   "modelAway": 52.09917263966752,
-   "modelHome": 47.90082736033247,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     55.3,
-     44.7
-    ],
-    "Pinnacle": [
-     50.9,
-     49.1
-    ]
-   },
-   "note": "Starters: Hart vs Husso (MoneyPuck)",
-   "kalshiAway": 51,
-   "kalshiHome": 50,
-   "rawAway": 53.11492166070016,
-   "rawHome": 46.88507833929984,
-   "netEdge": -0.7,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401892992": {
-   "league": "nhl",
-   "fairAway": 52.60865852617197,
-   "fairHome": 47.39134147382802,
-   "modelAway": 51.204926470736694,
-   "modelHome": 48.79507352926329,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     45.2,
-     54.8
-    ],
-    "Pinnacle": [
-     54.4,
-     45.6
-    ]
-   },
-   "note": "Starters: Nedeljkovic vs Grubauer (MoneyPuck)",
-   "kalshiAway": 53,
-   "kalshiHome": 48,
-   "rawAway": 49.801194415301424,
-   "rawHome": 50.19880558469856,
-   "netEdge": -1.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
   }
  },
  "topPlays": [],
- "notes": "Dec 22: 13 CFB, 7 CBB, 2 NHL. 0 plays after Kalshi fees.",
+ "notes": "Dec 22: 13 CFB, 7 CBB. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
