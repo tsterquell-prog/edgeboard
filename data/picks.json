@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:00-06:00",
+ "generated": "2026-12-22T22:30-06:00",
  "slateDate": "2026-12-22",
  "games": {
   "401874412": {
@@ -295,11 +295,11 @@
      59.7
     ]
    },
-   "kalshiAway": 41,
+   "kalshiAway": 42,
    "kalshiHome": 60,
    "rawAway": 42.62907191149355,
    "rawHome": 57.37092808850646,
-   "netEdge": -1.1,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -349,11 +349,11 @@
      64.7
     ]
    },
-   "kalshiAway": 35,
+   "kalshiAway": 36,
    "kalshiHome": 66,
    "rawAway": 36.37402792846393,
    "rawHome": 63.62597207153607,
-   "netEdge": -0.6,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -372,11 +372,11 @@
      95.8
     ]
    },
-   "kalshiAway": 4,
+   "kalshiAway": 5,
    "kalshiHome": 97,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   }
  },
  "topPlays": [],
