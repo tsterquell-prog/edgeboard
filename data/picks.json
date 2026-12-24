@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-23T21:30-06:00",
+ "generated": "2026-12-23T22:00-06:00",
  "slateDate": "2026-12-23",
  "games": {
   "401873140": {
    "league": "nfl",
-   "fairAway": 73.51612400685464,
-   "fairHome": 26.48387599314535,
-   "modelAway": 74.0842654330009,
-   "modelHome": 25.9157345669991,
+   "fairAway": 73.4482240368719,
+   "fairHome": 26.5517759631281,
+   "modelAway": 74.05031544800954,
+   "modelHome": 25.949684551990472,
    "auto": true,
    "models": {
     "ESPN": [
@@ -58,10 +58,10 @@
   },
   "401873142": {
    "league": "nfl",
-   "fairAway": 60.9708848498661,
-   "fairHome": 39.0291151501339,
-   "modelAway": 60.753349225904685,
-   "modelHome": 39.246650774095315,
+   "fairAway": 60.920724899080994,
+   "fairHome": 39.079275100919006,
+   "modelAway": 60.728269250512135,
+   "modelHome": 39.271730749487865,
    "auto": true,
    "models": {
     "ESPN": [
@@ -85,10 +85,10 @@
   },
   "401873143": {
    "league": "nfl",
-   "fairAway": 34.58028592261971,
-   "fairHome": 65.41971407738029,
-   "modelAway": 37.77145141791979,
-   "modelHome": 62.22854858208021,
+   "fairAway": 35.08292327319118,
+   "fairHome": 64.91707672680882,
+   "modelAway": 38.02277009320552,
+   "modelHome": 61.97722990679447,
    "auto": true,
    "models": {
     "ESPN": [
@@ -104,7 +104,7 @@
    "kalshiHome": 65,
    "rawAway": 40.962616913219875,
    "rawHome": 59.037383086780125,
-   "netEdge": 0.2,
+   "netEdge": 0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -112,10 +112,10 @@
   },
   "401873145": {
    "league": "nfl",
-   "fairAway": 74.35673789795028,
-   "fairHome": 25.643262102049718,
-   "modelAway": 72.76870400676285,
-   "modelHome": 27.231295993237154,
+   "fairAway": 74.78065883431843,
+   "fairHome": 25.219341165681563,
+   "modelAway": 72.9806644749469,
+   "modelHome": 27.01933552505308,
    "auto": true,
    "models": {
     "ESPN": [
@@ -131,7 +131,7 @@
    "kalshiHome": 23,
    "rawAway": 71.1806701155754,
    "rawHome": 28.819329884424594,
-   "netEdge": 3.0,
+   "netEdge": 2.8,
    "priceSource": "Kalshi ask",
    "pick": "Colts to win",
    "side": "home",
@@ -141,10 +141,10 @@
   },
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.416311141978372,
-   "fairHome": 73.58368885802163,
-   "modelAway": 26.619427811418028,
-   "modelHome": 73.38057218858198,
+   "fairAway": 25.8352208380521,
+   "fairHome": 74.16477916194792,
+   "modelAway": 26.32888265945489,
+   "modelHome": 73.67111734054512,
    "auto": true,
    "models": {
     "ESPN": [
@@ -160,7 +160,7 @@
    "kalshiHome": 76,
    "rawAway": 26.82254448085768,
    "rawHome": 73.17745551914233,
-   "netEdge": 0.3,
+   "netEdge": 0.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -416,10 +416,10 @@
   },
   "401873155": {
    "league": "nfl",
-   "fairAway": 30.42221325803416,
-   "fairHome": 69.57778674196585,
-   "modelAway": 29.286177080886176,
-   "modelHome": 70.71382291911382,
+   "fairAway": 30.511769429066476,
+   "fairHome": 69.48823057093352,
+   "modelAway": 29.330955166402333,
+   "modelHome": 70.66904483359767,
    "auto": true,
    "models": {
     "ESPN": [
@@ -435,11 +435,11 @@
    "kalshiHome": 72,
    "rawAway": 28.15014090373819,
    "rawHome": 71.84985909626181,
-   "netEdge": -1.2,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401874415": {
    "league": "ncaaf",
@@ -458,7 +458,7 @@
      46.5
     ]
    },
-   "kalshiAway": 53,
+   "kalshiAway": 54,
    "kalshiHome": 48,
    "rawAway": 50.928584007715216,
    "rawHome": 49.07141599228479,
@@ -493,7 +493,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874417": {
    "league": "ncaaf",
@@ -761,7 +761,7 @@
      60.3
     ]
    },
-   "kalshiAway": 40,
+   "kalshiAway": 41,
    "kalshiHome": 61,
    "rawAway": 37.7691326301951,
    "rawHome": 62.2308673698049,
