@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-23T22:00-06:00",
+ "generated": "2026-12-23T22:30-06:00",
  "slateDate": "2026-12-23",
  "games": {
   "401873140": {
    "league": "nfl",
-   "fairAway": 73.4482240368719,
-   "fairHome": 26.5517759631281,
-   "modelAway": 74.05031544800954,
-   "modelHome": 25.949684551990472,
+   "fairAway": 73.51612400685464,
+   "fairHome": 26.48387599314535,
+   "modelAway": 74.0842654330009,
+   "modelHome": 25.9157345669991,
    "auto": true,
    "models": {
     "ESPN": [
@@ -127,7 +127,7 @@
      25.3
     ]
    },
-   "kalshiAway": 77,
+   "kalshiAway": 78,
    "kalshiHome": 23,
    "rawAway": 71.1806701155754,
    "rawHome": 28.819329884424594,
@@ -195,10 +195,10 @@
   },
   "401873150": {
    "league": "nfl",
-   "fairAway": 65.07042253521126,
-   "fairHome": 34.929577464788736,
-   "modelAway": 63.76457419419438,
-   "modelHome": 36.23542580580562,
+   "fairAway": 65.18760634010926,
+   "fairHome": 34.81239365989075,
+   "modelAway": 63.82316609664338,
+   "modelHome": 36.17683390335662,
    "auto": true,
    "models": {
     "ESPN": [
@@ -214,7 +214,7 @@
    "kalshiHome": 33,
    "rawAway": 62.4587258531775,
    "rawHome": 37.5412741468225,
-   "netEdge": 1.7,
+   "netEdge": 1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -306,10 +306,10 @@
   },
   "401873149": {
    "league": "nfl",
-   "fairAway": 41.595302177636405,
-   "fairHome": 58.40469782236358,
-   "modelAway": 40.93969534841352,
-   "modelHome": 59.06030465158646,
+   "fairAway": 41.53416834317606,
+   "fairHome": 58.46583165682393,
+   "modelAway": 40.909128431183355,
+   "modelHome": 59.09087156881664,
    "auto": true,
    "models": {
     "ESPN": [
@@ -439,7 +439,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401874415": {
    "league": "ncaaf",
@@ -624,7 +624,7 @@
     ]
    },
    "kalshiAway": 42,
-   "kalshiHome": 60,
+   "kalshiHome": 59,
    "rawAway": 42.8363073110285,
    "rawHome": 57.1636926889715,
    "netEdge": -2.0,
