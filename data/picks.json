@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-23T21:00-06:00",
+ "generated": "2026-12-23T21:30-06:00",
  "slateDate": "2026-12-23",
  "games": {
   "401873140": {
    "league": "nfl",
-   "fairAway": 73.53017932371473,
-   "fairHome": 26.469820676285277,
-   "modelAway": 74.09129309143094,
-   "modelHome": 25.908706908569062,
+   "fairAway": 73.51612400685464,
+   "fairHome": 26.48387599314535,
+   "modelAway": 74.0842654330009,
+   "modelHome": 25.9157345669991,
    "auto": true,
    "models": {
     "ESPN": [
@@ -112,10 +112,10 @@
   },
   "401873145": {
    "league": "nfl",
-   "fairAway": 74.16477916194792,
-   "fairHome": 25.8352208380521,
-   "modelAway": 72.67272463876165,
-   "modelHome": 27.327275361238346,
+   "fairAway": 74.35673789795028,
+   "fairHome": 25.643262102049718,
+   "modelAway": 72.76870400676285,
+   "modelHome": 27.231295993237154,
    "auto": true,
    "models": {
     "ESPN": [
@@ -128,14 +128,14 @@
     ]
    },
    "kalshiAway": 77,
-   "kalshiHome": 24,
+   "kalshiHome": 23,
    "rawAway": 71.1806701155754,
    "rawHome": 28.819329884424594,
-   "netEdge": 2.0,
+   "netEdge": 3.0,
    "priceSource": "Kalshi ask",
    "pick": "Colts to win",
    "side": "home",
-   "buyAt": 25,
+   "buyAt": 24,
    "rating": "Value",
    "sideLeans": 1
   },
@@ -168,10 +168,10 @@
   },
   "401873146": {
    "league": "nfl",
-   "fairAway": 57.66299745977985,
-   "fairHome": 42.337002540220155,
-   "modelAway": 62.393586582028775,
-   "modelHome": 37.606413417971225,
+   "fairAway": 57.48967118516747,
+   "fairHome": 42.51032881483251,
+   "modelAway": 62.306923444722585,
+   "modelHome": 37.6930765552774,
    "auto": true,
    "models": {
     "ESPN": [
@@ -187,7 +187,7 @@
    "kalshiHome": 41,
    "rawAway": 67.1241757042777,
    "rawHome": 32.87582429572229,
-   "netEdge": 0.7,
+   "netEdge": 0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
