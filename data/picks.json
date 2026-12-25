@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:00-06:00",
+ "generated": "2026-12-24T20:30-06:00",
  "slateDate": "2026-12-24",
  "games": {
   "401873141": {
@@ -295,10 +295,10 @@
     ]
    },
    "kalshiAway": 41,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 39.57726822259874,
    "rawHome": 60.42273177740127,
-   "netEdge": -2.5,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -333,10 +333,10 @@
   },
   "401873153": {
    "league": "nfl",
-   "fairAway": 61.45420260114805,
-   "fairHome": 38.54579739885194,
-   "modelAway": 60.97339678021429,
-   "modelHome": 39.0266032197857,
+   "fairAway": 61.406099786827916,
+   "fairHome": 38.59390021317209,
+   "modelAway": 60.94934537305423,
+   "modelHome": 39.05065462694578,
    "auto": true,
    "models": {
     "ESPN": [
@@ -388,10 +388,10 @@
   },
   "401873155": {
    "league": "nfl",
-   "fairAway": 29.66155607863095,
-   "fairHome": 70.33844392136905,
-   "modelAway": 28.85683566565594,
-   "modelHome": 71.14316433434405,
+   "fairAway": 29.641136190717727,
+   "fairHome": 70.35886380928227,
+   "modelAway": 28.846625721699326,
+   "modelHome": 71.15337427830067,
    "auto": true,
    "models": {
     "ESPN": [
@@ -731,15 +731,15 @@
      59.1
     ]
    },
-   "kalshiAway": 41,
-   "kalshiHome": 60,
+   "kalshiAway": 40,
+   "kalshiHome": 61,
    "rawAway": 46.94762870910474,
    "rawHome": 53.05237129089526,
-   "netEdge": 1.1,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Penn State, but Pinnacle has them at 41% vs Kalshi 41\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Penn State, but Pinnacle has them at 41% vs Kalshi 40\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874299": {
@@ -760,10 +760,10 @@
     ]
    },
    "kalshiAway": 53,
-   "kalshiHome": 49,
+   "kalshiHome": 48,
    "rawAway": 51.51705453899449,
    "rawHome": 48.4829454610055,
-   "netEdge": -2.6,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
