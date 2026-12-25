@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:00-06:00",
+ "generated": "2026-12-25T10:30-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873141": {
@@ -27,14 +27,14 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401873142": {
    "league": "nfl",
-   "fairAway": 61.878662904276105,
-   "fairHome": 38.1213370957239,
-   "modelAway": 61.220329954054705,
-   "modelHome": 38.779670045945295,
+   "fairAway": 61.406099786827916,
+   "fairHome": 38.59390021317209,
+   "modelAway": 60.9840483953306,
+   "modelHome": 39.0159516046694,
    "auto": true,
    "models": {
     "ESPN": [
@@ -50,7 +50,7 @@
    "kalshiHome": 38,
    "rawAway": 60.5619970038333,
    "rawHome": 39.438002996166695,
-   "netEdge": -0.9,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -58,10 +58,10 @@
   },
   "401873143": {
    "league": "nfl",
-   "fairAway": 36.13522820972984,
-   "fairHome": 63.86477179027017,
-   "modelAway": 38.43772597331572,
-   "modelHome": 61.562274026684285,
+   "fairAway": 35.84698932926829,
+   "fairHome": 64.15301067073172,
+   "modelAway": 38.29360653308494,
+   "modelHome": 61.70639346691506,
    "auto": true,
    "models": {
     "ESPN": [
@@ -77,7 +77,7 @@
    "kalshiHome": 65,
    "rawAway": 40.7402237369016,
    "rawHome": 59.2597762630984,
-   "netEdge": 0.8,
+   "netEdge": 0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -85,10 +85,10 @@
   },
   "401873145": {
    "league": "nfl",
-   "fairAway": 76.83397683397682,
-   "fairHome": 23.166023166023166,
-   "modelAway": 74.47547614763516,
-   "modelHome": 25.524523852364833,
+   "fairAway": 76.7206715733534,
+   "fairHome": 23.279328426646597,
+   "modelAway": 74.41882351732345,
+   "modelHome": 25.581176482676547,
    "auto": true,
    "models": {
     "ESPN": [
@@ -195,10 +195,10 @@
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 28.859488025186465,
-   "fairHome": 71.14051197481353,
-   "modelAway": 27.712628737523495,
-   "modelHome": 72.28737126247651,
+   "fairAway": 28.779338522561215,
+   "fairHome": 71.2206614774388,
+   "modelAway": 27.672553986210872,
+   "modelHome": 72.32744601378914,
    "auto": true,
    "models": {
     "ESPN": [
@@ -305,10 +305,10 @@
   },
   "401873152": {
    "league": "nfl",
-   "fairAway": 41.76257809930944,
-   "fairHome": 58.23742190069056,
-   "modelAway": 44.34714132757049,
-   "modelHome": 55.65285867242951,
+   "fairAway": 41.93115335532095,
+   "fairHome": 58.06884664467905,
+   "modelAway": 44.43142895557625,
+   "modelHome": 55.56857104442375,
    "auto": true,
    "models": {
     "ESPN": [
@@ -324,7 +324,7 @@
    "kalshiHome": 60,
    "rawAway": 46.931704555831544,
    "rawHome": 53.068295444168456,
-   "netEdge": 0.6,
+   "netEdge": 0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -410,7 +410,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874417": {
    "league": "ncaaf",
@@ -426,10 +426,10 @@
     ]
    },
    "kalshiAway": 45,
-   "kalshiHome": 56,
+   "kalshiHome": 57,
    "rawAway": 37.9,
    "rawHome": 62.1,
-   "netEdge": 0.9,
+   "netEdge": -0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -480,7 +480,7 @@
     ]
    },
    "kalshiAway": 28,
-   "kalshiHome": 72,
+   "kalshiHome": 73,
    "rawAway": 35.8761947094015,
    "rawHome": 64.1238052905985,
    "netEdge": 3.5,
@@ -811,14 +811,15 @@
      64.2
     ]
    },
-   "kalshiAway": 36,
+   "kalshiAway": 35,
    "kalshiHome": 67,
    "rawAway": 40.076360157838096,
    "rawHome": 59.923639842161904,
-   "netEdge": 0.6,
+   "netEdge": 1.6,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes SMU, but Pinnacle has them at 36% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874430": {
