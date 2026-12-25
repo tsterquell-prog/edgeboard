@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T19:30-06:00",
+ "generated": "2026-12-24T20:00-06:00",
  "slateDate": "2026-12-24",
  "games": {
   "401873141": {
    "league": "nfl",
-   "fairAway": 39.079275100919006,
-   "fairHome": 60.920724899080994,
-   "modelAway": 38.60090410965378,
-   "modelHome": 61.39909589034622,
+   "fairAway": 39.17629331993973,
+   "fairHome": 60.823706680060276,
+   "modelAway": 38.649413219164146,
+   "modelHome": 61.35058678083586,
    "auto": true,
    "models": {
     "ESPN": [
@@ -732,7 +732,7 @@
     ]
    },
    "kalshiAway": 41,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 46.94762870910474,
    "rawHome": 53.05237129089526,
    "netEdge": 1.1,
@@ -740,7 +740,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes Penn State, but Pinnacle has them at 41% vs Kalshi 41\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874299": {
    "league": "ncaaf",
