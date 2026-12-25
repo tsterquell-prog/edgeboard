@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:00-06:00",
+ "generated": "2026-12-25T11:30-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873141": {
@@ -31,10 +31,10 @@
   },
   "401873142": {
    "league": "nfl",
-   "fairAway": 60.017969451931705,
-   "fairHome": 39.98203054806828,
-   "modelAway": 60.2899832278825,
-   "modelHome": 39.710016772117484,
+   "fairAway": 60.32331337207587,
+   "fairHome": 39.67668662792413,
+   "modelAway": 60.442655187954585,
+   "modelHome": 39.557344812045415,
    "auto": true,
    "models": {
     "ESPN": [
@@ -47,21 +47,21 @@
     ]
    },
    "kalshiAway": 63,
-   "kalshiHome": 38,
+   "kalshiHome": 39,
    "rawAway": 60.5619970038333,
    "rawHome": 39.438002996166695,
-   "netEdge": 0.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401873143": {
    "league": "nfl",
-   "fairAway": 36.0097792443968,
-   "fairHome": 63.99022075560319,
-   "modelAway": 38.3750014906492,
-   "modelHome": 61.624998509350796,
+   "fairAway": 35.971223021582745,
+   "fairHome": 64.02877697841727,
+   "modelAway": 38.35572337924217,
+   "modelHome": 61.644276620757836,
    "auto": true,
    "models": {
     "ESPN": [
@@ -77,7 +77,7 @@
    "kalshiHome": 65,
    "rawAway": 40.7402237369016,
    "rawHome": 59.2597762630984,
-   "netEdge": 0.8,
+   "netEdge": 0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -195,10 +195,10 @@
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 28.779338522561215,
-   "fairHome": 71.2206614774388,
-   "modelAway": 27.672553986210872,
-   "modelHome": 72.32744601378914,
+   "fairAway": 28.859488025186465,
+   "fairHome": 71.14051197481353,
+   "modelAway": 27.712628737523495,
+   "modelHome": 72.28737126247651,
    "auto": true,
    "models": {
     "ESPN": [
@@ -251,10 +251,10 @@
   },
   "401873144": {
    "league": "nfl",
-   "fairAway": 57.555178268251275,
-   "fairHome": 42.44482173174873,
-   "modelAway": 60.10140546333757,
-   "modelHome": 39.89859453666243,
+   "fairAway": 57.48967118516747,
+   "fairHome": 42.51032881483251,
+   "modelAway": 60.06865192179567,
+   "modelHome": 39.93134807820432,
    "auto": true,
    "models": {
     "ESPN": [
