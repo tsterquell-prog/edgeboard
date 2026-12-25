@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T18:30-06:00",
+ "generated": "2026-12-24T19:00-06:00",
  "slateDate": "2026-12-24",
  "games": {
   "401873140": {
    "league": "nfl",
-   "fairAway": 71.14051197481353,
-   "fairHome": 28.859488025186465,
-   "modelAway": 72.1817114399174,
-   "modelHome": 27.818288560082607,
+   "fairAway": 71.47663277993125,
+   "fairHome": 28.523367220068746,
+   "modelAway": 72.34977184247626,
+   "modelHome": 27.65022815752375,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 28,
    "rawAway": 73.22291090502125,
    "rawHome": 26.77708909497875,
-   "netEdge": -1.6,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -279,10 +279,10 @@
   },
   "401873144": {
    "league": "nfl",
-   "fairAway": 57.48967118516747,
-   "fairHome": 42.51032881483251,
-   "modelAway": 59.93485875873937,
-   "modelHome": 40.06514124126062,
+   "fairAway": 57.555178268251275,
+   "fairHome": 42.44482173174873,
+   "modelAway": 59.967612300281274,
+   "modelHome": 40.03238769971873,
    "auto": true,
    "models": {
     "ESPN": [
@@ -298,7 +298,7 @@
    "kalshiHome": 41,
    "rawAway": 62.38004633231127,
    "rawHome": 37.61995366768873,
-   "netEdge": -1.8,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -454,12 +454,11 @@
     ]
    },
    "kalshiAway": 46,
-   "kalshiHome": 54,
+   "kalshiHome": 55,
    "rawAway": 37.9,
    "rawHome": 62.1,
-   "netEdge": 2.9,
+   "netEdge": 1.9,
    "priceSource": "Kalshi ask",
-   "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Northwestern to win",
    "side": "home",
    "buyAt": 55,
@@ -483,14 +482,13 @@
     ]
    },
    "kalshiAway": 67,
-   "kalshiHome": 33,
+   "kalshiHome": 34,
    "rawAway": 61.2439865783587,
    "rawHome": 38.7560134216413,
-   "netEdge": 2.0,
+   "netEdge": 0.9,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Pitt, but Pinnacle has them at 34% vs Kalshi 33\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401874419": {
@@ -620,14 +618,15 @@
      66.9
     ]
    },
-   "kalshiAway": 33,
+   "kalshiAway": 32,
    "kalshiHome": 69,
    "rawAway": 35.505788450438956,
    "rawHome": 64.49421154956104,
-   "netEdge": 0.3,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes Duke, but Pinnacle has them at 33% vs Kalshi 32\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874424": {
