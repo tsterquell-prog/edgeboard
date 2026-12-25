@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T17:00-06:00",
+ "generated": "2026-12-25T17:30-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873143": {
    "league": "nfl",
-   "fairAway": 34.81239365989075,
-   "fairHome": 65.18760634010926,
-   "modelAway": 37.513452198725886,
-   "modelHome": 62.486547801274114,
+   "fairAway": 35.84698932926829,
+   "fairHome": 64.15301067073172,
+   "modelAway": 38.030750033414655,
+   "modelHome": 61.969249966585345,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,10 +23,11 @@
    "kalshiHome": 66,
    "rawAway": 40.21451073756102,
    "rawHome": 59.78548926243897,
-   "netEdge": 0.9,
+   "netEdge": 1.4,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes Rams, but Pinnacle has them at 35% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401873145": {
@@ -59,10 +60,10 @@
   },
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.335220280580852,
-   "fairHome": 73.66477971941914,
-   "modelAway": 26.767581472614943,
-   "modelHome": 73.23241852738505,
+   "fairAway": 26.20193772469685,
+   "fairHome": 73.79806227530314,
+   "modelAway": 26.700940194672945,
+   "modelHome": 73.29905980532706,
    "auto": true,
    "models": {
     "ESPN": [
@@ -86,10 +87,10 @@
   },
   "401873146": {
    "league": "nfl",
-   "fairAway": 60.67545685866297,
-   "fairHome": 39.32454314133704,
-   "modelAway": 64.46236945810648,
-   "modelHome": 35.53763054189352,
+   "fairAway": 60.62420086016507,
+   "fairHome": 39.375799139834946,
+   "modelAway": 64.43674145885753,
+   "modelHome": 35.563258541142474,
    "auto": true,
    "models": {
     "ESPN": [
@@ -487,7 +488,7 @@
     ]
    },
    "kalshiAway": 40,
-   "kalshiHome": 61,
+   "kalshiHome": 62,
    "rawAway": 42.27232998364103,
    "rawHome": 57.72767001635896,
    "netEdge": -0.7,
