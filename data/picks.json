@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:00-06:00",
+ "generated": "2026-12-24T22:30-06:00",
  "slateDate": "2026-12-24",
  "games": {
   "401873141": {
@@ -302,7 +302,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873152": {
    "league": "nfl",
@@ -539,7 +539,7 @@
     ]
    },
    "kalshiAway": 42,
-   "kalshiHome": 60,
+   "kalshiHome": 61,
    "rawAway": 42.17209000432713,
    "rawHome": 57.82790999567287,
    "netEdge": -2.3,
@@ -593,7 +593,7 @@
     ]
    },
    "kalshiAway": 33,
-   "kalshiHome": 69,
+   "kalshiHome": 68,
    "rawAway": 35.505788450438956,
    "rawHome": 64.49421154956104,
    "netEdge": 0.3,
@@ -758,11 +758,11 @@
      48.0
     ]
    },
-   "kalshiAway": 52,
+   "kalshiAway": 53,
    "kalshiHome": 49,
    "rawAway": 51.51705453899449,
    "rawHome": 48.4829454610055,
-   "netEdge": -1.9,
+   "netEdge": -2.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
