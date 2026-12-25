@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T23:00-06:00",
+ "generated": "2026-12-24T23:30-06:00",
  "slateDate": "2026-12-24",
  "games": {
   "401873141": {
    "league": "nfl",
-   "fairAway": 39.52569169960474,
-   "fairHome": 60.47430830039525,
-   "modelAway": 38.824112408996655,
-   "modelHome": 61.175887591003345,
+   "fairAway": 39.882294949736355,
+   "fairHome": 60.11770505026364,
+   "modelAway": 39.002414034062454,
+   "modelHome": 60.997585965937546,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 63,
    "rawAway": 38.12253311838856,
    "rawHome": 61.87746688161145,
-   "netEdge": -0.8,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -388,10 +388,10 @@
   },
   "401873155": {
    "league": "nfl",
-   "fairAway": 29.641136190717727,
-   "fairHome": 70.35886380928227,
-   "modelAway": 28.846625721699326,
-   "modelHome": 71.15337427830067,
+   "fairAway": 29.66155607863095,
+   "fairHome": 70.33844392136905,
+   "modelAway": 28.85683566565594,
+   "modelHome": 71.14316433434405,
    "auto": true,
    "models": {
     "ESPN": [
@@ -619,14 +619,16 @@
      82.6
     ]
    },
-   "kalshiAway": 16,
+   "kalshiAway": 15,
    "kalshiHome": 85,
    "rawAway": 17.60083432657926,
    "rawHome": 82.39916567342074,
-   "netEdge": 0.3,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
+   "pick": "East Carolina to win",
+   "side": "away",
+   "buyAt": 15,
+   "rating": "Lean",
    "sideLeans": 0
   },
   "401874425": {
@@ -758,19 +760,19 @@
      48.0
     ]
    },
-   "kalshiAway": 53,
-   "kalshiHome": 49,
+   "kalshiAway": 52,
+   "kalshiHome": 50,
    "rawAway": 51.51705453899449,
    "rawHome": 48.4829454610055,
-   "netEdge": -2.6,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   }
  },
  "topPlays": [],
- "notes": "Dec 24: 15 NFL, 13 CFB. 1 plays after Kalshi fees.",
+ "notes": "Dec 24: 15 NFL, 13 CFB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
