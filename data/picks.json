@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T20:30-06:00",
+ "generated": "2026-12-25T21:00-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873145": {
    "league": "nfl",
-   "fairAway": 78.05425384463071,
-   "fairHome": 21.94574615536928,
-   "modelAway": 75.21272059724728,
-   "modelHome": 24.78727940275271,
+   "fairAway": 78.19308292742578,
+   "fairHome": 21.80691707257424,
+   "modelAway": 75.28213513864482,
+   "modelHome": 24.71786486135519,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 22,
    "rawAway": 72.37118734986386,
    "rawHome": 27.628812650136133,
-   "netEdge": 1.6,
+   "netEdge": 1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -350,14 +350,14 @@
     ]
    },
    "kalshiAway": 44,
-   "kalshiHome": 57,
+   "kalshiHome": 58,
    "rawAway": 40.7180383263202,
    "rawHome": 59.2819616736798,
-   "netEdge": -1.5,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874418": {
    "league": "ncaaf",
@@ -604,7 +604,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874427": {
    "league": "ncaaf",
