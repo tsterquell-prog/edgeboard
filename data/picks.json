@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:30-06:00",
+ "generated": "2026-12-25T20:00-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873145": {
@@ -167,7 +167,7 @@
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401873144": {
    "league": "nfl",
@@ -350,10 +350,10 @@
     ]
    },
    "kalshiAway": 44,
-   "kalshiHome": 57,
+   "kalshiHome": 58,
    "rawAway": 40.7180383263202,
    "rawHome": 59.2819616736798,
-   "netEdge": -1.5,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -361,10 +361,10 @@
   },
   "401874418": {
    "league": "ncaaf",
-   "fairAway": 66.36481241914618,
-   "fairHome": 33.63518758085382,
-   "modelAway": 63.98366721713446,
-   "modelHome": 36.01633278286553,
+   "fairAway": 68.05555555555556,
+   "fairHome": 31.944444444444443,
+   "modelAway": 64.82903878533915,
+   "modelHome": 35.17096121466084,
    "auto": true,
    "models": {
     "ESPN": [
@@ -376,11 +376,11 @@
      33.3
     ]
    },
-   "kalshiAway": 68,
+   "kalshiAway": 69,
    "kalshiHome": 32,
    "rawAway": 61.602522015122744,
    "rawHome": 38.39747798487724,
-   "netEdge": 2.5,
+   "netEdge": 1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -488,10 +488,10 @@
     ]
    },
    "kalshiAway": 48,
-   "kalshiHome": 53,
+   "kalshiHome": 54,
    "rawAway": 43.72733773377338,
    "rawHome": 56.27266226622662,
-   "netEdge": 0.5,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -604,7 +604,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874427": {
    "league": "ncaaf",
@@ -681,7 +681,7 @@
     ]
    },
    "kalshiAway": 52,
-   "kalshiHome": 49,
+   "kalshiHome": 50,
    "rawAway": 51.51705453899449,
    "rawHome": 48.4829454610055,
    "netEdge": -1.9,
