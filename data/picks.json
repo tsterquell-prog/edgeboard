@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T20:00-06:00",
+ "generated": "2026-12-25T20:30-06:00",
  "slateDate": "2026-12-25",
  "games": {
   "401873145": {
@@ -167,7 +167,7 @@
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873144": {
    "league": "nfl",
@@ -252,10 +252,10 @@
   },
   "401873153": {
    "league": "nfl",
-   "fairAway": 58.73540887268991,
-   "fairHome": 41.26459112731009,
-   "modelAway": 59.23513481062044,
-   "modelHome": 40.76486518937956,
+   "fairAway": 58.06884664467905,
+   "fairHome": 41.93115335532095,
+   "modelAway": 58.90185369661501,
+   "modelHome": 41.09814630338499,
    "auto": true,
    "models": {
     "ESPN": [
@@ -271,7 +271,7 @@
    "kalshiHome": 40,
    "rawAway": 59.73486074855097,
    "rawHome": 40.26513925144903,
-   "netEdge": -0.9,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -350,14 +350,14 @@
     ]
    },
    "kalshiAway": 44,
-   "kalshiHome": 58,
+   "kalshiHome": 57,
    "rawAway": 40.7180383263202,
    "rawHome": 59.2819616736798,
-   "netEdge": -2.5,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874418": {
    "league": "ncaaf",
@@ -652,15 +652,15 @@
      60.1
     ]
    },
-   "kalshiAway": 40,
+   "kalshiAway": 39,
    "kalshiHome": 62,
    "rawAway": 46.445807617040494,
    "rawHome": 53.554192382959506,
-   "netEdge": 1.9,
+   "netEdge": 2.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Penn State, but Pinnacle has them at 40% vs Kalshi 40\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Penn State, but Pinnacle has them at 40% vs Kalshi 39\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874299": {
