@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T12:00-06:00",
+ "generated": "2026-12-26T12:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873145": {
    "league": "nfl",
-   "fairAway": 79.19535851378674,
-   "fairHome": 20.804641486213264,
-   "modelAway": 76.09438029909094,
-   "modelHome": 23.905619700909057,
+   "fairAway": 79.14717086793453,
+   "fairHome": 20.852829132065462,
+   "modelAway": 76.07028647616484,
+   "modelHome": 23.929713523835154,
    "auto": true,
    "models": {
     "ESPN": [
@@ -20,23 +20,22 @@
     ]
    },
    "kalshiAway": 80,
-   "kalshiHome": 20,
+   "kalshiHome": 21,
    "rawAway": 72.99340208439514,
    "rawHome": 27.00659791560485,
-   "netEdge": 2.8,
+   "netEdge": 1.8,
    "priceSource": "Kalshi ask",
-   "pick": "Colts to win",
-   "side": "home",
-   "buyAt": 21,
-   "rating": "Value",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "rating": "Pass",
+   "note": "Model likes Colts, but Pinnacle has them at 21% vs Kalshi 21\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401873147": {
    "league": "nfl",
-   "fairAway": 25.554839303803302,
-   "fairHome": 74.44516069619671,
-   "modelAway": 26.21619279833005,
-   "modelHome": 73.78380720166996,
+   "fairAway": 25.567329224092155,
+   "fairHome": 74.43267077590784,
+   "modelAway": 26.222437758474474,
+   "modelHome": 73.77756224152552,
    "auto": true,
    "models": {
     "ESPN": [
@@ -172,10 +171,10 @@
   },
   "401873144": {
    "league": "nfl",
-   "fairAway": 57.72773969718915,
-   "fairHome": 42.27226030281085,
-   "modelAway": 60.06978574040111,
-   "modelHome": 39.93021425959889,
+   "fairAway": 57.83496841822336,
+   "fairHome": 42.16503158177664,
+   "modelAway": 60.12340010091822,
+   "modelHome": 39.87659989908178,
    "auto": true,
    "models": {
     "ESPN": [
@@ -336,10 +335,10 @@
   },
   "401874418": {
    "league": "ncaaf",
-   "fairAway": 76.00000000000001,
-   "fairHome": 24.000000000000004,
-   "modelAway": 70.12423100361283,
-   "modelHome": 29.875768996387173,
+   "fairAway": 76.59021045164342,
+   "fairHome": 23.409789548356585,
+   "modelAway": 70.41933622943455,
+   "modelHome": 29.58066377056546,
    "auto": true,
    "models": {
     "ESPN": [
@@ -355,7 +354,7 @@
    "kalshiHome": 23,
    "rawAway": 64.24846200722567,
    "rawHome": 35.75153799277434,
-   "netEdge": 5.6,
+   "netEdge": 5.3,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 13 pts above market on Pitt",
    "rating": "Check",
@@ -438,7 +437,7 @@
     ]
    },
    "kalshiAway": 38,
-   "kalshiHome": 64,
+   "kalshiHome": 63,
    "rawAway": 41.74258868008451,
    "rawHome": 58.25741131991549,
    "netEdge": 0.1,
@@ -547,7 +546,7 @@
     ]
    },
    "kalshiAway": 46,
-   "kalshiHome": 57,
+   "kalshiHome": 56,
    "rawAway": 52.7288862652499,
    "rawHome": 47.271113734750095,
    "netEdge": 1.1,
@@ -574,7 +573,7 @@
      60.6
     ]
    },
-   "kalshiAway": 41,
+   "kalshiAway": 40,
    "kalshiHome": 62,
    "rawAway": 37.46748087110065,
    "rawHome": 62.53251912889935,
@@ -873,7 +872,7 @@
      52.4
     ]
    },
-   "kalshiAway": 50,
+   "kalshiAway": 51,
    "kalshiHome": 50,
    "rawAway": 47.59806081974437,
    "rawHome": 52.40193918025562,
@@ -881,7 +880,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892995": {
    "league": "nhl",
@@ -910,7 +909,7 @@
    "pick": "Check news: ESPN is 17 pts above market on Bruins",
    "rating": "Check",
    "side": "home",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401892996": {
    "league": "nhl",
@@ -960,13 +959,13 @@
     ]
    },
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "kalshiAway": 53,
-   "kalshiHome": 48,
+   "kalshiAway": 51,
+   "kalshiHome": 50,
    "rawAway": 37.472059330803724,
    "rawHome": 62.527940669196276,
-   "netEdge": 10.7,
+   "netEdge": 8.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 15 pts above market on Canadiens",
+   "pick": "Check news: ESPN is 13 pts above market on Canadiens",
    "rating": "Check",
    "side": "home",
    "sideLeans": 2
@@ -1025,7 +1024,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401893001": {
    "league": "nhl",
@@ -1059,25 +1058,25 @@
    "league": "nhl",
    "fairAway": 36.905965621840245,
    "fairHome": 63.094034378159755,
-   "modelAway": 34.99025826002192,
-   "modelHome": 65.00974173997808,
+   "modelAway": 35.14025826002192,
+   "modelHome": 64.85974173997808,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     30.7,
-     69.3
+     31.3,
+     68.7
     ],
     "Pinnacle": [
      35.4,
      64.6
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Greaves vs Thompson (MoneyPuck)",
    "kalshiAway": 39,
    "kalshiHome": 62,
-   "rawAway": 33.07455089820359,
-   "rawHome": 66.9254491017964,
-   "netEdge": 1.4,
+   "rawAway": 33.374550898203594,
+   "rawHome": 66.6254491017964,
+   "netEdge": 1.2,
    "priceSource": "Kalshi ask",
    "pick": "Capitals to win",
    "side": "home",
@@ -1102,7 +1101,7 @@
      61.1
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Merilainen vs Wolf (MoneyPuck)",
    "kalshiAway": 39,
    "kalshiHome": 62,
    "rawAway": 38.479300545180365,
@@ -1159,11 +1158,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 61,
+   "kalshiAway": 60,
    "kalshiHome": 40,
    "rawAway": 61.79001449385919,
    "rawHome": 38.209985506140825,
-   "netEdge": -1.8,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1171,7 +1170,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 12 NFL, 19 CFB, 11 NHL. 4 plays after Kalshi fees.",
+ "notes": "Dec 26: 12 NFL, 19 CFB, 11 NHL. 3 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
