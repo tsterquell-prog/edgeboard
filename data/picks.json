@@ -1,35 +1,7 @@
 {
- "generated": "2026-12-25T19:00-06:00",
+ "generated": "2026-12-25T19:30-06:00",
  "slateDate": "2026-12-25",
  "games": {
-  "401873143": {
-   "league": "nfl",
-   "fairAway": 35.5638745905475,
-   "fairHome": 64.43612540945252,
-   "modelAway": 37.889192664054264,
-   "modelHome": 62.11080733594574,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     45.0,
-     55.0
-    ],
-    "Pinnacle": [
-     35.4,
-     64.6
-    ]
-   },
-   "kalshiAway": 35,
-   "kalshiHome": 66,
-   "rawAway": 40.21451073756102,
-   "rawHome": 59.78548926243897,
-   "netEdge": 1.3,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
-   "rating": "Pass",
-   "note": "Model likes Rams, but Pinnacle has them at 35% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 2
-  },
   "401873145": {
    "league": "nfl",
    "fairAway": 78.05425384463071,
@@ -158,11 +130,11 @@
      70.6
     ]
    },
-   "kalshiAway": 28,
+   "kalshiAway": 29,
    "kalshiHome": 73,
    "rawAway": 26.565769449860525,
    "rawHome": 73.43423055013947,
-   "netEdge": -1.3,
+   "netEdge": -2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -195,7 +167,7 @@
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873144": {
    "league": "nfl",
@@ -276,7 +248,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873153": {
    "league": "nfl",
@@ -432,15 +404,15 @@
      71.1
     ]
    },
-   "kalshiAway": 28,
+   "kalshiAway": 29,
    "kalshiHome": 72,
    "rawAway": 35.56590943881456,
    "rawHome": 64.43409056118543,
-   "netEdge": 3.4,
+   "netEdge": 2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Illinois, but Pinnacle has them at 29% vs Kalshi 28\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Illinois, but Pinnacle has them at 29% vs Kalshi 29\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874420": {
@@ -829,7 +801,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 25: 13 NFL, 17 CFB. 0 plays after Kalshi fees.",
+ "notes": "Dec 25: 12 NFL, 17 CFB. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
