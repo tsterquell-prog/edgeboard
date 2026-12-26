@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T17:00-06:00",
+ "generated": "2026-12-26T17:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.402354570637122,
-   "fairHome": 73.59764542936287,
-   "modelAway": 26.96739292858335,
-   "modelHome": 73.03260707141665,
+   "fairAway": 26.62001346733542,
+   "fairHome": 73.37998653266457,
+   "modelAway": 27.0762223769325,
+   "modelHome": 72.92377762306751,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 76,
    "rawAway": 27.53243128652958,
    "rawHome": 72.46756871347043,
-   "netEdge": 0.6,
+   "netEdge": 0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -87,10 +87,10 @@
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 28.94006993850235,
-   "fairHome": 71.05993006149764,
-   "modelAway": 27.848295057215076,
-   "modelHome": 72.15170494278492,
+   "fairAway": 29.682114132516276,
+   "fairHome": 70.31788586748372,
+   "modelAway": 28.219317154222036,
+   "modelHome": 71.78068284577796,
    "auto": true,
    "models": {
     "ESPN": [
@@ -114,10 +114,10 @@
   },
   "401873151": {
    "league": "nfl",
-   "fairAway": 44.28236519927064,
-   "fairHome": 55.717634800729364,
-   "modelAway": 46.736087072492055,
-   "modelHome": 53.263912927507945,
+   "fairAway": 44.207683628359504,
+   "fairHome": 55.792316371640496,
+   "modelAway": 46.698746287036485,
+   "modelHome": 53.301253712963515,
    "auto": true,
    "models": {
     "ESPN": [
@@ -133,7 +133,7 @@
    "kalshiHome": 29,
    "rawAway": 49.189808945713466,
    "rawHome": 50.810191054286534,
-   "netEdge": 22.8,
+   "netEdge": 22.9,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 22 pts above market on Jets",
    "rating": "Check",
@@ -322,11 +322,11 @@
      59.7
     ]
    },
-   "kalshiAway": 39,
+   "kalshiAway": 40,
    "kalshiHome": 62,
    "rawAway": 42.84491848335311,
    "rawHome": 57.15508151664689,
-   "netEdge": 0.8,
+   "netEdge": -0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -334,10 +334,10 @@
   },
   "401874423": {
    "league": "ncaaf",
-   "fairAway": 46.75324675324675,
-   "fairHome": 53.24675324675325,
-   "modelAway": 45.402025637984536,
-   "modelHome": 54.59797436201546,
+   "fairAway": 47.82608695652174,
+   "fairHome": 52.17391304347826,
+   "modelAway": 45.93844573962204,
+   "modelHome": 54.06155426037796,
    "auto": true,
    "models": {
     "ESPN": [
@@ -350,14 +350,13 @@
     ]
    },
    "kalshiAway": 50,
-   "kalshiHome": 51,
+   "kalshiHome": 52,
    "rawAway": 44.05080452272233,
    "rawHome": 55.94919547727766,
-   "netEdge": 1.8,
+   "netEdge": 0.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Virginia Tech, but Pinnacle has them at 53% vs Kalshi 51\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401915453": {
@@ -385,7 +384,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874424": {
    "league": "ncaaf",
@@ -404,16 +403,14 @@
      83.0
     ]
    },
-   "kalshiAway": 15,
+   "kalshiAway": 16,
    "kalshiHome": 85,
    "rawAway": 17.35147871464877,
    "rawHome": 82.64852128535122,
-   "netEdge": 1.2,
+   "netEdge": 0.1,
    "priceSource": "Kalshi ask",
-   "pick": "East Carolina to win",
-   "side": "away",
-   "buyAt": 15,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 0
   },
   "401874425": {
@@ -735,29 +732,6 @@
    "rating": "Pass",
    "sideLeans": 2
   },
-  "401892994": {
-   "league": "nhl",
-   "fairAway": 52.17391304347826,
-   "fairHome": 47.82608695652174,
-   "modelAway": 52.28792611186694,
-   "modelHome": 47.712073888133055,
-   "auto": true,
-   "models": {
-    "Pinnacle": [
-     52.4,
-     47.6
-    ]
-   },
-   "kalshiAway": 53,
-   "kalshiHome": 48,
-   "rawAway": 52.40193918025562,
-   "rawHome": 47.59806081974437,
-   "netEdge": -2.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
   "401892995": {
    "league": "nhl",
    "fairAway": 45.72564612326044,
@@ -805,7 +779,7 @@
     ]
    },
    "note": "Starters: Hellebuyck vs Ellis (MoneyPuck)",
-   "kalshiAway": 65,
+   "kalshiAway": 64,
    "kalshiHome": 37,
    "rawAway": 57.85177222290392,
    "rawHome": 42.14822777709608,
@@ -815,7 +789,7 @@
    "side": "home",
    "buyAt": 39,
    "rating": "Value",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892997": {
    "league": "nhl",
@@ -893,11 +867,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 47,
-   "kalshiHome": 54,
+   "kalshiAway": 48,
+   "kalshiHome": 53,
    "rawAway": 44.0477302269773,
    "rawHome": 55.95226977302269,
-   "netEdge": -0.2,
+   "netEdge": 0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -905,10 +879,10 @@
   },
   "401893001": {
    "league": "nhl",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 33.04919606144531,
-   "modelHome": 66.95080393855469,
+   "fairAway": 33.09929789368105,
+   "fairHome": 66.90070210631896,
+   "modelAway": 32.4726063180661,
+   "modelHome": 67.5273936819339,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -922,10 +896,10 @@
    },
    "note": "Starters: Skinner vs Wallstedt (MoneyPuck)",
    "kalshiAway": 33,
-   "kalshiHome": 68,
+   "kalshiHome": 69,
    "rawAway": 31.845914742451154,
    "rawHome": 68.15408525754884,
-   "netEdge": -1.5,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1045,7 +1019,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 11 NFL, 16 CFB, 11 NHL. 3 plays after Kalshi fees.",
+ "notes": "Dec 26: 11 NFL, 16 CFB, 10 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
