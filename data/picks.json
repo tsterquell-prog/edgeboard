@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T14:00-06:00",
+ "generated": "2026-12-26T14:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873145": {
    "league": "nfl",
-   "fairAway": 79.37358957036696,
-   "fairHome": 20.626410429633037,
-   "modelAway": 76.18349582738105,
-   "modelHome": 23.81650417261894,
+   "fairAway": 79.28487469344516,
+   "fairHome": 20.715125306554828,
+   "modelAway": 76.13913838892014,
+   "modelHome": 23.86086161107984,
    "auto": true,
    "models": {
     "ESPN": [
@@ -33,10 +33,10 @@
   },
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.469820676285277,
-   "fairHome": 73.53017932371473,
-   "modelAway": 26.673683484571036,
-   "modelHome": 73.32631651542897,
+   "fairAway": 26.416311141978372,
+   "fairHome": 73.58368885802163,
+   "modelAway": 26.64692871741758,
+   "modelHome": 73.35307128258242,
    "auto": true,
    "models": {
     "ESPN": [
@@ -52,7 +52,7 @@
    "kalshiHome": 76,
    "rawAway": 26.877546292856792,
    "rawHome": 73.1224537071432,
-   "netEdge": 0.4,
+   "netEdge": 0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -335,10 +335,10 @@
   },
   "401874419": {
    "league": "ncaaf",
-   "fairAway": 25.91283863368669,
-   "fairHome": 74.0871613663133,
-   "modelAway": 30.526330337191972,
-   "modelHome": 69.47366966280802,
+   "fairAway": 25.593098490294754,
+   "fairHome": 74.40690150970525,
+   "modelAway": 30.366460265496002,
+   "modelHome": 69.633539734504,
    "auto": true,
    "models": {
     "ESPN": [
@@ -351,15 +351,15 @@
     ]
    },
    "kalshiAway": 26,
-   "kalshiHome": 75,
+   "kalshiHome": 76,
    "rawAway": 35.139822040697254,
    "rawHome": 64.86017795930275,
-   "netEdge": 3.2,
+   "netEdge": 3.0,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Illinois to win",
    "side": "away",
-   "buyAt": 28,
+   "buyAt": 27,
    "rating": "Lean",
    "sideLeans": 1
   },
@@ -394,10 +394,10 @@
   },
   "401874422": {
    "league": "ncaaf",
-   "fairAway": 39.076376554174075,
-   "fairHome": 60.92362344582594,
-   "modelAway": 40.40948261712929,
-   "modelHome": 59.590517382870715,
+   "fairAway": 40.03612281757977,
+   "fairHome": 59.963877182420234,
+   "modelAway": 40.889355748832145,
+   "modelHome": 59.11064425116786,
    "auto": true,
    "models": {
     "ESPN": [
@@ -413,7 +413,7 @@
    "kalshiHome": 62,
    "rawAway": 41.74258868008451,
    "rawHome": 58.25741131991549,
-   "netEdge": -0.3,
+   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -465,7 +465,7 @@
     ]
    },
    "kalshiAway": 33,
-   "kalshiHome": 69,
+   "kalshiHome": 68,
    "rawAway": 35.45578845043895,
    "rawHome": 64.54421154956104,
    "netEdge": -0.3,
@@ -491,16 +491,14 @@
      82.8
     ]
    },
-   "kalshiAway": 15,
+   "kalshiAway": 16,
    "kalshiHome": 85,
    "rawAway": 17.42632933104631,
    "rawHome": 82.5736706689537,
-   "netEdge": 1.2,
+   "netEdge": 0.2,
    "priceSource": "Kalshi ask",
-   "pick": "East Carolina to win",
-   "side": "away",
-   "buyAt": 15,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 0
   },
   "401874425": {
@@ -556,7 +554,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874427": {
    "league": "ncaaf",
@@ -686,11 +684,11 @@
      64.8
     ]
    },
-   "kalshiAway": 33,
-   "kalshiHome": 69,
+   "kalshiAway": 32,
+   "kalshiHome": 70,
    "rawAway": 39.795477097034734,
    "rawHome": 60.20452290296527,
-   "netEdge": 2.5,
+   "netEdge": 3.5,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "SMU to win",
@@ -832,7 +830,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401892994": {
    "league": "nhl",
@@ -884,7 +882,7 @@
    "pick": "Check news: ESPN is 17 pts above market on Bruins",
    "rating": "Check",
    "side": "home",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401892996": {
    "league": "nhl",
@@ -918,10 +916,10 @@
   },
   "401892997": {
    "league": "nhl",
-   "fairAway": 41.70073589533933,
-   "fairHome": 58.299264104660665,
-   "modelAway": 39.586397613071526,
-   "modelHome": 60.413602386928474,
+   "fairAway": 42.794036443953615,
+   "fairHome": 57.20596355604638,
+   "modelAway": 40.133047887378666,
+   "modelHome": 59.86695211262133,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -938,7 +936,7 @@
    "kalshiHome": 51,
    "rawAway": 37.472059330803724,
    "rawHome": 62.527940669196276,
-   "netEdge": 7.7,
+   "netEdge": 7.1,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 12 pts above market on Canadiens",
    "rating": "Check",
@@ -947,10 +945,10 @@
   },
   "401892999": {
    "league": "nhl",
-   "fairAway": 24.91874322860238,
-   "fairHome": 75.08125677139762,
-   "modelAway": 24.610417016187878,
-   "modelHome": 75.38958298381212,
+   "fairAway": 24.28115015974441,
+   "fairHome": 75.71884984025559,
+   "modelAway": 24.29162048175889,
+   "modelHome": 75.7083795182411,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -963,11 +961,11 @@
     ]
    },
    "note": "Starters: Silovs vs Kochetkov (MoneyPuck)",
-   "kalshiAway": 24,
+   "kalshiAway": 23,
    "kalshiHome": 78,
    "rawAway": 24.302090803773375,
    "rawHome": 75.69790919622662,
-   "netEdge": -0.7,
+   "netEdge": 0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1113,7 +1111,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401893004": {
    "league": "nhl",
@@ -1145,7 +1143,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 12 NFL, 18 CFB, 11 NHL. 6 plays after Kalshi fees.",
+ "notes": "Dec 26: 12 NFL, 18 CFB, 11 NHL. 5 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
