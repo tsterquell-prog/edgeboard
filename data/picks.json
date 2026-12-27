@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T18:00-06:00",
+ "generated": "2026-12-26T18:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.634352002625565,
-   "fairHome": 73.36564799737442,
-   "modelAway": 27.083391644577574,
-   "modelHome": 72.91660835542243,
+   "fairAway": 27.708830384829586,
+   "fairHome": 72.2911696151704,
+   "modelAway": 27.620630835679584,
+   "modelHome": 72.37936916432042,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,10 +23,12 @@
    "kalshiHome": 76,
    "rawAway": 27.53243128652958,
    "rawHome": 72.46756871347043,
-   "netEdge": 0.8,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
+   "pick": "Commanders to win",
+   "side": "away",
+   "buyAt": 25,
+   "rating": "Lean",
    "sideLeans": 1
   },
   "401873146": {
@@ -87,10 +89,10 @@
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 29.682114132516276,
-   "fairHome": 70.31788586748372,
-   "modelAway": 28.219317154222036,
-   "modelHome": 71.78068284577796,
+   "fairAway": 29.66155607863095,
+   "fairHome": 70.33844392136905,
+   "modelAway": 28.209038127279374,
+   "modelHome": 71.79096187272063,
    "auto": true,
    "models": {
     "ESPN": [
@@ -307,10 +309,10 @@
   },
   "401874422": {
    "league": "ncaaf",
-   "fairAway": 40.03612281757977,
-   "fairHome": 59.963877182420234,
-   "modelAway": 41.44052065046644,
-   "modelHome": 58.55947934953356,
+   "fairAway": 39.076376554174075,
+   "fairHome": 60.92362344582594,
+   "modelAway": 40.960647518763594,
+   "modelHome": 59.03935248123641,
    "auto": true,
    "models": {
     "ESPN": [
@@ -322,14 +324,16 @@
      59.7
     ]
    },
-   "kalshiAway": 39,
-   "kalshiHome": 62,
+   "kalshiAway": 38,
+   "kalshiHome": 63,
    "rawAway": 42.84491848335311,
    "rawHome": 57.15508151664689,
-   "netEdge": 0.8,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
+   "pick": "Minnesota to win",
+   "side": "away",
+   "buyAt": 38,
+   "rating": "Lean",
    "sideLeans": 0
   },
   "401874423": {
@@ -349,7 +353,7 @@
      52.6
     ]
    },
-   "kalshiAway": 49,
+   "kalshiAway": 50,
    "kalshiHome": 52,
    "rawAway": 44.05080452272233,
    "rawHome": 55.94919547727766,
@@ -388,10 +392,10 @@
   },
   "401874424": {
    "league": "ncaaf",
-   "fairAway": 16.835016835016834,
-   "fairHome": 83.16498316498316,
-   "modelAway": 17.093247774832804,
-   "modelHome": 82.9067522251672,
+   "fairAway": 16.2900683131897,
+   "fairHome": 83.7099316868103,
+   "modelAway": 16.820773513919235,
+   "modelHome": 83.17922648608075,
    "auto": true,
    "models": {
     "ESPN": [
@@ -407,7 +411,7 @@
    "kalshiHome": 85,
    "rawAway": 17.35147871464877,
    "rawHome": 82.64852128535122,
-   "netEdge": 0.1,
+   "netEdge": -0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -510,7 +514,7 @@
     ]
    },
    "kalshiAway": 40,
-   "kalshiHome": 61,
+   "kalshiHome": 62,
    "rawAway": 46.191091428153136,
    "rawHome": 53.80890857184686,
    "netEdge": 1.7,
@@ -732,179 +736,6 @@
    "rating": "Pass",
    "sideLeans": 2
   },
-  "401892995": {
-   "league": "nhl",
-   "fairAway": 45.72564612326044,
-   "fairHome": 54.27435387673957,
-   "modelAway": 45.96191429225132,
-   "modelHome": 54.03808570774868,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     47.4,
-     52.6
-    ],
-    "Pinnacle": [
-     45.0,
-     55.0
-    ]
-   },
-   "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "kalshiAway": 65,
-   "kalshiHome": 37,
-   "rawAway": 46.19818246124221,
-   "rawHome": 53.80181753875779,
-   "netEdge": 15.4,
-   "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 17 pts above market on Bruins",
-   "rating": "Check",
-   "side": "home",
-   "sideLeans": 1
-  },
-  "401892996": {
-   "league": "nhl",
-   "fairAway": 57.20596355604638,
-   "fairHome": 42.794036443953615,
-   "modelAway": 57.52886788947515,
-   "modelHome": 42.47113211052485,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     58.3,
-     41.7
-    ],
-    "Pinnacle": [
-     57.4,
-     42.6
-    ]
-   },
-   "note": "Starters: Hellebuyck vs Ellis (MoneyPuck)",
-   "kalshiAway": 64,
-   "kalshiHome": 37,
-   "rawAway": 57.85177222290392,
-   "rawHome": 42.14822777709608,
-   "netEdge": 3.8,
-   "priceSource": "Kalshi ask",
-   "pick": "Sabres to win",
-   "side": "home",
-   "buyAt": 39,
-   "rating": "Value",
-   "sideLeans": 1
-  },
-  "401892997": {
-   "league": "nhl",
-   "fairAway": 43.650793650793645,
-   "fairHome": 56.34920634920635,
-   "modelAway": 41.61957952265019,
-   "modelHome": 58.3804204773498,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     37.0,
-     63.0
-    ],
-    "Pinnacle": [
-     42.2,
-     57.8
-    ]
-   },
-   "note": "Starters: Stolarz vs Dobes (MoneyPuck)",
-   "kalshiAway": 50,
-   "kalshiHome": 51,
-   "rawAway": 39.58836539450674,
-   "rawHome": 60.41163460549326,
-   "netEdge": 5.6,
-   "priceSource": "Kalshi ask",
-   "pick": "Canadiens to win",
-   "side": "home",
-   "buyAt": 55,
-   "rating": "Value",
-   "sideLeans": 1
-  },
-  "401892999": {
-   "league": "nhl",
-   "fairAway": 24.28115015974441,
-   "fairHome": 75.71884984025559,
-   "modelAway": 24.156012508792635,
-   "modelHome": 75.84398749120736,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     24.0,
-     76.0
-    ],
-    "Pinnacle": [
-     24.1,
-     75.9
-    ]
-   },
-   "note": "Starters: Silovs vs Kochetkov (MoneyPuck)",
-   "kalshiAway": 23,
-   "kalshiHome": 78,
-   "rawAway": 24.030874857840864,
-   "rawHome": 75.96912514215913,
-   "netEdge": -0.1,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401893000": {
-   "league": "nhl",
-   "fairAway": 46.75324675324675,
-   "fairHome": 53.24675324675325,
-   "modelAway": 45.400488490112025,
-   "modelHome": 54.599511509887975,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     42.7,
-     57.3
-    ],
-    "Pinnacle": [
-     45.4,
-     54.6
-    ]
-   },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 48,
-   "kalshiHome": 53,
-   "rawAway": 44.0477302269773,
-   "rawHome": 55.95226977302269,
-   "netEdge": -0.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
-  },
-  "401893001": {
-   "league": "nhl",
-   "fairAway": 31.944444444444443,
-   "fairHome": 68.05555555555556,
-   "modelAway": 31.8951795934478,
-   "modelHome": 68.1048204065522,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     29.5,
-     70.5
-    ],
-    "Pinnacle": [
-     34.2,
-     65.8
-    ]
-   },
-   "note": "Starters: Skinner vs Wallstedt (MoneyPuck)",
-   "kalshiAway": 31,
-   "kalshiHome": 70,
-   "rawAway": 31.845914742451154,
-   "rawHome": 68.15408525754884,
-   "netEdge": -0.6,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
   "401892998": {
    "league": "nhl",
    "fairAway": 37.75334481388264,
@@ -1019,7 +850,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 11 NFL, 16 CFB, 10 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 26: 11 NFL, 16 CFB, 4 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
