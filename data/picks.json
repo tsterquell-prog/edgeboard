@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:00-06:00",
+ "generated": "2026-12-26T21:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873146": {
@@ -31,10 +31,10 @@
   },
   "401873150": {
    "league": "nfl",
-   "fairAway": 65.03536067892503,
-   "fairHome": 34.96463932107496,
-   "modelAway": 63.747043266051264,
-   "modelHome": 36.252956733948736,
+   "fairAway": 65.07042253521126,
+   "fairHome": 34.929577464788736,
+   "modelAway": 63.76457419419438,
+   "modelHome": 36.23542580580562,
    "auto": true,
    "models": {
     "ESPN": [
@@ -58,10 +58,10 @@
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 25.977903851896087,
-   "fairHome": 74.02209614810391,
-   "modelAway": 26.367212013911942,
-   "modelHome": 73.63278798608806,
+   "fairAway": 25.567329224092155,
+   "fairHome": 74.43267077590784,
+   "modelAway": 26.161924700009976,
+   "modelHome": 73.83807529999001,
    "auto": true,
    "models": {
     "ESPN": [
@@ -77,7 +77,7 @@
    "kalshiHome": 73,
    "rawAway": 26.756520175927797,
    "rawHome": 73.2434798240722,
-   "netEdge": -0.7,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -223,10 +223,10 @@
   },
   "401873154": {
    "league": "nfl",
-   "fairAway": 61.69108459542216,
-   "fairHome": 38.30891540457785,
-   "modelAway": 60.04777658933965,
-   "modelHome": 39.952223410660366,
+   "fairAway": 61.878662904276105,
+   "fairHome": 38.1213370957239,
+   "modelAway": 60.14156574376662,
+   "modelHome": 39.85843425623339,
    "auto": true,
    "models": {
     "ESPN": [
@@ -242,7 +242,7 @@
    "kalshiHome": 37,
    "rawAway": 58.40446858325713,
    "rawHome": 41.59553141674287,
-   "netEdge": 1.3,
+   "netEdge": 1.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -676,94 +676,10 @@
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
    "sideLeans": 2
-  },
-  "401893002": {
-   "league": "nhl",
-   "fairAway": 38.35616438356164,
-   "fairHome": 61.64383561643836,
-   "modelAway": 38.30837892810656,
-   "modelHome": 61.69162107189344,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     38.1,
-     61.9
-    ],
-    "Pinnacle": [
-     38.4,
-     61.6
-    ]
-   },
-   "note": "Starters: Merilainen vs Wolf (MoneyPuck)",
-   "kalshiAway": 40,
-   "kalshiHome": 61,
-   "rawAway": 38.26059347265149,
-   "rawHome": 61.73940652734851,
-   "netEdge": -1.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401893003": {
-   "league": "nhl",
-   "fairAway": 52.17391304347826,
-   "fairHome": 47.82608695652174,
-   "modelAway": 52.08657484234982,
-   "modelHome": 47.91342515765018,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     49.8,
-     50.2
-    ],
-    "Pinnacle": [
-     54.2,
-     45.8
-    ]
-   },
-   "note": "Starters: Vejmelka vs Forsberg (MoneyPuck)",
-   "kalshiAway": 53,
-   "kalshiHome": 48,
-   "rawAway": 51.99923664122137,
-   "rawHome": 48.00076335877863,
-   "netEdge": -1.8,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
-  },
-  "401893004": {
-   "league": "nhl",
-   "fairAway": 59.963877182420234,
-   "fairHome": 40.03612281757977,
-   "modelAway": 60.41550911140632,
-   "modelHome": 39.58449088859368,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     61.4,
-     38.6
-    ],
-    "Pinnacle": [
-     60.3,
-     39.7
-    ]
-   },
-   "note": "Starters: Hill vs Nedeljkovic (MoneyPuck)",
-   "kalshiAway": 61,
-   "kalshiHome": 40,
-   "rawAway": 60.86714104039242,
-   "rawHome": 39.13285895960758,
-   "netEdge": -2.1,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 2
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 10 NFL, 15 CFB, 3 NHL. 0 plays after Kalshi fees.",
+ "notes": "Dec 26: 10 NFL, 15 CFB. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
