@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T13:00-06:00",
+ "generated": "2026-12-27T13:30-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873152": {
    "league": "nfl",
-   "fairAway": 41.42931123770068,
-   "fairHome": 58.57068876229934,
-   "modelAway": 44.31310357666047,
-   "modelHome": 55.68689642333955,
+   "fairAway": 41.20484236752164,
+   "fairHome": 58.79515763247836,
+   "modelAway": 44.20086914157095,
+   "modelHome": 55.79913085842905,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 60,
    "rawAway": 47.19689591562025,
    "rawHome": 52.80310408437975,
-   "netEdge": 1.6,
+   "netEdge": 1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -139,7 +139,7 @@
    "side": "home",
    "buyAt": 46,
    "rating": "Lean",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401915453": {
    "league": "ncaaf",
@@ -158,11 +158,11 @@
      69.5
     ]
    },
-   "kalshiAway": 27,
+   "kalshiAway": 26,
    "kalshiHome": 74,
    "rawAway": 34.017175572519086,
    "rawHome": 65.98282442748092,
-   "netEdge": 3.0,
+   "netEdge": 4.0,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Duke to win",
@@ -637,16 +637,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401925784": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
   "401911260": {
    "league": "ncaab",
    "fairAway": null,
@@ -691,7 +681,7 @@
     ]
    },
    "kalshiAway": 57,
-   "kalshiHome": 43,
+   "kalshiHome": 44,
    "rawAway": 58.167465083327706,
    "rawHome": 41.83253491667229,
    "netEdge": -1.5,
@@ -873,7 +863,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 27: 4 NFL, 19 CFB, 4 CBB, 7 NHL. 3 plays after Kalshi fees.",
+ "notes": "Dec 27: 4 NFL, 19 CFB, 3 CBB, 7 NHL. 3 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
