@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:30-06:00",
+ "generated": "2026-12-26T21:00-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873146": {
@@ -19,15 +19,14 @@
      38.4
     ]
    },
-   "kalshiAway": 62,
+   "kalshiAway": 63,
    "kalshiHome": 38,
    "rawAway": 68.69398678065156,
    "rawHome": 31.306013219348443,
-   "netEdge": 1.4,
+   "netEdge": 0.4,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Buccaneers, but Pinnacle has them at 62% vs Kalshi 62\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 3
   },
   "401873150": {
@@ -48,22 +47,21 @@
     ]
    },
    "kalshiAway": 67,
-   "kalshiHome": 33,
+   "kalshiHome": 34,
    "rawAway": 62.4587258531775,
    "rawHome": 37.5412741468225,
-   "netEdge": 1.7,
+   "netEdge": 0.7,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
+   "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "note": "Model likes Dolphins, but Pinnacle has them at 33% vs Kalshi 33\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401873148": {
    "league": "nfl",
-   "fairAway": 26.335220280580852,
-   "fairHome": 73.66477971941914,
-   "modelAway": 26.545870228254323,
-   "modelHome": 73.45412977174567,
+   "fairAway": 25.977903851896087,
+   "fairHome": 74.02209614810391,
+   "modelAway": 26.367212013911942,
+   "modelHome": 73.63278798608806,
    "auto": true,
    "models": {
     "ESPN": [
@@ -79,7 +77,7 @@
    "kalshiHome": 73,
    "rawAway": 26.756520175927797,
    "rawHome": 73.2434798240722,
-   "netEdge": -0.9,
+   "netEdge": -0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -225,10 +223,10 @@
   },
   "401873154": {
    "league": "nfl",
-   "fairAway": 64.67817896389325,
-   "fairHome": 35.32182103610675,
-   "modelAway": 61.541323773575186,
-   "modelHome": 38.458676226424814,
+   "fairAway": 61.69108459542216,
+   "fairHome": 38.30891540457785,
+   "modelAway": 60.04777658933965,
+   "modelHome": 39.952223410660366,
    "auto": true,
    "models": {
     "ESPN": [
@@ -240,14 +238,15 @@
      35.1
     ]
    },
-   "kalshiAway": 65,
-   "kalshiHome": 36,
+   "kalshiAway": 64,
+   "kalshiHome": 37,
    "rawAway": 58.40446858325713,
    "rawHome": 41.59553141674287,
-   "netEdge": 0.8,
+   "netEdge": 1.3,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes Cowboys, but Pinnacle has them at 35% vs Kalshi 37\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 3
   },
   "401873155": {
@@ -484,10 +483,10 @@
     ]
    },
    "kalshiAway": 53,
-   "kalshiHome": 50,
+   "kalshiHome": 49,
    "rawAway": 51.45511621693828,
    "rawHome": 48.544883783061714,
-   "netEdge": -2.9,
+   "netEdge": -2.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -697,10 +696,10 @@
    },
    "note": "Starters: Merilainen vs Wolf (MoneyPuck)",
    "kalshiAway": 40,
-   "kalshiHome": 62,
+   "kalshiHome": 61,
    "rawAway": 38.26059347265149,
    "rawHome": 61.73940652734851,
-   "netEdge": -2.0,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -708,27 +707,27 @@
   },
   "401893003": {
    "league": "nhl",
-   "fairAway": 54.27435387673957,
-   "fairHome": 45.72564612326044,
-   "modelAway": 52.58679525898047,
-   "modelHome": 47.41320474101954,
+   "fairAway": 52.17391304347826,
+   "fairHome": 47.82608695652174,
+   "modelAway": 52.08657484234982,
+   "modelHome": 47.91342515765018,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     47.6,
-     52.4
+     49.8,
+     50.2
     ],
     "Pinnacle": [
      54.2,
      45.8
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 55,
-   "kalshiHome": 46,
-   "rawAway": 50.89923664122138,
-   "rawHome": 49.100763358778636,
-   "netEdge": -0.3,
+   "note": "Starters: Vejmelka vs Forsberg (MoneyPuck)",
+   "kalshiAway": 53,
+   "kalshiHome": 48,
+   "rawAway": 51.99923664122137,
+   "rawHome": 48.00076335877863,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
