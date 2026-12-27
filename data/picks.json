@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:00-06:00",
+ "generated": "2026-12-27T16:30-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873154": {
@@ -47,7 +47,7 @@
     ]
    },
    "kalshiAway": 28,
-   "kalshiHome": 72,
+   "kalshiHome": 73,
    "rawAway": 28.071083188657788,
    "rawHome": 71.92891681134222,
    "netEdge": -1.1,
@@ -58,10 +58,10 @@
   },
   "401874423": {
    "league": "ncaaf",
-   "fairAway": 57.20596355604638,
-   "fairHome": 42.794036443953615,
-   "modelAway": 51.63953443493942,
-   "modelHome": 48.36046556506057,
+   "fairAway": 58.299264104660665,
+   "fairHome": 41.70073589533933,
+   "modelAway": 52.18618470924657,
+   "modelHome": 47.813815290753425,
    "auto": true,
    "models": {
     "ESPN": [
@@ -77,7 +77,7 @@
    "kalshiHome": 41,
    "rawAway": 46.07310531383247,
    "rawHome": 53.92689468616753,
-   "netEdge": 5.7,
+   "netEdge": 5.1,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 13 pts above market on Virginia Tech",
    "rating": "Check",
@@ -195,7 +195,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401874427": {
    "league": "ncaaf",
@@ -244,7 +244,7 @@
     ]
    },
    "kalshiAway": 38,
-   "kalshiHome": 62,
+   "kalshiHome": 63,
    "rawAway": 46.24109142815314,
    "rawHome": 53.75890857184686,
    "netEdge": 3.3,
@@ -272,14 +272,14 @@
     ]
    },
    "kalshiAway": 52,
-   "kalshiHome": 49,
+   "kalshiHome": 50,
    "rawAway": 51.15511621693828,
    "rawHome": 48.84488378306172,
-   "netEdge": -1.9,
+   "netEdge": -2.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874429": {
    "league": "ncaaf",
@@ -496,7 +496,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874433": {
    "league": "ncaaf",
@@ -581,36 +581,6 @@
    "rating": "Pass",
    "sideLeans": 0
   },
-  "401893007": {
-   "league": "nhl",
-   "fairAway": 44.8558885283451,
-   "fairHome": 55.1441114716549,
-   "modelAway": 43.805547633238405,
-   "modelHome": 56.194452366761595,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     41.1,
-     58.9
-    ],
-    "Pinnacle": [
-     44.4,
-     55.6
-    ]
-   },
-   "note": "Starters: Korpisalo vs Hofer (MoneyPuck)",
-   "kalshiAway": 36,
-   "kalshiHome": 65,
-   "rawAway": 42.755206738131704,
-   "rawHome": 57.244793261868296,
-   "netEdge": 6.2,
-   "priceSource": "Kalshi ask",
-   "pick": "Rangers to win",
-   "side": "away",
-   "buyAt": 41,
-   "rating": "Value",
-   "sideLeans": 2
-  },
   "401893006": {
    "league": "nhl",
    "fairAway": 61.64383561643836,
@@ -672,13 +642,13 @@
    "league": "nhl",
    "fairAway": 36.30958183058778,
    "fairHome": 63.69041816941223,
-   "modelAway": 35.93144980591079,
-   "modelHome": 64.06855019408921,
+   "modelAway": 36.531449805910796,
+   "modelHome": 63.46855019408922,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     34.3,
-     65.7
+     36.7,
+     63.3
     ],
     "Pinnacle": [
      36.8,
@@ -688,9 +658,9 @@
    "note": "Goalies not confirmed yet; recheck before buying.",
    "kalshiAway": 37,
    "kalshiHome": 65,
-   "rawAway": 35.5533177812338,
-   "rawHome": 64.4466822187662,
-   "netEdge": -2.5,
+   "rawAway": 36.753317781233804,
+   "rawHome": 63.2466822187662,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -754,7 +724,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 27: 2 NFL, 19 CFB, 6 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 27: 2 NFL, 19 CFB, 5 NHL. 1 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
