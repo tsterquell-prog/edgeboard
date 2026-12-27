@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:00-06:00",
+ "generated": "2026-12-26T22:30-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873146": {
@@ -31,10 +31,10 @@
   },
   "401873150": {
    "league": "nfl",
-   "fairAway": 65.07042253521126,
-   "fairHome": 34.929577464788736,
-   "modelAway": 63.76457419419438,
-   "modelHome": 36.23542580580562,
+   "fairAway": 64.79801859857129,
+   "fairHome": 35.201981401428725,
+   "modelAway": 63.628372225874394,
+   "modelHome": 36.37162777412561,
    "auto": true,
    "models": {
     "ESPN": [
@@ -50,7 +50,7 @@
    "kalshiHome": 34,
    "rawAway": 62.4587258531775,
    "rawHome": 37.5412741468225,
-   "netEdge": 0.7,
+   "netEdge": 0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -141,10 +141,10 @@
   },
   "401873149": {
    "league": "nfl",
-   "fairAway": 41.20484236752164,
-   "fairHome": 58.79515763247836,
-   "modelAway": 41.048724098238935,
-   "modelHome": 58.951275901761065,
+   "fairAway": 41.93115335532095,
+   "fairHome": 58.06884664467905,
+   "modelAway": 41.41187959213859,
+   "modelHome": 58.58812040786141,
    "auto": true,
    "models": {
     "ESPN": [
@@ -160,11 +160,11 @@
    "kalshiHome": 61,
    "rawAway": 40.892605828956235,
    "rawHome": 59.10739417104378,
-   "netEdge": -0.6,
+   "netEdge": -0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401873152": {
    "league": "nfl",
@@ -196,10 +196,10 @@
   },
   "401873153": {
    "league": "nfl",
-   "fairAway": 57.83496841822336,
-   "fairHome": 42.16503158177664,
-   "modelAway": 58.74352587252616,
-   "modelHome": 41.256474127473844,
+   "fairAway": 58.40469782236358,
+   "fairHome": 41.595302177636405,
+   "modelAway": 59.02839057459627,
+   "modelHome": 40.97160942540373,
    "auto": true,
    "models": {
     "ESPN": [
@@ -215,7 +215,7 @@
    "kalshiHome": 42,
    "rawAway": 59.65208332682896,
    "rawHome": 40.34791667317105,
-   "netEdge": -2.0,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -306,10 +306,10 @@
   },
   "401915453": {
    "league": "ncaaf",
-   "fairAway": 32.496875300451876,
-   "fairHome": 67.50312469954812,
-   "modelAway": 33.66793916023675,
-   "modelHome": 66.33206083976324,
+   "fairAway": 31.460674157303366,
+   "fairHome": 68.53932584269663,
+   "modelAway": 33.14983858866249,
+   "modelHome": 66.8501614113375,
    "auto": true,
    "models": {
     "ESPN": [
@@ -321,17 +321,14 @@
      68.1
     ]
    },
-   "kalshiAway": 30,
+   "kalshiAway": 31,
    "kalshiHome": 70,
    "rawAway": 34.83900302002162,
    "rawHome": 65.16099697997838,
-   "netEdge": 2.2,
+   "netEdge": 0.6,
    "priceSource": "Kalshi ask",
-   "note": "Bowl game: capped at Lean until opt-out news settles.",
-   "pick": "Duke to win",
-   "side": "away",
-   "buyAt": 31,
-   "rating": "Lean",
+   "pick": "Pass (priced fairly)",
+   "rating": "Pass",
    "sideLeans": 1
   },
   "401874424": {
@@ -486,7 +483,7 @@
     ]
    },
    "kalshiAway": 52,
-   "kalshiHome": 49,
+   "kalshiHome": 50,
    "rawAway": 51.45511621693828,
    "rawHome": 48.544883783061714,
    "netEdge": -1.9,
@@ -524,10 +521,10 @@
   },
   "401874396": {
    "league": "ncaaf",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 36.220349773199075,
-   "modelHome": 63.77965022680093,
+   "fairAway": 33.09929789368105,
+   "fairHome": 66.90070210631896,
+   "modelAway": 35.643760029819866,
+   "modelHome": 64.35623997018014,
    "auto": true,
    "models": {
     "ESPN": [
@@ -543,7 +540,7 @@
    "kalshiHome": 70,
    "rawAway": 38.188222165958685,
    "rawHome": 61.81177783404132,
-   "netEdge": 2.7,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -682,7 +679,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 26: 10 NFL, 15 CFB. 1 plays after Kalshi fees.",
+ "notes": "Dec 26: 10 NFL, 15 CFB. 0 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
