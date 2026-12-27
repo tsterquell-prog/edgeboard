@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T17:30-06:00",
+ "generated": "2026-12-26T18:00-06:00",
  "slateDate": "2026-12-26",
  "games": {
   "401873147": {
    "league": "nfl",
-   "fairAway": 26.62001346733542,
-   "fairHome": 73.37998653266457,
-   "modelAway": 27.0762223769325,
-   "modelHome": 72.92377762306751,
+   "fairAway": 26.634352002625565,
+   "fairHome": 73.36564799737442,
+   "modelAway": 27.083391644577574,
+   "modelHome": 72.91660835542243,
    "auto": true,
    "models": {
     "ESPN": [
@@ -252,10 +252,10 @@
   },
   "401873154": {
    "league": "nfl",
-   "fairAway": 65.03536067892503,
-   "fairHome": 34.96463932107496,
-   "modelAway": 61.71991463109108,
-   "modelHome": 38.280085368908914,
+   "fairAway": 64.27642007144716,
+   "fairHome": 35.72357992855284,
+   "modelAway": 61.340444327352145,
+   "modelHome": 38.659555672647855,
    "auto": true,
    "models": {
     "ESPN": [
@@ -271,7 +271,7 @@
    "kalshiHome": 35,
    "rawAway": 58.40446858325713,
    "rawHome": 41.59553141674287,
-   "netEdge": 1.7,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -322,11 +322,11 @@
      59.7
     ]
    },
-   "kalshiAway": 40,
+   "kalshiAway": 39,
    "kalshiHome": 62,
    "rawAway": 42.84491848335311,
    "rawHome": 57.15508151664689,
-   "netEdge": -0.2,
+   "netEdge": 0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -349,7 +349,7 @@
      52.6
     ]
    },
-   "kalshiAway": 50,
+   "kalshiAway": 49,
    "kalshiHome": 52,
    "rawAway": 44.05080452272233,
    "rawHome": 55.94919547727766,
@@ -789,14 +789,14 @@
    "side": "home",
    "buyAt": 39,
    "rating": "Value",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401892997": {
    "league": "nhl",
-   "fairAway": 42.794036443953615,
-   "fairHome": 57.20596355604638,
-   "modelAway": 41.19120091923018,
-   "modelHome": 58.808799080769816,
+   "fairAway": 43.650793650793645,
+   "fairHome": 56.34920634920635,
+   "modelAway": 41.61957952265019,
+   "modelHome": 58.3804204773498,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -813,13 +813,13 @@
    "kalshiHome": 51,
    "rawAway": 39.58836539450674,
    "rawHome": 60.41163460549326,
-   "netEdge": 6.1,
+   "netEdge": 5.6,
    "priceSource": "Kalshi ask",
    "pick": "Canadiens to win",
    "side": "home",
-   "buyAt": 56,
+   "buyAt": 55,
    "rating": "Value",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401892999": {
    "league": "nhl",
@@ -851,10 +851,10 @@
   },
   "401893000": {
    "league": "nhl",
-   "fairAway": 44.8558885283451,
-   "fairHome": 55.1441114716549,
-   "modelAway": 44.4518093776612,
-   "modelHome": 55.548190622338794,
+   "fairAway": 46.75324675324675,
+   "fairHome": 53.24675324675325,
+   "modelAway": 45.400488490112025,
+   "modelHome": 54.599511509887975,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -871,7 +871,7 @@
    "kalshiHome": 53,
    "rawAway": 44.0477302269773,
    "rawHome": 55.95226977302269,
-   "netEdge": 0.8,
+   "netEdge": -0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -879,10 +879,10 @@
   },
   "401893001": {
    "league": "nhl",
-   "fairAway": 33.09929789368105,
-   "fairHome": 66.90070210631896,
-   "modelAway": 32.4726063180661,
-   "modelHome": 67.5273936819339,
+   "fairAway": 31.944444444444443,
+   "fairHome": 68.05555555555556,
+   "modelAway": 31.8951795934478,
+   "modelHome": 68.1048204065522,
    "auto": true,
    "models": {
     "MoneyPuck": [
@@ -895,11 +895,11 @@
     ]
    },
    "note": "Starters: Skinner vs Wallstedt (MoneyPuck)",
-   "kalshiAway": 33,
-   "kalshiHome": 69,
+   "kalshiAway": 31,
+   "kalshiHome": 70,
    "rawAway": 31.845914742451154,
    "rawHome": 68.15408525754884,
-   "netEdge": -2.1,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
