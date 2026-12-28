@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T20:30-06:00",
+ "generated": "2026-12-27T21:00-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 27.311484146016518,
-   "fairHome": 72.68851585398347,
-   "modelAway": 27.55202344572215,
-   "modelHome": 72.44797655427783,
+   "fairAway": 26.688590943587155,
+   "fairHome": 73.31140905641286,
+   "modelAway": 27.24057684450747,
+   "modelHome": 72.75942315549253,
    "auto": true,
    "models": {
     "ESPN": [
@@ -19,11 +19,11 @@
      71.1
     ]
    },
-   "kalshiAway": 28,
+   "kalshiAway": 27,
    "kalshiHome": 73,
    "rawAway": 27.792562745427784,
    "rawHome": 72.2074372545722,
-   "netEdge": -1.9,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -213,15 +213,15 @@
      62.6
     ]
    },
-   "kalshiAway": 37,
+   "kalshiAway": 36,
    "kalshiHome": 64,
    "rawAway": 45.265731758751585,
    "rawHome": 54.734268241248415,
-   "netEdge": 3.2,
+   "netEdge": 4.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 37\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 36\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874299": {
@@ -295,15 +295,15 @@
      68.7
     ]
    },
-   "kalshiAway": 30,
+   "kalshiAway": 31,
    "kalshiHome": 71,
    "rawAway": 37.72229192674887,
    "rawHome": 62.27770807325112,
-   "netEdge": 3.4,
+   "netEdge": 2.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes SMU, but Pinnacle has them at 31% vs Kalshi 30\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes SMU, but Pinnacle has them at 31% vs Kalshi 31\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874430": {
@@ -324,10 +324,10 @@
     ]
    },
    "kalshiAway": 54,
-   "kalshiHome": 48,
+   "kalshiHome": 47,
    "rawAway": 50.83315076360973,
    "rawHome": 49.16684923639026,
-   "netEdge": -1.5,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -466,7 +466,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401874433": {
    "league": "ncaaf",
