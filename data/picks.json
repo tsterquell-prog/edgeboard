@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T10:30-06:00",
+ "generated": "2026-12-28T11:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 26.688590943587155,
-   "fairHome": 73.31140905641286,
-   "modelAway": 26.50900668371483,
-   "modelHome": 73.49099331628517,
+   "fairAway": 26.402354570637122,
+   "fairHome": 73.59764542936287,
+   "modelAway": 26.365888497239812,
+   "modelHome": 73.63411150276019,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 74,
    "rawAway": 26.3294224238425,
    "rawHome": 73.6705775761575,
-   "netEdge": -1.9,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -31,10 +31,10 @@
   },
   "401874423": {
    "league": "ncaaf",
-   "fairAway": 64.47291788002329,
-   "fairHome": 35.527082119976704,
-   "modelAway": 57.96516459996939,
-   "modelHome": 42.0348354000306,
+   "fairAway": 66.90070210631896,
+   "fairHome": 33.09929789368105,
+   "modelAway": 59.17905671311723,
+   "modelHome": 40.82094328688278,
    "auto": true,
    "models": {
     "ESPN": [
@@ -46,24 +46,24 @@
      38.1
     ]
    },
-   "kalshiAway": 67,
-   "kalshiHome": 34,
+   "kalshiAway": 69,
+   "kalshiHome": 32,
    "rawAway": 51.457411319915494,
    "rawHome": 48.542588680084506,
-   "netEdge": 6.5,
+   "netEdge": 7.3,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 15 pts above market on Virginia Tech",
+   "pick": "Check news: ESPN is 17 pts above market on Virginia Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401915453": {
    "league": "ncaaf",
-   "fairAway": 24.28115015974441,
-   "fairHome": 75.71884984025559,
-   "modelAway": 27.62553268866189,
-   "modelHome": 72.37446731133811,
+   "fairAway": 23.409789548356585,
+   "fairHome": 76.59021045164342,
+   "modelAway": 27.18985238296798,
+   "modelHome": 72.81014761703202,
    "auto": true,
    "models": {
     "ESPN": [
@@ -79,12 +79,12 @@
    "kalshiHome": 78,
    "rawAway": 30.969915217579377,
    "rawHome": 69.03008478242063,
-   "netEdge": 3.4,
+   "netEdge": 2.9,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Duke to win",
    "side": "away",
-   "buyAt": 25,
+   "buyAt": 24,
    "rating": "Lean",
    "sideLeans": 1
   },
@@ -298,11 +298,11 @@
      70.1
     ]
    },
-   "kalshiAway": 28,
-   "kalshiHome": 73,
+   "kalshiAway": 27,
+   "kalshiHome": 74,
    "rawAway": 36.98709418870124,
    "rawHome": 63.01290581129875,
-   "netEdge": 4.1,
+   "netEdge": 5.1,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "SMU to win",
@@ -329,7 +329,7 @@
     ]
    },
    "kalshiAway": 52,
-   "kalshiHome": 49,
+   "kalshiHome": 50,
    "rawAway": 50.40117050214528,
    "rawHome": 49.59882949785472,
    "netEdge": -2.2,
@@ -383,7 +383,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiHome": 78,
    "rawAway": 25.17942516480742,
    "rawHome": 74.82057483519259,
    "netEdge": -1.0,
@@ -463,15 +463,15 @@
      42.2
     ]
    },
-   "kalshiAway": 59,
+   "kalshiAway": 58,
    "kalshiHome": 43,
    "rawAway": 58.755813185137484,
    "rawHome": 41.2441868148625,
-   "netEdge": -2.7,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874433": {
    "league": "ncaaf",
@@ -737,7 +737,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401926861": {
    "league": "ncaab",
@@ -830,7 +830,7 @@
    "kalshiHome": null,
    "pick": "No line yet",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401928803": {
    "league": "ncaab",
@@ -925,10 +925,10 @@
   },
   "401922258": {
    "league": "ncaab",
-   "fairAway": 23.779577077273796,
-   "fairHome": 76.2204229227262,
-   "modelAway": 23.974325086933227,
-   "modelHome": 76.02567491306678,
+   "fairAway": 23.157064296818803,
+   "fairHome": 76.8429357031812,
+   "modelAway": 23.66306869670573,
+   "modelHome": 76.33693130329428,
    "auto": true,
    "models": {
     "ESPN": [
@@ -941,10 +941,10 @@
     ]
    },
    "kalshiAway": 23,
-   "kalshiHome": 78,
+   "kalshiHome": 77,
    "rawAway": 24.16907309659266,
    "rawHome": 75.83092690340735,
-   "netEdge": -0.3,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1050,13 +1050,13 @@
      57.2
     ]
    },
-   "kalshiAway": 62,
-   "kalshiHome": 39,
+   "kalshiAway": 63,
+   "kalshiHome": 38,
    "rawAway": 42.8459678566349,
    "rawHome": 57.15403214336511,
-   "netEdge": 16.5,
+   "netEdge": 17.5,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 18 pts above market on Wild",
+   "pick": "Check news: ESPN is 19 pts above market on Wild",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -1080,11 +1080,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 42,
+   "kalshiAway": 43,
    "kalshiHome": 59,
    "rawAway": 43.652033250304115,
    "rawHome": 56.347966749695885,
-   "netEdge": -0.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1164,11 +1164,11 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 34,
-   "kalshiHome": 67,
+   "kalshiAway": 35,
+   "kalshiHome": 66,
    "rawAway": 34.49863043013054,
    "rawHome": 65.50136956986947,
-   "netEdge": -1.2,
+   "netEdge": -2.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
