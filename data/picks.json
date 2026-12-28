@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:00-06:00",
+ "generated": "2026-12-27T22:30-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873155": {
@@ -31,10 +31,10 @@
   },
   "401874423": {
    "league": "ncaaf",
-   "fairAway": 60.92362344582594,
-   "fairHome": 39.076376554174075,
-   "modelAway": 55.64365806739872,
-   "modelHome": 44.35634193260129,
+   "fairAway": 61.64383561643836,
+   "fairHome": 38.35616438356164,
+   "modelAway": 56.00376415270493,
+   "modelHome": 43.99623584729507,
    "auto": true,
    "models": {
     "ESPN": [
@@ -50,7 +50,7 @@
    "kalshiHome": 39,
    "rawAway": 50.3636926889715,
    "rawHome": 49.6363073110285,
-   "netEdge": 3.7,
+   "netEdge": 3.3,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 11 pts above market on Virginia Tech",
    "rating": "Check",
@@ -270,10 +270,10 @@
     ]
    },
    "kalshiAway": 57,
-   "kalshiHome": 43,
+   "kalshiHome": 44,
    "rawAway": 54.46350762527233,
    "rawHome": 45.53649237472767,
-   "netEdge": -0.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -432,7 +432,7 @@
      40.3
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 62,
    "kalshiHome": 40,
    "rawAway": 59.57092808850645,
    "rawHome": 40.42907191149355,
