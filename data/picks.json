@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:30-06:00",
+ "generated": "2026-12-28T15:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401873155": {
@@ -31,10 +31,10 @@
   },
   "401915453": {
    "league": "ncaaf",
-   "fairAway": 21.809369951534734,
-   "fairHome": 78.19063004846527,
-   "modelAway": 26.389642584557055,
-   "modelHome": 73.61035741544295,
+   "fairAway": 20.863836017569547,
+   "fairHome": 79.13616398243045,
+   "modelAway": 25.916875617574462,
+   "modelHome": 74.08312438242554,
    "auto": true,
    "models": {
     "ESPN": [
@@ -50,12 +50,12 @@
    "kalshiHome": 81,
    "rawAway": 30.969915217579377,
    "rawHome": 69.03008478242063,
-   "netEdge": 4.2,
+   "netEdge": 3.7,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Duke to win",
    "side": "away",
-   "buyAt": 24,
+   "buyAt": 23,
    "rating": "Lean",
    "sideLeans": 1
   },
@@ -538,7 +538,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 76,
-   "kalshiHome": 25,
+   "kalshiHome": 26,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -583,11 +583,11 @@
      86.8
     ]
    },
-   "kalshiAway": 14,
-   "kalshiHome": 87,
+   "kalshiAway": 15,
+   "kalshiHome": 86,
    "rawAway": 14.513825839844671,
    "rawHome": 85.48617416015533,
-   "netEdge": -0.3,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -659,7 +659,7 @@
    "modelHome": null,
    "auto": true,
    "kalshiAway": 76,
-   "kalshiHome": 25,
+   "kalshiHome": 26,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -940,10 +940,10 @@
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
    "kalshiAway": 41,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 40.90481339799392,
    "rawHome": 59.09518660200608,
-   "netEdge": -2.7,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -968,7 +968,7 @@
    },
    "note": "Starters: Jarry vs Thompson (MoneyPuck)",
    "kalshiAway": 39,
-   "kalshiHome": 62,
+   "kalshiHome": 61,
    "rawAway": 40.1977800823152,
    "rawHome": 59.8022199176848,
    "netEdge": -0.8,
