@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:30-06:00",
+ "generated": "2026-12-27T22:00-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873155": {
@@ -270,10 +270,10 @@
     ]
    },
    "kalshiAway": 57,
-   "kalshiHome": 44,
+   "kalshiHome": 43,
    "rawAway": 54.46350762527233,
    "rawHome": 45.53649237472767,
-   "netEdge": -1.1,
+   "netEdge": -0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
