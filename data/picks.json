@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:00-06:00",
+ "generated": "2026-12-27T23:30-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873155": {
@@ -56,7 +56,7 @@
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 3
+   "sideLeans": 2
   },
   "401915453": {
    "league": "ncaaf",
@@ -75,15 +75,17 @@
      73.8
     ]
    },
-   "kalshiAway": 25,
+   "kalshiAway": 24,
    "kalshiHome": 76,
    "rawAway": 31.830701584788926,
    "rawHome": 68.16929841521107,
-   "netEdge": 2.6,
+   "netEdge": 3.6,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
-   "rating": "Pass",
-   "note": "Model likes Duke, but Pinnacle has them at 26% vs Kalshi 25\u00a2. The sharp market disagrees with the model.",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
+   "pick": "Duke to win",
+   "side": "away",
+   "buyAt": 26,
+   "rating": "Lean",
    "sideLeans": 1
   },
   "401874424": {
@@ -103,11 +105,11 @@
      82.9
     ]
    },
-   "kalshiAway": 17,
+   "kalshiAway": 18,
    "kalshiHome": 84,
    "rawAway": 17.4295121119072,
    "rawHome": 82.5704878880928,
-   "netEdge": -1.1,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -214,15 +216,15 @@
      62.6
     ]
    },
-   "kalshiAway": 37,
-   "kalshiHome": 64,
+   "kalshiAway": 36,
+   "kalshiHome": 65,
    "rawAway": 45.265731758751585,
    "rawHome": 54.734268241248415,
-   "netEdge": 3.2,
+   "netEdge": 4.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 37\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 36\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874299": {
@@ -556,7 +558,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 27: 1 NFL, 19 CFB. 1 plays after Kalshi fees.",
+ "notes": "Dec 27: 1 NFL, 19 CFB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
