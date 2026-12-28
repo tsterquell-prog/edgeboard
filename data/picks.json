@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T15:30-06:00",
+ "generated": "2026-12-28T16:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 26.634352002625565,
-   "fairHome": 73.36564799737442,
-   "modelAway": 26.48188721323403,
-   "modelHome": 73.51811278676595,
+   "fairAway": 26.7030318406698,
+   "fairHome": 73.2969681593302,
+   "modelAway": 26.51622713225615,
+   "modelHome": 73.48377286774385,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 74,
    "rawAway": 26.3294224238425,
    "rawHome": 73.6705775761575,
-   "netEdge": -1.8,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -46,13 +46,13 @@
      75.6
     ]
    },
-   "kalshiAway": 19,
-   "kalshiHome": 82,
+   "kalshiAway": 20,
+   "kalshiHome": 81,
    "rawAway": 30.969915217579377,
    "rawHome": 69.03008478242063,
-   "netEdge": 5.4,
+   "netEdge": 4.4,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on Duke",
+   "pick": "Check news: ESPN is 11 pts above market on Duke",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -76,7 +76,7 @@
     ]
    },
    "kalshiAway": 18,
-   "kalshiHome": 83,
+   "kalshiHome": 84,
    "rawAway": 17.666136003807562,
    "rawHome": 82.33386399619243,
    "netEdge": -1.1,
@@ -326,11 +326,11 @@
      57.7
     ]
    },
-   "kalshiAway": 42,
+   "kalshiAway": 43,
    "kalshiHome": 59,
    "rawAway": 44.72724050977987,
    "rawHome": 55.27275949022014,
-   "netEdge": -0.5,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -353,11 +353,11 @@
      75.5
     ]
    },
-   "kalshiAway": 24,
+   "kalshiAway": 23,
    "kalshiHome": 78,
    "rawAway": 25.17942516480742,
    "rawHome": 74.82057483519259,
-   "netEdge": -1.0,
+   "netEdge": 0.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -517,12 +517,13 @@
      69.8
     ]
    },
-   "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiAway": 23,
+   "kalshiHome": 78,
    "rawAway": 23.178283141240136,
    "rawHome": 76.82171685875986,
-   "netEdge": 1.1,
+   "netEdge": 2.1,
    "priceSource": "Kalshi ask",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "Iowa State to win",
    "side": "away",
    "buyAt": 24,
@@ -567,10 +568,10 @@
   },
   "401911388": {
    "league": "ncaab",
-   "fairAway": 15.477805591118415,
-   "fairHome": 84.52219440888157,
-   "modelAway": 14.995815715481543,
-   "modelHome": 85.00418428451846,
+   "fairAway": 16.052702899910354,
+   "fairHome": 83.94729710008963,
+   "modelAway": 15.283264369877513,
+   "modelHome": 84.71673563012249,
    "auto": true,
    "models": {
     "ESPN": [
@@ -586,7 +587,7 @@
    "kalshiHome": 86,
    "rawAway": 14.513825839844671,
    "rawHome": 85.48617416015533,
-   "netEdge": -0.9,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -980,13 +981,13 @@
    "league": "nhl",
    "fairAway": 32.496875300451876,
    "fairHome": 67.50312469954812,
-   "modelAway": 33.497752865291204,
-   "modelHome": 66.5022471347088,
+   "modelAway": 33.222752865291206,
+   "modelHome": 66.7772471347088,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     35.4,
-     64.6
+     34.3,
+     65.7
     ],
     "Pinnacle": [
      33.6,
@@ -996,9 +997,9 @@
    "note": "Goalies not confirmed yet; recheck before buying.",
    "kalshiAway": 35,
    "kalshiHome": 66,
-   "rawAway": 34.49863043013054,
-   "rawHome": 65.50136956986947,
-   "netEdge": -1.1,
+   "rawAway": 33.948630430130535,
+   "rawHome": 66.05136956986946,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
