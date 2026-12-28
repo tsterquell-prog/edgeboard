@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T20:00-06:00",
+ "generated": "2026-12-27T20:30-06:00",
  "slateDate": "2026-12-27",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 28.42722051401056,
-   "fairHome": 71.57277948598944,
-   "modelAway": 28.109891629719172,
-   "modelHome": 71.89010837028081,
+   "fairAway": 27.311484146016518,
+   "fairHome": 72.68851585398347,
+   "modelAway": 27.55202344572215,
+   "modelHome": 72.44797655427783,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,11 +23,11 @@
    "kalshiHome": 73,
    "rawAway": 27.792562745427784,
    "rawHome": 72.2074372545722,
-   "netEdge": -1.3,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874423": {
    "league": "ncaaf",
@@ -46,7 +46,7 @@
      40.3
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 62,
    "kalshiHome": 40,
    "rawAway": 50.3636926889715,
    "rawHome": 49.6363073110285,
@@ -184,13 +184,13 @@
      72.9
     ]
    },
-   "kalshiAway": 27,
+   "kalshiAway": 26,
    "kalshiHome": 75,
    "rawAway": 42.333344203489325,
    "rawHome": 57.66665579651068,
-   "netEdge": 6.7,
+   "netEdge": 7.7,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 15 pts above market on Louisville",
+   "pick": "Check news: ESPN is 16 pts above market on Louisville",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -213,15 +213,15 @@
      62.6
     ]
    },
-   "kalshiAway": 38,
+   "kalshiAway": 37,
    "kalshiHome": 64,
    "rawAway": 45.265731758751585,
    "rawHome": 54.734268241248415,
-   "netEdge": 2.2,
+   "netEdge": 3.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 38\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Penn State, but Pinnacle has them at 37% vs Kalshi 37\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 1
   },
   "401874299": {
@@ -295,15 +295,15 @@
      68.7
     ]
    },
-   "kalshiAway": 31,
+   "kalshiAway": 30,
    "kalshiHome": 71,
    "rawAway": 37.72229192674887,
    "rawHome": 62.27770807325112,
-   "netEdge": 2.3,
+   "netEdge": 3.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes SMU, but Pinnacle has them at 31% vs Kalshi 31\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes SMU, but Pinnacle has them at 31% vs Kalshi 30\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
   },
   "401874430": {
@@ -351,7 +351,7 @@
     ]
    },
    "kalshiAway": 42,
-   "kalshiHome": 60,
+   "kalshiHome": 59,
    "rawAway": 44.158946353999355,
    "rawHome": 55.841053646000645,
    "netEdge": -0.8,
@@ -466,7 +466,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874433": {
    "league": "ncaaf",
@@ -486,12 +486,12 @@
     ]
    },
    "kalshiAway": 77,
-   "kalshiHome": 25,
+   "kalshiHome": 24,
    "rawAway": 64.85217917271528,
    "rawHome": 35.14782082728471,
-   "netEdge": 4.2,
+   "netEdge": 5.3,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 10 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 11 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
