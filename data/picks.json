@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:00-06:00",
+ "generated": "2026-12-28T22:30-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401874424": {
@@ -139,7 +139,7 @@
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
    "note": "Model likes Penn State, but Pinnacle has them at 36% vs Kalshi 35\u00a2. The sharp market disagrees with the model.",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874299": {
    "league": "ncaaf",
@@ -158,7 +158,7 @@
      49.3
     ]
    },
-   "kalshiAway": 52,
+   "kalshiAway": 51,
    "kalshiHome": 50,
    "rawAway": 50.54361112383745,
    "rawHome": 49.456388876162556,
