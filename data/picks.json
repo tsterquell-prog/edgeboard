@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T17:30-06:00",
+ "generated": "2026-12-28T18:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 26.5517759631281,
-   "fairHome": 73.4482240368719,
-   "modelAway": 26.157324760182583,
-   "modelHome": 73.84267523981742,
+   "fairAway": 25.630617570310232,
+   "fairHome": 74.36938242968976,
+   "modelAway": 25.696745563773646,
+   "modelHome": 74.30325443622635,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 74,
    "rawAway": 25.762873557237064,
    "rawHome": 74.23712644276294,
-   "netEdge": -1.5,
+   "netEdge": -1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -270,10 +270,10 @@
     ]
    },
    "kalshiAway": 52,
-   "kalshiHome": 51,
+   "kalshiHome": 50,
    "rawAway": 48.885470836690345,
    "rawHome": 51.114529163309655,
-   "netEdge": -2.4,
+   "netEdge": -1.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -404,15 +404,15 @@
      42.2
     ]
    },
-   "kalshiAway": 58,
+   "kalshiAway": 57,
    "kalshiHome": 44,
    "rawAway": 58.755813185137484,
    "rawHome": 41.2441868148625,
-   "netEdge": -1.7,
+   "netEdge": -0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874433": {
    "league": "ncaaf",
@@ -511,7 +511,7 @@
    "kalshiHome": null,
    "pick": "No line yet",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 0
   },
   "401911400": {
    "league": "ncaab",
@@ -627,8 +627,8 @@
      94.3
     ]
    },
-   "kalshiAway": 6,
-   "kalshiHome": 95,
+   "kalshiAway": 5,
+   "kalshiHome": 96,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
@@ -697,7 +697,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401917959": {
    "league": "ncaab",
@@ -818,27 +818,27 @@
   },
   "401893014": {
    "league": "nhl",
-   "fairAway": 39.076376554174075,
-   "fairHome": 60.92362344582594,
-   "modelAway": 39.92836003281223,
-   "modelHome": 60.07163996718778,
+   "fairAway": 40.03612281757977,
+   "fairHome": 59.963877182420234,
+   "modelAway": 40.23323316451508,
+   "modelHome": 59.76676683548493,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     42.2,
-     57.8
+     41.5,
+     58.5
     ],
     "Pinnacle": [
      39.4,
      60.6
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Annunen vs Schmid (MoneyPuck)",
    "kalshiAway": 41,
    "kalshiHome": 61,
-   "rawAway": 40.78034351145038,
-   "rawHome": 59.21965648854962,
-   "netEdge": -2.6,
+   "rawAway": 40.43034351145038,
+   "rawHome": 59.56965648854962,
+   "netEdge": -2.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -863,10 +863,10 @@
    },
    "note": "Starters: Jarry vs Thompson (MoneyPuck)",
    "kalshiAway": 40,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 39.504813397993914,
    "rawHome": 60.49518660200608,
-   "netEdge": -2.1,
+   "netEdge": -1.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -876,25 +876,25 @@
    "league": "nhl",
    "fairAway": 32.496875300451876,
    "fairHome": 67.50312469954812,
-   "modelAway": 32.832225540745085,
-   "modelHome": 67.16777445925493,
+   "modelAway": 33.03222554074508,
+   "modelHome": 66.96777445925493,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     34.3,
-     65.7
+     35.1,
+     64.9
     ],
     "Pinnacle": [
      32.0,
      68.0
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Vasilevskiy vs Kochetkov (MoneyPuck)",
    "kalshiAway": 35,
    "kalshiHome": 66,
-   "rawAway": 33.16757578103829,
-   "rawHome": 66.83242421896172,
-   "netEdge": -0.4,
+   "rawAway": 33.567575781038286,
+   "rawHome": 66.43242421896173,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
