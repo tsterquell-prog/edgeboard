@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:30-06:00",
+ "generated": "2026-12-28T22:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401874424": {
@@ -46,15 +46,15 @@
      57.3
     ]
    },
-   "kalshiAway": 43,
+   "kalshiAway": 42,
    "kalshiHome": 59,
    "rawAway": 51.825180167426154,
    "rawHome": 48.174819832573846,
-   "netEdge": 2.0,
+   "netEdge": 3.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
-   "note": "Model likes Oklahoma St, but Pinnacle has them at 43% vs Kalshi 43\u00a2. The sharp market disagrees with the model.",
+   "note": "Model likes Oklahoma St, but Pinnacle has them at 43% vs Kalshi 42\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 2
   },
   "401874426": {
@@ -186,10 +186,10 @@
     ]
    },
    "kalshiAway": 57,
-   "kalshiHome": 45,
+   "kalshiHome": 44,
    "rawAway": 54.46350762527233,
    "rawHome": 45.53649237472767,
-   "netEdge": -2.1,
+   "netEdge": -1.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -350,7 +350,7 @@
      40.2
     ]
    },
-   "kalshiAway": 62,
+   "kalshiAway": 61,
    "kalshiHome": 40,
    "rawAway": 59.599113420972174,
    "rawHome": 40.400886579027826,
