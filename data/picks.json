@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:00-06:00",
+ "generated": "2026-12-28T23:30-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401874424": {
@@ -74,11 +74,11 @@
      61.2
     ]
    },
-   "kalshiAway": 39,
+   "kalshiAway": 38,
    "kalshiHome": 63,
    "rawAway": 37.14554115691206,
    "rawHome": 62.85445884308794,
-   "netEdge": -2.6,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -86,10 +86,10 @@
   },
   "401874427": {
    "league": "ncaaf",
-   "fairAway": 24.000000000000004,
-   "fairHome": 76.00000000000001,
-   "modelAway": 32.33763411493894,
-   "modelHome": 67.66236588506106,
+   "fairAway": 22.849462365591393,
+   "fairHome": 77.15053763440861,
+   "modelAway": 31.76236529773464,
+   "modelHome": 68.23763470226535,
    "auto": true,
    "models": {
     "ESPN": [
@@ -105,7 +105,7 @@
    "kalshiHome": 80,
    "rawAway": 40.67526822987789,
    "rawHome": 59.32473177012211,
-   "netEdge": 10.2,
+   "netEdge": 9.6,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 20 pts above market on Louisville",
    "rating": "Check",
