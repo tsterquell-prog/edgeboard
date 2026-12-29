@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:00-06:00",
+ "generated": "2026-12-28T21:30-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401874424": {
@@ -101,13 +101,13 @@
      76.2
     ]
    },
-   "kalshiAway": 22,
-   "kalshiHome": 79,
+   "kalshiAway": 21,
+   "kalshiHome": 80,
    "rawAway": 40.67526822987789,
    "rawHome": 59.32473177012211,
-   "netEdge": 9.1,
+   "netEdge": 10.2,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 19 pts above market on Louisville",
+   "pick": "Check news: ESPN is 20 pts above market on Louisville",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -212,15 +212,17 @@
      71.0
     ]
    },
-   "kalshiAway": 28,
+   "kalshiAway": 27,
    "kalshiHome": 74,
    "rawAway": 36.570077237688345,
    "rawHome": 63.42992276231165,
-   "netEdge": 3.4,
+   "netEdge": 4.4,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (Pinnacle says Kalshi is priced right)",
-   "rating": "Pass",
-   "note": "Model likes SMU, but Pinnacle has them at 29% vs Kalshi 28\u00a2. The sharp market disagrees with the model.",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
+   "pick": "SMU to win",
+   "side": "away",
+   "buyAt": 30,
+   "rating": "Lean",
    "sideLeans": 0
   },
   "401874430": {
@@ -267,11 +269,11 @@
      57.7
     ]
    },
-   "kalshiAway": 42,
+   "kalshiAway": 43,
    "kalshiHome": 59,
    "rawAway": 44.72724050977987,
    "rawHome": 55.27275949022014,
-   "netEdge": -0.5,
+   "netEdge": -1.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -348,7 +350,7 @@
      40.2
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 62,
    "kalshiHome": 40,
    "rawAway": 59.599113420972174,
    "rawHome": 40.400886579027826,
@@ -470,33 +472,10 @@
    "buyAt": 23,
    "rating": "Lean",
    "sideLeans": 0
-  },
-  "401924726": {
-   "league": "ncaab",
-   "fairAway": 8.658880386629079,
-   "fairHome": 91.34111961337092,
-   "modelAway": 11.16649358526885,
-   "modelHome": 88.83350641473115,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     13.9,
-     86.1
-    ],
-    "Pinnacle": [
-     8.4,
-     91.6
-    ]
-   },
-   "kalshiAway": 8,
-   "kalshiHome": 93,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 0
   }
  },
  "topPlays": [],
- "notes": "Dec 28: 17 CFB, 1 CBB. 1 plays after Kalshi fees.",
+ "notes": "Dec 28: 17 CFB. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
