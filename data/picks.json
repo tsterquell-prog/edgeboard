@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T18:30-06:00",
+ "generated": "2026-12-28T19:00-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401873155": {
    "league": "nfl",
-   "fairAway": 25.618042503975712,
-   "fairHome": 74.3819574960243,
-   "modelAway": 25.690458030606386,
-   "modelHome": 74.30954196939362,
+   "fairAway": 25.231286795626577,
+   "fairHome": 74.76871320437343,
+   "modelAway": 25.497080176431822,
+   "modelHome": 74.50291982356819,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 74,
    "rawAway": 25.762873557237064,
    "rawHome": 74.23712644276294,
-   "netEdge": -1.0,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -128,13 +128,13 @@
      76.2
     ]
    },
-   "kalshiAway": 21,
+   "kalshiAway": 22,
    "kalshiHome": 79,
    "rawAway": 40.67526822987789,
    "rawHome": 59.32473177012211,
-   "netEdge": 10.2,
+   "netEdge": 9.1,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 20 pts above market on Louisville",
+   "pick": "Check news: ESPN is 19 pts above market on Louisville",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -185,7 +185,7 @@
      49.3
     ]
    },
-   "kalshiAway": 52,
+   "kalshiAway": 51,
    "kalshiHome": 50,
    "rawAway": 50.54361112383745,
    "rawHome": 49.456388876162556,
@@ -224,10 +224,10 @@
   },
   "401874396": {
    "league": "ncaaf",
-   "fairAway": 29.9837925445705,
-   "fairHome": 70.0162074554295,
-   "modelAway": 33.27693489112942,
-   "modelHome": 66.72306510887057,
+   "fairAway": 29.045643153526967,
+   "fairHome": 70.95435684647302,
+   "modelAway": 32.80786019560766,
+   "modelHome": 67.19213980439233,
    "auto": true,
    "models": {
     "ESPN": [
@@ -243,7 +243,7 @@
    "kalshiHome": 74,
    "rawAway": 36.570077237688345,
    "rawHome": 63.42992276231165,
-   "netEdge": 4.9,
+   "netEdge": 4.4,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "SMU to win",
@@ -254,10 +254,10 @@
   },
   "401874430": {
    "league": "ncaaf",
-   "fairAway": 50.43297540699688,
-   "fairHome": 49.56702459300312,
-   "modelAway": 49.65922312184361,
-   "modelHome": 50.34077687815639,
+   "fairAway": 48.26358742837298,
+   "fairHome": 51.736412571627014,
+   "modelAway": 48.574529132531666,
+   "modelHome": 51.425470867468334,
    "auto": true,
    "models": {
     "ESPN": [
@@ -269,11 +269,11 @@
      50.7
     ]
    },
-   "kalshiAway": 49,
-   "kalshiHome": 52,
+   "kalshiAway": 47,
+   "kalshiHome": 54,
    "rawAway": 48.885470836690345,
    "rawHome": 51.114529163309655,
-   "netEdge": -1.1,
+   "netEdge": -0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -331,7 +331,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874342": {
    "league": "ncaaf",
@@ -404,11 +404,11 @@
      42.2
     ]
    },
-   "kalshiAway": 57,
+   "kalshiAway": 58,
    "kalshiHome": 44,
    "rawAway": 58.755813185137484,
    "rawHome": 41.2441868148625,
-   "netEdge": -0.7,
+   "netEdge": -1.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -500,75 +500,10 @@
    "rating": "Lean",
    "sideLeans": 0
   },
-  "401921138": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 1,
-   "kalshiHome": null,
-   "pick": "No line yet",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401928803": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401917946": {
-   "league": "ncaab",
-   "fairAway": 11.791477037649981,
-   "fairHome": 88.20852296235003,
-   "modelAway": 11.034289925014402,
-   "modelHome": 88.9657100749856,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     10.7,
-     89.3
-    ],
-    "Pinnacle": [
-     11.4,
-     88.6
-    ]
-   },
-   "kalshiAway": 12,
-   "kalshiHome": 90,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 1
-  },
-  "401906799": {
-   "league": "ncaab",
-   "fairAway": 6.845407872219053,
-   "fairHome": 93.15459212778094,
-   "modelAway": 5.7,
-   "modelHome": 94.3,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     5.7,
-     94.3
-    ]
-   },
-   "kalshiAway": 5,
-   "kalshiHome": 96,
-   "pick": "Skip (heavy favorite, little upside)",
-   "rating": "Skip",
-   "sideLeans": 1
-  },
   "401921814": {
    "league": "ncaab",
-   "fairAway": 4.878048780487806,
-   "fairHome": 95.1219512195122,
+   "fairAway": 5.240174672489083,
+   "fairHome": 94.75982532751091,
    "modelAway": 4.8,
    "modelHome": 95.2,
    "auto": true,
@@ -606,10 +541,10 @@
   },
   "401922258": {
    "league": "ncaab",
-   "fairAway": 24.94145836736916,
-   "fairHome": 75.05854163263083,
-   "modelAway": 24.581910538259535,
-   "modelHome": 75.41808946174046,
+   "fairAway": 25.593098490294754,
+   "fairHome": 74.40690150970525,
+   "modelAway": 24.907730599722335,
+   "modelHome": 75.09226940027767,
    "auto": true,
    "models": {
     "ESPN": [
@@ -622,10 +557,10 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiHome": 76,
    "rawAway": 24.222362709149913,
    "rawHome": 75.7776372908501,
-   "netEdge": -0.7,
+   "netEdge": -0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -744,11 +679,11 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 3
+   "sideLeans": 2
   }
  },
  "topPlays": [],
- "notes": "Dec 28: 1 NFL, 17 CFB, 14 CBB, 1 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 28: 1 NFL, 17 CFB, 10 CBB, 1 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
