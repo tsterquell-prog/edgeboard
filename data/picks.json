@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:30-06:00",
+ "generated": "2026-12-29T15:00-06:00",
  "slateDate": "2026-12-29",
  "games": {
   "401874425": {
@@ -29,14 +29,14 @@
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
+   "sideLeans": 3
   },
   "401874426": {
    "league": "ncaaf",
-   "fairAway": 36.905965621840245,
-   "fairHome": 63.094034378159755,
-   "modelAway": 36.37203054723149,
-   "modelHome": 63.62796945276851,
+   "fairAway": 34.252477380439466,
+   "fairHome": 65.74752261956054,
+   "modelAway": 35.04528642653109,
+   "modelHome": 64.95471357346891,
    "auto": true,
    "models": {
     "ESPN": [
@@ -48,15 +48,15 @@
      63.9
     ]
    },
-   "kalshiAway": 35,
-   "kalshiHome": 65,
+   "kalshiAway": 34,
+   "kalshiHome": 67,
    "rawAway": 35.838095472622726,
    "rawHome": 64.16190452737727,
-   "netEdge": -0.2,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874427": {
    "league": "ncaaf",
@@ -76,7 +76,7 @@
     ]
    },
    "kalshiAway": 20,
-   "kalshiHome": 81,
+   "kalshiHome": 82,
    "rawAway": 39.66313139515998,
    "rawHome": 60.33686860484002,
    "netEdge": 8.9,
@@ -166,7 +166,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874396": {
    "league": "ncaaf",
@@ -408,7 +408,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 78,
+   "kalshiHome": 77,
    "rawAway": 23.97583594849042,
    "rawHome": 76.02416405150957,
    "netEdge": -1.6,
@@ -814,7 +814,7 @@
      42.4
     ]
    },
-   "kalshiAway": 61,
+   "kalshiAway": 60,
    "kalshiHome": 41,
    "rawAway": 52.648767092961876,
    "rawHome": 47.35123290703813,
@@ -843,10 +843,10 @@
     ]
    },
    "kalshiAway": 30,
-   "kalshiHome": 71,
+   "kalshiHome": 72,
    "rawAway": 26.295342126957955,
    "rawHome": 73.70465787304204,
-   "netEdge": -1.1,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1292,8 +1292,8 @@
    "modelAway": null,
    "modelHome": null,
    "auto": true,
-   "kalshiAway": 2,
-   "kalshiHome": 99,
+   "kalshiAway": 3,
+   "kalshiHome": 98,
    "pick": "No line yet",
    "rating": "Skip"
   },
@@ -1554,7 +1554,7 @@
      44.2
     ]
    },
-   "kalshiAway": 58,
+   "kalshiAway": 57,
    "kalshiHome": 44,
    "rawAway": 52.527758279505655,
    "rawHome": 47.47224172049434,
