@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:00-06:00",
+ "generated": "2026-12-28T20:30-06:00",
  "slateDate": "2026-12-28",
  "games": {
   "401874424": {
@@ -47,7 +47,7 @@
     ]
    },
    "kalshiAway": 43,
-   "kalshiHome": 58,
+   "kalshiHome": 59,
    "rawAway": 51.825180167426154,
    "rawHome": 48.174819832573846,
    "netEdge": 2.0,
@@ -243,7 +243,7 @@
     ]
    },
    "kalshiAway": 47,
-   "kalshiHome": 54,
+   "kalshiHome": 55,
    "rawAway": 48.885470836690345,
    "rawHome": 51.114529163309655,
    "netEdge": -0.2,
@@ -269,11 +269,11 @@
      57.7
     ]
    },
-   "kalshiAway": 43,
+   "kalshiAway": 42,
    "kalshiHome": 59,
    "rawAway": 44.72724050977987,
    "rawHome": 55.27275949022014,
-   "netEdge": -1.5,
+   "netEdge": -0.5,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -473,41 +473,6 @@
    "rating": "Lean",
    "sideLeans": 0
   },
-  "401909749": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 6,
-   "kalshiHome": 95,
-   "pick": "No line yet",
-   "rating": "Skip",
-   "sideLeans": 0
-  },
-  "401922027": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401911530": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 3,
-   "kalshiHome": 98,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
   "401924726": {
    "league": "ncaab",
    "fairAway": 8.658880386629079,
@@ -535,25 +500,25 @@
    "league": "nhl",
    "fairAway": 67.50312469954812,
    "fairHome": 32.496875300451876,
-   "modelAway": 68.2177224113362,
-   "modelHome": 31.7822775886638,
+   "modelAway": 68.3427224113362,
+   "modelHome": 31.6572775886638,
    "auto": true,
    "models": {
     "MoneyPuck": [
-     69.8,
-     30.2
+     70.3,
+     29.7
     ],
     "Pinnacle": [
      68.1,
      31.9
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Forsberg vs Lankinen (MoneyPuck)",
    "kalshiAway": 69,
    "kalshiHome": 32,
-   "rawAway": 68.93232012312427,
-   "rawHome": 31.067679876875722,
-   "netEdge": -1.7,
+   "rawAway": 69.18232012312427,
+   "rawHome": 30.817679876875722,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -561,7 +526,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 28: 17 CFB, 4 CBB, 1 NHL. 2 plays after Kalshi fees.",
+ "notes": "Dec 28: 17 CFB, 1 CBB, 1 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
