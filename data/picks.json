@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:00-06:00",
+ "generated": "2026-12-29T15:30-06:00",
  "slateDate": "2026-12-29",
  "games": {
   "401874425": {
@@ -33,10 +33,10 @@
   },
   "401874426": {
    "league": "ncaaf",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 35.04528642653109,
-   "modelHome": 64.95471357346891,
+   "fairAway": 33.63518758085382,
+   "fairHome": 66.36481241914618,
+   "modelAway": 34.73664152673827,
+   "modelHome": 65.26335847326172,
    "auto": true,
    "models": {
     "ESPN": [
@@ -52,7 +52,7 @@
    "kalshiHome": 67,
    "rawAway": 35.838095472622726,
    "rawHome": 64.16190452737727,
-   "netEdge": -0.5,
+   "netEdge": -0.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -447,18 +447,6 @@
    "rating": "Lean",
    "sideLeans": 0
   },
-  "401911068": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 98,
-   "kalshiHome": 3,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
   "401929416": {
    "league": "ncaab",
    "fairAway": null,
@@ -549,7 +537,7 @@
     ]
    },
    "kalshiAway": 31,
-   "kalshiHome": 70,
+   "kalshiHome": 71,
    "rawAway": 31.6,
    "rawHome": 68.4,
    "netEdge": -0.6,
@@ -814,7 +802,7 @@
      42.4
     ]
    },
-   "kalshiAway": 60,
+   "kalshiAway": 61,
    "kalshiHome": 41,
    "rawAway": 52.648767092961876,
    "rawHome": 47.35123290703813,
@@ -1314,7 +1302,7 @@
      90.8
     ]
    },
-   "kalshiAway": 85,
+   "kalshiAway": 84,
    "kalshiHome": 18,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -1345,8 +1333,8 @@
      98.2
     ]
    },
-   "kalshiAway": 5,
-   "kalshiHome": 96,
+   "kalshiAway": 6,
+   "kalshiHome": 95,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 2
@@ -1600,8 +1588,8 @@
      89.9
     ]
    },
-   "kalshiAway": 5,
-   "kalshiHome": 96,
+   "kalshiAway": 6,
+   "kalshiHome": 95,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
@@ -1961,7 +1949,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 29: 16 CFB, 67 CBB, 11 NHL. 7 plays after Kalshi fees.",
+ "notes": "Dec 29: 16 CFB, 66 CBB, 11 NHL. 7 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
