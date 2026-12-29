@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T15:30-06:00",
+ "generated": "2026-12-29T16:00-06:00",
  "slateDate": "2026-12-29",
  "games": {
   "401874425": {
    "league": "ncaaf",
-   "fairAway": 34.252477380439466,
-   "fairHome": 65.74752261956054,
-   "modelAway": 42.843537268418785,
-   "modelHome": 57.156462731581215,
+   "fairAway": 35.527082119976704,
+   "fairHome": 64.47291788002329,
+   "modelAway": 43.480839638187405,
+   "modelHome": 56.519160361812595,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 66,
    "rawAway": 51.434597156398105,
    "rawHome": 48.565402843601895,
-   "netEdge": 6.2,
+   "netEdge": 6.9,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 16 pts above market on Oklahoma St",
    "rating": "Check",
@@ -105,7 +105,7 @@
     ]
    },
    "kalshiAway": 40,
-   "kalshiHome": 61,
+   "kalshiHome": 60,
    "rawAway": 44.205531292106116,
    "rawHome": 55.794468707893884,
    "netEdge": -0.7,
@@ -185,16 +185,17 @@
      71.2
     ]
    },
-   "kalshiAway": 26,
+   "kalshiAway": 27,
    "kalshiHome": 75,
    "rawAway": 36.28966926128061,
    "rawHome": 63.7103307387194,
-   "netEdge": 4.9,
+   "netEdge": 3.9,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 10 pts above market on SMU",
-   "rating": "Check",
+   "note": "Bowl game: capped at Lean until opt-out news settles.",
+   "pick": "SMU to win",
    "side": "away",
-   "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
+   "buyAt": 29,
+   "rating": "Lean",
    "sideLeans": 0
   },
   "401874430": {
@@ -379,12 +380,12 @@
     ]
    },
    "kalshiAway": 79,
-   "kalshiHome": 21,
+   "kalshiHome": 22,
    "rawAway": 65.85876138604564,
    "rawHome": 34.14123861395436,
-   "netEdge": 6.6,
+   "netEdge": 5.6,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 13 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 12 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -408,7 +409,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiHome": 78,
    "rawAway": 23.97583594849042,
    "rawHome": 76.02416405150957,
    "netEdge": -1.6,
@@ -536,11 +537,11 @@
      68.4
     ]
    },
-   "kalshiAway": 31,
+   "kalshiAway": 30,
    "kalshiHome": 71,
    "rawAway": 31.6,
    "rawHome": 68.4,
-   "netEdge": -0.6,
+   "netEdge": 0.4,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass"
@@ -1396,10 +1397,10 @@
     ]
    },
    "kalshiAway": 16,
-   "kalshiHome": 86,
+   "kalshiHome": 85,
    "rawAway": 14.266555988624827,
    "rawHome": 85.73344401137517,
-   "netEdge": -1.6,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -1469,7 +1470,7 @@
    "kalshiHome": 96,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401926140": {
    "league": "ncaab",
@@ -1709,7 +1710,7 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 48,
+   "kalshiAway": 49,
    "kalshiHome": 52,
    "rawAway": 45.8977302269773,
    "rawHome": 54.1022697730227,
@@ -1794,7 +1795,7 @@
     ]
    },
    "note": "Goalies not confirmed yet; recheck before buying.",
-   "kalshiAway": 62,
+   "kalshiAway": 61,
    "kalshiHome": 39,
    "rawAway": 61.271417468763076,
    "rawHome": 38.728582531236924,
@@ -1949,7 +1950,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 29: 16 CFB, 66 CBB, 11 NHL. 7 plays after Kalshi fees.",
+ "notes": "Dec 29: 16 CFB, 66 CBB, 11 NHL. 8 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
