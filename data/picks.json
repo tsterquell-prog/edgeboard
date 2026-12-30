@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:30-06:00",
+ "generated": "2026-12-29T23:00-06:00",
  "slateDate": "2026-12-29",
  "games": {
   "401874427": {
@@ -185,7 +185,7 @@
     ]
    },
    "kalshiAway": 43,
-   "kalshiHome": 58,
+   "kalshiHome": 57,
    "rawAway": 45.128873239436615,
    "rawHome": 54.871126760563385,
    "netEdge": -0.8,
