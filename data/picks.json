@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:00-06:00",
+ "generated": "2026-12-29T22:30-06:00",
  "slateDate": "2026-12-29",
  "games": {
   "401874427": {
@@ -103,10 +103,10 @@
     ]
    },
    "kalshiAway": 55,
-   "kalshiHome": 47,
+   "kalshiHome": 46,
    "rawAway": 53.52137384123707,
    "rawHome": 46.47862615876293,
-   "netEdge": -2.4,
+   "netEdge": -2.1,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -320,12 +320,12 @@
     ]
    },
    "kalshiAway": 79,
-   "kalshiHome": 22,
+   "kalshiHome": 23,
    "rawAway": 66.0789053555814,
    "rawHome": 33.9210946444186,
-   "netEdge": 5.5,
+   "netEdge": 4.4,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 11 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -349,7 +349,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 77,
+   "kalshiHome": 78,
    "rawAway": 24.24776575836414,
    "rawHome": 75.75223424163585,
    "netEdge": -1.5,
