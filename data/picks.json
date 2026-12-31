@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T21:30-06:00",
+ "generated": "2026-12-30T22:00-06:00",
  "slateDate": "2026-12-30",
  "games": {
   "401873156": {
    "league": "nfl",
-   "fairAway": 18.037959528991095,
-   "fairHome": 81.9620404710089,
-   "modelAway": 19.41337059216301,
-   "modelHome": 80.586629407837,
+   "fairAway": 17.97141990051064,
+   "fairHome": 82.02858009948936,
+   "modelAway": 19.38010077792278,
+   "modelHome": 80.61989922207721,
    "auto": true,
    "models": {
     "ESPN": [
@@ -60,10 +60,10 @@
   },
   "401873158": {
    "league": "nfl",
-   "fairAway": 77.11649782923298,
-   "fairHome": 22.883502170767002,
-   "modelAway": 77.10467025446431,
-   "modelHome": 22.895329745535676,
+   "fairAway": 76.89463955637707,
+   "fairHome": 23.105360443622917,
+   "modelAway": 76.99374111803635,
+   "modelHome": 23.006258881963635,
    "auto": true,
    "models": {
     "ESPN": [
@@ -79,7 +79,7 @@
    "kalshiHome": 66,
    "rawAway": 77.09284267969565,
    "rawHome": 22.907157320304353,
-   "netEdge": 40.5,
+   "netEdge": 40.4,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 42 pts above market on Chiefs",
    "rating": "Check",
@@ -543,7 +543,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 2
+   "sideLeans": 1
   },
   "401874320": {
    "league": "ncaaf",
