@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T20:00-06:00",
+ "generated": "2026-12-30T20:30-06:00",
  "slateDate": "2026-12-30",
  "games": {
   "401873156": {
    "league": "nfl",
-   "fairAway": 18.006502495451965,
-   "fairHome": 81.99349750454802,
-   "modelAway": 19.397642075393442,
-   "modelHome": 80.60235792460654,
+   "fairAway": 18.105009052504524,
+   "fairHome": 81.89499094749547,
+   "modelAway": 19.44689535391972,
+   "modelHome": 80.55310464608027,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 84,
    "rawAway": 20.788781655334923,
    "rawHome": 79.21121834466507,
-   "netEdge": 1.4,
+   "netEdge": 1.5,
    "priceSource": "Kalshi ask",
    "pick": "Ravens to win",
    "side": "away",
@@ -304,10 +304,10 @@
   },
   "401873168": {
    "league": "nfl",
-   "fairAway": 69.66683657694847,
-   "fairHome": 30.333163423051534,
-   "modelAway": 70.23459202044444,
-   "modelHome": 29.76540797955556,
+   "fairAway": 69.60002679887445,
+   "fairHome": 30.39997320112555,
+   "modelAway": 70.20118713140744,
+   "modelHome": 29.79881286859257,
    "auto": true,
    "models": {
     "ESPN": [
@@ -463,10 +463,10 @@
   },
   "401874396": {
    "league": "ncaaf",
-   "fairAway": 26.645768025078375,
-   "fairHome": 73.35423197492163,
-   "modelAway": 31.181124236002876,
-   "modelHome": 68.81887576399713,
+   "fairAway": 25.91283863368669,
+   "fairHome": 74.0871613663133,
+   "modelAway": 30.814659540307034,
+   "modelHome": 69.18534045969295,
    "auto": true,
    "models": {
     "ESPN": [
@@ -482,14 +482,14 @@
    "kalshiHome": 75,
    "rawAway": 35.71648044692738,
    "rawHome": 64.28351955307262,
-   "netEdge": 3.8,
+   "netEdge": 3.5,
    "priceSource": "Kalshi ask",
    "note": "Bowl game: capped at Lean until opt-out news settles.",
    "pick": "SMU to win",
    "side": "away",
    "buyAt": 28,
    "rating": "Lean",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401874430": {
    "league": "ncaaf",
@@ -671,12 +671,12 @@
     ]
    },
    "kalshiAway": 80,
-   "kalshiHome": 21,
+   "kalshiHome": 20,
    "rawAway": 66.1289053555814,
    "rawHome": 33.871094644418605,
-   "netEdge": 6.2,
+   "netEdge": 7.2,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 13 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 14 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -739,67 +739,6 @@
    "rating": "Lean",
    "sideLeans": 0
   },
-  "401929414": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "kalshiAway": 2,
-   "kalshiHome": 99,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401911577": {
-   "league": "ncaab",
-   "fairAway": 17.524339360222534,
-   "fairHome": 82.47566063977747,
-   "modelAway": 16.612169680111265,
-   "modelHome": 83.38783031988874,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     15.7,
-     84.3
-    ]
-   },
-   "kalshiAway": 18,
-   "kalshiHome": 83,
-   "rawAway": 15.7,
-   "rawHome": 84.3,
-   "netEdge": -0.6,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass"
-  },
-  "401911563": {
-   "league": "ncaab",
-   "fairAway": 31.293094303596053,
-   "fairHome": 68.70690569640394,
-   "modelAway": 32.18920467168668,
-   "modelHome": 67.8107953283133,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     35.5,
-     64.5
-    ],
-    "Pinnacle": [
-     30.7,
-     69.3
-    ]
-   },
-   "kalshiAway": 30,
-   "kalshiHome": 70,
-   "rawAway": 33.08531503977731,
-   "rawHome": 66.91468496022267,
-   "netEdge": 0.7,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 0
-  },
   "401927749": {
    "league": "ncaab",
    "fairAway": 7.595127086779967,
@@ -821,7 +760,7 @@
    "kalshiHome": 94,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
-   "sideLeans": 0
+   "sideLeans": 1
   },
   "401929195": {
    "league": "ncaab",
@@ -850,7 +789,7 @@
      47.4
     ]
    },
-   "note": "Goalies not confirmed yet; recheck before buying.",
+   "note": "Starters: Daccord vs Merilainen (MoneyPuck)",
    "kalshiAway": 53,
    "kalshiHome": 48,
    "rawAway": 52.61107811885944,
@@ -891,7 +830,7 @@
   }
  },
  "topPlays": [],
- "notes": "Dec 30: 16 NFL, 11 CFB, 5 CBB, 2 NHL. 4 plays after Kalshi fees.",
+ "notes": "Dec 30: 16 NFL, 11 CFB, 2 CBB, 2 NHL. 4 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
