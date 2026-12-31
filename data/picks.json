@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:00-06:00",
+ "generated": "2026-12-30T21:30-06:00",
  "slateDate": "2026-12-30",
  "games": {
   "401873156": {
@@ -33,10 +33,10 @@
   },
   "401873160": {
    "league": "nfl",
-   "fairAway": 27.295911590468354,
-   "fairHome": 72.70408840953165,
-   "modelAway": 24.869022270139126,
-   "modelHome": 75.13097772986089,
+   "fairAway": 27.367999465990255,
+   "fairHome": 72.63200053400975,
+   "modelAway": 24.905066207900077,
+   "modelHome": 75.09493379209994,
    "auto": true,
    "models": {
     "ESPN": [
@@ -52,7 +52,7 @@
    "kalshiHome": 74,
    "rawAway": 22.442132949809903,
    "rawHome": 77.55786705019011,
-   "netEdge": -0.2,
+   "netEdge": -0.3,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -60,10 +60,10 @@
   },
   "401873158": {
    "league": "nfl",
-   "fairAway": 76.49992806100427,
-   "fairHome": 23.50007193899573,
-   "modelAway": 76.79638537034995,
-   "modelHome": 23.20361462965004,
+   "fairAway": 77.11649782923298,
+   "fairHome": 22.883502170767002,
+   "modelAway": 77.10467025446431,
+   "modelHome": 22.895329745535676,
    "auto": true,
    "models": {
     "ESPN": [
@@ -79,7 +79,7 @@
    "kalshiHome": 66,
    "rawAway": 77.09284267969565,
    "rawHome": 22.907157320304353,
-   "netEdge": 40.2,
+   "netEdge": 40.5,
    "priceSource": "Kalshi ask",
    "pick": "Check news: ESPN is 42 pts above market on Chiefs",
    "rating": "Check",
@@ -173,10 +173,10 @@
   },
   "401873166": {
    "league": "nfl",
-   "fairAway": 55.603641247575,
-   "fairHome": 44.396358752425016,
-   "modelAway": 52.57940611077012,
-   "modelHome": 47.420593889229885,
+   "fairAway": 55.1441114716549,
+   "fairHome": 44.8558885283451,
+   "modelAway": 52.34964122281008,
+   "modelHome": 47.65035877718992,
    "auto": true,
    "models": {
     "ESPN": [
@@ -192,7 +192,7 @@
    "kalshiHome": 45,
    "rawAway": 49.55517097396525,
    "rawHome": 50.44482902603475,
-   "netEdge": 0.7,
+   "netEdge": 0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -304,10 +304,10 @@
   },
   "401873168": {
    "league": "nfl",
-   "fairAway": 69.60002679887445,
-   "fairHome": 30.39997320112555,
-   "modelAway": 70.20118713140744,
-   "modelHome": 29.79881286859257,
+   "fairAway": 69.9738903394256,
+   "fairHome": 30.026109660574413,
+   "modelAway": 70.388118901683,
+   "modelHome": 29.611881098317003,
    "auto": true,
    "models": {
     "ESPN": [
@@ -323,7 +323,7 @@
    "kalshiHome": 30,
    "rawAway": 70.80234746394041,
    "rawHome": 29.197652536059593,
-   "netEdge": -1.7,
+   "netEdge": -1.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -738,48 +738,10 @@
    "buyAt": 24,
    "rating": "Lean",
    "sideLeans": 0
-  },
-  "401929195": {
-   "league": "ncaab",
-   "fairAway": null,
-   "fairHome": null,
-   "modelAway": null,
-   "modelHome": null,
-   "auto": true,
-   "pick": "No line yet",
-   "rating": "Skip"
-  },
-  "401893034": {
-   "league": "nhl",
-   "fairAway": 41.70073589533933,
-   "fairHome": 58.299264104660665,
-   "modelAway": 39.39925798882726,
-   "modelHome": 60.600742011172734,
-   "auto": true,
-   "models": {
-    "MoneyPuck": [
-     33.2,
-     66.8
-    ],
-    "Pinnacle": [
-     41.0,
-     59.0
-    ]
-   },
-   "note": "Starters: Bobrovsky vs Forsberg (MoneyPuck)",
-   "kalshiAway": 42,
-   "kalshiHome": 60,
-   "rawAway": 37.0977800823152,
-   "rawHome": 62.9022199176848,
-   "netEdge": -1.1,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
   }
  },
  "topPlays": [],
- "notes": "Dec 30: 16 NFL, 11 CFB, 1 CBB, 1 NHL. 4 plays after Kalshi fees.",
+ "notes": "Dec 30: 16 NFL, 11 CFB. 4 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
