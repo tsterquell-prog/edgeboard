@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:30-06:00",
+ "generated": "2026-12-30T23:00-06:00",
  "slateDate": "2026-12-30",
  "games": {
   "401873156": {
@@ -452,10 +452,10 @@
     ]
    },
    "kalshiAway": 56,
-   "kalshiHome": 46,
+   "kalshiHome": 45,
    "rawAway": 53.22800257939707,
    "rawHome": 46.77199742060293,
-   "netEdge": -1.9,
+   "netEdge": -0.9,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -542,7 +542,7 @@
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401874320": {
    "league": "ncaaf",
@@ -669,13 +669,13 @@
      22.9
     ]
    },
-   "kalshiAway": 80,
-   "kalshiHome": 22,
+   "kalshiAway": 81,
+   "kalshiHome": 20,
    "rawAway": 66.1289053555814,
    "rawHome": 33.871094644418605,
-   "netEdge": 5.2,
+   "netEdge": 7.2,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 12 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 14 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
