@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T16:00-06:00",
+ "generated": "2027-01-01T16:30-06:00",
  "slateDate": "2027-01-01",
  "games": {
   "401873160": {
    "league": "nfl",
-   "fairAway": 27.152831652443755,
-   "fairHome": 72.84716834755625,
-   "modelAway": 24.746720095308284,
-   "modelHome": 75.25327990469171,
+   "fairAway": 26.996158239019834,
+   "fairHome": 73.00384176098017,
+   "modelAway": 24.668383388596325,
+   "modelHome": 75.33161661140367,
    "auto": true,
    "models": {
     "ESPN": [
@@ -23,7 +23,7 @@
    "kalshiHome": 73,
    "rawAway": 22.340608538172816,
    "rawHome": 77.65939146182718,
-   "netEdge": 0.9,
+   "netEdge": 1.0,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -264,7 +264,7 @@
      35.2
     ]
    },
-   "kalshiAway": 67,
+   "kalshiAway": 66,
    "kalshiHome": 35,
    "rawAway": 63.584251296162535,
    "rawHome": 36.41574870383746,
@@ -347,7 +347,7 @@
     ]
    },
    "kalshiAway": 9,
-   "kalshiHome": 93,
+   "kalshiHome": 92,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
    "sideLeans": 1
@@ -502,7 +502,7 @@
     ]
    },
    "kalshiAway": 24,
-   "kalshiHome": 78,
+   "kalshiHome": 77,
    "rawAway": 24.145756093181916,
    "rawHome": 75.85424390681807,
    "netEdge": -1.5,
@@ -538,62 +538,6 @@
    "rating": "Pass",
    "note": "Model likes LSU, but Pinnacle has them at 70% vs Kalshi 71\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 0
-  },
-  "401924031": {
-   "league": "ncaab",
-   "fairAway": 36.10627961374678,
-   "fairHome": 63.89372038625323,
-   "modelAway": 34.86463615723835,
-   "modelHome": 65.13536384276165,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     27.1,
-     72.9
-    ],
-    "Pinnacle": [
-     40.1,
-     59.9
-    ]
-   },
-   "kalshiAway": 56,
-   "kalshiHome": 46,
-   "rawAway": 33.622992700729924,
-   "rawHome": 66.37700729927008,
-   "netEdge": 17.4,
-   "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 20 pts above market on Longwood",
-   "rating": "Check",
-   "side": "home",
-   "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
-   "sideLeans": 2
-  },
-  "401922527": {
-   "league": "ncaab",
-   "fairAway": 52.4849107486837,
-   "fairHome": 47.5150892513163,
-   "modelAway": 51.28595382635424,
-   "modelHome": 48.71404617364577,
-   "auto": true,
-   "models": {
-    "ESPN": [
-     49.4,
-     50.6
-    ],
-    "Pinnacle": [
-     50.8,
-     49.2
-    ]
-   },
-   "kalshiAway": 54,
-   "kalshiHome": 47,
-   "rawAway": 50.08699690402477,
-   "rawHome": 49.91300309597524,
-   "netEdge": -0.0,
-   "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
-   "rating": "Pass",
-   "sideLeans": 1
   },
   "401924768": {
    "league": "ncaab",
@@ -655,7 +599,7 @@
   }
  },
  "topPlays": [],
- "notes": "Jan 1: 15 NFL, 5 CFB, 3 CBB, 1 NHL. 2 plays after Kalshi fees.",
+ "notes": "Jan 1: 15 NFL, 5 CFB, 1 CBB, 1 NHL. 2 plays after Kalshi fees.",
  "config": {
   "model_weight": 0.5,
   "lean_edge": 1.0,
