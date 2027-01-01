@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:30-06:00",
+ "generated": "2026-12-31T22:00-06:00",
  "slateDate": "2026-12-31",
  "games": {
   "401873160": {
@@ -331,8 +331,8 @@
   },
   "401873170": {
    "league": "nfl",
-   "fairAway": 10.449470369310049,
-   "fairHome": 89.55052963068995,
+   "fairAway": 11.04881266490765,
+   "fairHome": 88.95118733509234,
    "modelAway": 6.831382003961275,
    "modelHome": 93.16861799603872,
    "auto": true,
@@ -504,11 +504,11 @@
      45.4
     ]
    },
-   "kalshiAway": 54,
+   "kalshiAway": 55,
    "kalshiHome": 46,
    "rawAway": 57.13721708638826,
    "rawHome": 42.86278291361173,
-   "netEdge": 0.4,
+   "netEdge": -0.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
