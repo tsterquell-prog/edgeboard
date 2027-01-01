@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T23:00-06:00",
+ "generated": "2026-12-31T23:30-06:00",
  "slateDate": "2026-12-31",
  "games": {
   "401873160": {
    "league": "nfl",
-   "fairAway": 27.066688406978646,
-   "fairHome": 72.93331159302137,
-   "modelAway": 24.77260454175037,
-   "modelHome": 75.22739545824965,
+   "fairAway": 27.08183423824164,
+   "fairHome": 72.91816576175836,
+   "modelAway": 24.780177457381868,
+   "modelHome": 75.21982254261813,
    "auto": true,
    "models": {
     "ESPN": [
@@ -31,10 +31,10 @@
   },
   "401873158": {
    "league": "nfl",
-   "fairAway": 77.22574698655022,
-   "fairHome": 22.774253013449787,
-   "modelAway": 76.97896295075981,
-   "modelHome": 23.021037049240203,
+   "fairAway": 77.27576527202244,
+   "fairHome": 22.724234727977542,
+   "modelAway": 77.00397209349592,
+   "modelHome": 22.996027906504082,
    "auto": true,
    "models": {
     "ESPN": [
@@ -172,8 +172,8 @@
   },
   "401873161": {
    "league": "nfl",
-   "fairAway": 90.57829759584145,
-   "fairHome": 9.421702404158545,
+   "fairAway": 90.85032322227747,
+   "fairHome": 9.149676777722524,
    "modelAway": 92.77838095921071,
    "modelHome": 7.221619040789289,
    "auto": true,
@@ -265,13 +265,14 @@
     ]
    },
    "kalshiAway": 66,
-   "kalshiHome": 35,
+   "kalshiHome": 34,
    "rawAway": 63.66577037114271,
    "rawHome": 36.33422962885729,
-   "netEdge": 0.1,
+   "netEdge": 1.1,
    "priceSource": "Kalshi ask",
-   "pick": "Pass (priced fairly)",
+   "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
+   "note": "Model likes Panthers, but Pinnacle has them at 35% vs Kalshi 34\u00a2. The sharp market disagrees with the model.",
    "sideLeans": 3
   },
   "401873168": {
