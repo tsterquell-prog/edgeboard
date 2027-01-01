@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:30-06:00",
+ "generated": "2026-12-31T23:00-06:00",
  "slateDate": "2026-12-31",
  "games": {
   "401873160": {
@@ -46,13 +46,13 @@
      24.2
     ]
    },
-   "kalshiAway": 36,
+   "kalshiAway": 35,
    "kalshiHome": 66,
    "rawAway": 76.73217891496938,
    "rawHome": 23.26782108503062,
-   "netEdge": 39.4,
+   "netEdge": 40.4,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 41 pts above market on Chiefs",
+   "pick": "Check news: ESPN is 42 pts above market on Chiefs",
    "rating": "Check",
    "side": "away",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
@@ -303,10 +303,10 @@
   },
   "401873169": {
    "league": "nfl",
-   "fairAway": 32.78559402967441,
-   "fairHome": 67.21440597032559,
-   "modelAway": 34.764249502514176,
-   "modelHome": 65.23575049748582,
+   "fairAway": 32.81410611212146,
+   "fairHome": 67.18589388787855,
+   "modelAway": 34.77850554373771,
+   "modelHome": 65.2214944562623,
    "auto": true,
    "models": {
     "ESPN": [
