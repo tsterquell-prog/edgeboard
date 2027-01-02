@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:00-06:00",
+ "generated": "2027-01-01T21:30-06:00",
  "slateDate": "2027-01-01",
  "games": {
   "401873160": {
@@ -31,10 +31,10 @@
   },
   "401873158": {
    "league": "nfl",
-   "fairAway": 75.84737989931314,
-   "fairHome": 24.15262010068687,
-   "modelAway": 76.18106005898476,
-   "modelHome": 23.818939941015252,
+   "fairAway": 75.90361445783132,
+   "fairHome": 24.096385542168676,
+   "modelAway": 76.20917733824385,
+   "modelHome": 23.790822661756152,
    "auto": true,
    "models": {
     "ESPN": [
@@ -276,10 +276,10 @@
   },
   "401873168": {
    "league": "nfl",
-   "fairAway": 67.62386035027717,
-   "fairHome": 32.37613964972284,
-   "modelAway": 69.04414834281722,
-   "modelHome": 30.955851657182777,
+   "fairAway": 67.65116857760847,
+   "fairHome": 32.34883142239152,
+   "modelAway": 69.05780245648288,
+   "modelHome": 30.942197543517118,
    "auto": true,
    "models": {
     "ESPN": [
@@ -291,11 +291,11 @@
      31.7
     ]
    },
-   "kalshiAway": 69,
+   "kalshiAway": 70,
    "kalshiHome": 31,
    "rawAway": 70.46443633535728,
    "rawHome": 29.535563664642716,
-   "netEdge": -1.5,
+   "netEdge": -1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -303,10 +303,10 @@
   },
   "401873169": {
    "league": "nfl",
-   "fairAway": 33.47926860674736,
-   "fairHome": 66.52073139325265,
-   "modelAway": 35.21148839747636,
-   "modelHome": 64.78851160252364,
+   "fairAway": 33.37155024158545,
+   "fairHome": 66.62844975841455,
+   "modelAway": 35.1576292148954,
+   "modelHome": 64.8423707851046,
    "auto": true,
    "models": {
     "ESPN": [
@@ -322,7 +322,7 @@
    "kalshiHome": 69,
    "rawAway": 36.94370818820535,
    "rawHome": 63.05629181179465,
-   "netEdge": 1.7,
+   "netEdge": 1.6,
    "priceSource": "Kalshi ask",
    "pick": "Pass (Pinnacle says Kalshi is priced right)",
    "rating": "Pass",
@@ -331,8 +331,8 @@
   },
   "401873170": {
    "league": "nfl",
-   "fairAway": 9.33290911019196,
-   "fairHome": 90.66709088980804,
+   "fairAway": 9.421702404158545,
+   "fairHome": 90.57829759584145,
    "modelAway": 6.83872119800956,
    "modelHome": 93.16127880199045,
    "auto": true,
@@ -478,13 +478,13 @@
      21.5
     ]
    },
-   "kalshiAway": 83,
-   "kalshiHome": 18,
+   "kalshiAway": 82,
+   "kalshiHome": 19,
    "rawAway": 66.80537619784097,
    "rawHome": 33.19462380215903,
-   "netEdge": 8.0,
+   "netEdge": 6.9,
    "priceSource": "Kalshi ask",
-   "pick": "Check news: ESPN is 15 pts above market on Louisiana Tech",
+   "pick": "Check news: ESPN is 14 pts above market on Louisiana Tech",
    "rating": "Check",
    "side": "home",
    "note": "A gap this big usually means the market knows something the model doesn't (opt-outs, injuries, lineup). Not a play unless you confirm otherwise.",
