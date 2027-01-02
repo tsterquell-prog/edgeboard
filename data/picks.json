@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:30-06:00",
+ "generated": "2027-01-01T22:00-06:00",
  "slateDate": "2027-01-01",
  "games": {
   "401873160": {
@@ -141,7 +141,7 @@
    "side": "away",
    "buyAt": 36,
    "rating": "Lean",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401873166": {
    "league": "nfl",
@@ -331,8 +331,8 @@
   },
   "401873170": {
    "league": "nfl",
-   "fairAway": 9.421702404158545,
-   "fairHome": 90.57829759584145,
+   "fairAway": 9.427757070817803,
+   "fairHome": 90.5722429291822,
    "modelAway": 6.83872119800956,
    "modelHome": 93.16127880199045,
    "auto": true,
@@ -409,10 +409,10 @@
   },
   "401874432": {
    "league": "ncaaf",
-   "fairAway": 53.24675324675325,
-   "fairHome": 46.75324675324675,
-   "modelAway": 54.55683291669207,
-   "modelHome": 45.44316708330793,
+   "fairAway": 54.27435387673957,
+   "fairHome": 45.72564612326044,
+   "modelAway": 55.07063323168523,
+   "modelHome": 44.92936676831477,
    "auto": true,
    "models": {
     "ESPN": [
@@ -424,11 +424,11 @@
      48.1
     ]
    },
-   "kalshiAway": 53,
+   "kalshiAway": 54,
    "kalshiHome": 48,
    "rawAway": 55.86691258663089,
    "rawHome": 44.133087413369104,
-   "netEdge": -0.2,
+   "netEdge": -0.7,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
