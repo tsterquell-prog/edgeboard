@@ -1,13 +1,13 @@
 {
- "generated": "2027-01-01T22:30-06:00",
+ "generated": "2027-01-01T23:00-06:00",
  "slateDate": "2027-01-01",
  "games": {
   "401873160": {
    "league": "nfl",
-   "fairAway": 26.996158239019834,
-   "fairHome": 73.00384176098017,
-   "modelAway": 24.650678505501155,
-   "modelHome": 75.34932149449884,
+   "fairAway": 27.295911590468354,
+   "fairHome": 72.70408840953165,
+   "modelAway": 24.800555181225413,
+   "modelHome": 75.1994448187746,
    "auto": true,
    "models": {
     "ESPN": [
@@ -20,10 +20,10 @@
     ]
    },
    "kalshiAway": 28,
-   "kalshiHome": 73,
+   "kalshiHome": 74,
    "rawAway": 22.305198771982475,
    "rawHome": 77.69480122801752,
-   "netEdge": 1.0,
+   "netEdge": -0.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -141,7 +141,7 @@
    "side": "away",
    "buyAt": 36,
    "rating": "Lean",
-   "sideLeans": 1
+   "sideLeans": 2
   },
   "401873166": {
    "league": "nfl",
@@ -276,10 +276,10 @@
   },
   "401873168": {
    "league": "nfl",
-   "fairAway": 67.65116857760847,
-   "fairHome": 32.34883142239152,
-   "modelAway": 69.05780245648288,
-   "modelHome": 30.942197543517118,
+   "fairAway": 68.07609616261645,
+   "fairHome": 31.923903837383538,
+   "modelAway": 69.27026624898687,
+   "modelHome": 30.72973375101313,
    "auto": true,
    "models": {
     "ESPN": [
@@ -292,10 +292,10 @@
     ]
    },
    "kalshiAway": 70,
-   "kalshiHome": 32,
+   "kalshiHome": 31,
    "rawAway": 70.46443633535728,
    "rawHome": 29.535563664642716,
-   "netEdge": -2.4,
+   "netEdge": -1.8,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
@@ -331,8 +331,8 @@
   },
   "401873170": {
    "league": "nfl",
-   "fairAway": 9.427757070817803,
-   "fairHome": 90.5722429291822,
+   "fairAway": 9.421702404158545,
+   "fairHome": 90.57829759584145,
    "modelAway": 6.83872119800956,
    "modelHome": 93.16127880199045,
    "auto": true,
@@ -346,7 +346,7 @@
      90.9
     ]
    },
-   "kalshiAway": 8,
+   "kalshiAway": 9,
    "kalshiHome": 93,
    "pick": "Skip (heavy favorite, little upside)",
    "rating": "Skip",
@@ -424,11 +424,11 @@
      48.1
     ]
    },
-   "kalshiAway": 53,
+   "kalshiAway": 54,
    "kalshiHome": 48,
    "rawAway": 55.86691258663089,
    "rawHome": 44.133087413369104,
-   "netEdge": -0.2,
+   "netEdge": -1.2,
    "priceSource": "Kalshi ask",
    "pick": "Pass (priced fairly)",
    "rating": "Pass",
